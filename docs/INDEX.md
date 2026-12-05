@@ -10,6 +10,9 @@ A concise, resume-friendly summary of education, selected projects, technical sk
 ### [CacaoGuard overview](CACAOGUARD_OVERVIEW.md)
 A description of the Android thesis prototype, its stated scope and technology, its limitations, and the distinction between confirmed project details and additional evidence.
 
+### [CacaoGuard project portal](CACAOGUARD_PORTAL.md)
+A summary of the public project portal, its content and implementation, the latest verified updates, and the private status of the portal source repository.
+
 ### [SYNAPSE overview](SYNAPSE_OVERVIEW.md)
 An overview of the human-directed AI engineering methodology and toolkit, its reported operational use, workflow components, and verification boundaries.
 

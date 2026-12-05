@@ -1,144 +1,81 @@
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=kevinreylapiz-max&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
+
 <div align="center">
 
 # Kevin Rey Lapiz
 
 ### Computer Science Student · Android Developer · Full-Stack Web · Human-Directed AI Engineering
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Practical+Software+with+Purpose;Computer+Science+Student+%26+Software+Builder;Android+%26+Full-Stack+Web+Development;Turning+Ideas+into+Working+Applications;Human-Directed+AI+Engineering;Plan+%26+Build+%26+Test+%26+Review;Engineering+with+Discipline+and+Responsibility" alt="Computer Science student and software builder; Android, full-stack web, AI-assisted engineering, and responsible verification" />
-
-4th-year BS Computer Science student at **Bohol Island State University (Clarin Campus)** building Android applications, full-stack web apps, and structured AI-assisted engineering workflows with clear scope, deterministic checks, and human verification.
+Building practical software with purpose—from Android and web applications to careful, testable AI-assisted engineering workflows.
 
 [Portfolio](https://kevinreylapiz.rf.gd) · [Email](mailto:kevinreylapiz@gmail.com) · [GitHub](https://github.com/kevinreylapiz-max)
-
-[![Projects](https://img.shields.io/badge/Projects-Featured-1f6feb?style=for-the-badge)](#featured-projects) [![SYNAPSE](https://img.shields.io/badge/SYNAPSE-Overview-8957e5?style=for-the-badge)](#synapse--human-directed-ai-engineering-system) [![Resume](https://img.shields.io/badge/Resume-Education%20%26%20Experience-238636?style=for-the-badge)](docs/RESUME.md) [![Leadership](https://img.shields.io/badge/Leadership-ROTC%20%26%20Training-bc4c00?style=for-the-badge)](docs/RESUME.md#leadership--military-training) [![Technologies](https://img.shields.io/badge/Technologies-Stack-0969da?style=for-the-badge)](#technologies--tools)
 
 </div>
 
 ---
 
-## Highlights
+## About
 
-- **CacaoGuard:** Defended and maintained an Android thesis prototype for cacao-pod image classification and geotagged detection records using on-device TensorFlow Lite inference, Room persistence, OSMDroid maps, and Supabase.
-- **SpendLore:** Built and deployed a personal expense journal featuring charts, date-filtered reports, searchable history, authenticator MFA, PostgreSQL row-level security, and Vitest/Playwright test coverage.
-- **SafeFileOrganizer:** Built a Python file-organization and duplicate-detection utility using dry-run reports, review quarantine, undo support, and `unittest` without deleting files.
-- **SYNAPSE:** Developing a human-directed AI engineering workflow and verification harness with isolated project memory spaces ("cells") and explicit human review gates.
-- **Leadership & OJT:** Naval ROTC Officer at BISU Clarin (Battalion N5, Battalion N3, Junior Staff Instructor; Philippine Navy Reserve Force reservist) and 320 hours of ISP OJT at DJTAL Network and Data Solution.
-
----
+4th-year BS Computer Science student at **Bohol Island State University (Clarin Campus)**. I build Android applications and full-stack web projects, and use AI coding assistants within a human-directed workflow centered on clear requirements, reproducible checks, and review.
 
 ## Featured Projects
 
-### CacaoGuard · Android Thesis Application
+### CacaoGuard · Android Thesis Application and Project Portal
 
-Android prototype for cacao-pod image classification and location-based detection tracking, combining camera/image capture, on-device TensorFlow Lite inference, local history, interactive map views, and backend services.
+An academic Android prototype for cacao-pod image classification and geotagged detection records. Its companion portal presents the project, app screens, field images, system demonstration, research results, and project limitations. The portal documents the thesis prototype; it is not a claim of commercially validated agricultural diagnostics.
 
-**Technologies:** Kotlin · Jetpack Compose · TensorFlow Lite · CameraX · Room · OSMDroid · Supabase  
-[Project overview](docs/CACAOGUARD_OVERVIEW.md) · *Scope: Prototype for academic/thesis exploration; core repository and project cell remain private.*
+**Android:** Kotlin · Jetpack Compose · TensorFlow Lite · CameraX · Room · OSMDroid · Supabase  
+**Portal:** Astro · Cloudflare Workers · responsive accessible navigation · automated build and regression checks  
+[Open the CacaoGuard project portal](https://cacaoguard.cacaoguard.workers.dev) · [Project overview](docs/CACAOGUARD_OVERVIEW.md) · [Portal details](docs/CACAOGUARD_PORTAL.md)
 
 ### SpendLore · Deployed Expense Journal
 
-Web application for tracking personal expenses in PHP (`₱`), with analytics charts, date-based reports, searchable history, mandatory authenticator MFA, optional bring-your-own-AI analysis, and automated unit/browser/offline checks.
+Personal expense tracking with analytics, date-based reports, searchable history, authenticator MFA, PostgreSQL row-level security, and automated tests.
 
 **Technologies:** React · TypeScript · Vite · Supabase · PostgreSQL · Vitest · Playwright · GitHub Actions  
 [Open the live application](https://spendlore.vercel.app)
 
 ### SafeFileOrganizer · Safety-First File Organization
 
-Python utility that classifies files, detects duplicates, and routes items into a review quarantine using dry-run previews and an undo workflow without deleting files.
+Python utility that classifies files, detects duplicates, and routes items into a review quarantine using dry-run previews and undo support without deleting files.
 
-**Technologies:** Python · Standard Library · unittest  
-[Public source repository](https://github.com/kevinreylapiz-max/SafeFileOrganizer) · *Tested on Windows.*
+**Technologies:** Python · Standard Library · `unittest`  
+[Public source repository](https://github.com/kevinreylapiz-max/SafeFileOrganizer)
 
----
+### SYNAPSE · Human-Directed AI Engineering
 
-## SYNAPSE · Human-Directed AI Engineering System
-
-SYNAPSE is an evolving workflow and tooling approach for collaborating with AI coding assistants while keeping problem scoping, acceptance criteria, deterministic verification, and final approval under human control.
-
-A core concept is the **project cell**—an isolated memory and continuity space per project that tracks state, decisions, checkpoints, handoffs, and queued work without cross-project bleed. SYNAPSE Core and individual project cells remain private; public documentation outlines the workflow and verification boundaries.
+An evolving workflow for collaborating with AI coding assistants using isolated project memory spaces (“cells”), explicit acceptance criteria, deterministic verification, and human review gates.
 
 [Project overview](docs/SYNAPSE_OVERVIEW.md) · [Workflow notes](AGENTIC_WORKFLOW.md)
 
----
+## Experience & Leadership
 
-## Documentation
-
-[Documentation index](docs/INDEX.md):
-
-- [Resume](docs/RESUME.md) — education, leadership, military training, project experience, and technical skills.
-- [CacaoGuard overview](docs/CACAOGUARD_OVERVIEW.md) — architecture outline, scope, and evidence status.
-- [SYNAPSE overview](docs/SYNAPSE_OVERVIEW.md) — workflow model, project cells, and human review boundary.
-- [OJT experience](docs/OJT_EXPERIENCE.md) — 320-hour ISP placement details at DJTAL Network and Data Solution.
-- [Engineering philosophy](docs/ENGINEERING_PHILOSOPHY.md) — problem scoping, deterministic verification, and responsible disclosure.
-- [AI-assisted engineering workflow](AGENTIC_WORKFLOW.md) — collaborator roles and verification loop.
-
----
+- **320-hour ISP OJT** at DJTAL Network and Data Solution, supporting field networking, connectivity troubleshooting, and installation work.
+- **Naval ROTC Officer** at BISU Clarin, with roles in plans and programs, operations and training, and junior staff instruction; Philippine Navy Reserve Force reservist.
 
 ## Technologies & Tools
 
-**Programming languages**  
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+**Languages:** Kotlin · TypeScript · JavaScript · Python · PHP · SQL  
+**Mobile & web:** Android · Jetpack Compose · CameraX · React · Vite · Astro  
+**Backend & data:** Supabase · PostgreSQL · MySQL · SQLite · Room · Node.js · Express  
+**ML & maps:** TensorFlow Lite · Roboflow · Ultralytics · OSMDroid  
+**Testing & delivery:** Vitest · Playwright · `unittest` · Git · GitHub Actions · Vercel · Cloudflare Workers
 
-**Scripting & automation**  
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+## Documentation
 
-**Android & Web**  
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![CameraX](https://img.shields.io/badge/CameraX-3DDC84?style=flat-square)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Backend, databases & hosting**  
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-444444?style=flat-square&logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Room](https://img.shields.io/badge/Room-4285F4?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![InfinityFree](https://img.shields.io/badge/InfinityFree-2D6A4F?style=flat-square)
-
-**Computer vision & machine learning**  
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=flat-square)
-![Ultralytics](https://img.shields.io/badge/Ultralytics-111F68?style=flat-square)
-![OSMDroid](https://img.shields.io/badge/OSMDroid-5A7D4E?style=flat-square)
-
-**AI providers & tools**  
-![Anthropic — Claude](https://img.shields.io/badge/Anthropic-Claude-6B4F3A?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI — ChatGPT and Codex](https://img.shields.io/badge/OpenAI-ChatGPT%20%2F%20Codex-412991?style=flat-square&logo=openai&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-Models-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)
-![Google — Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white)
-![Moonshot AI — Kimi](https://img.shields.io/badge/Moonshot_AI-Kimi-555555?style=flat-square)
-![Alibaba Cloud — Qwen](https://img.shields.io/badge/Alibaba_Cloud-Qwen-615CED?style=flat-square&logo=alibabacloud&logoColor=white)
-
-**Testing, version control & CI/CD**  
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![unittest](https://img.shields.io/badge/unittest-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=kevinreylapiz-max&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak statistics for kevinreylapiz-max" />
-
-</div>
+- [Resume](docs/RESUME.md)
+- [CacaoGuard overview](docs/CACAOGUARD_OVERVIEW.md)
+- [CacaoGuard project portal notes](docs/CACAOGUARD_PORTAL.md)
+- [SYNAPSE overview](docs/SYNAPSE_OVERVIEW.md)
+- [OJT experience](docs/OJT_EXPERIENCE.md)
+- [Engineering philosophy](docs/ENGINEERING_PHILOSOPHY.md)
+- [AI-assisted engineering workflow](AGENTIC_WORKFLOW.md)
+- [Documentation index](docs/INDEX.md)
 
 ## Contact
 
-Open to internship and junior software engineering opportunities across Android and full-stack web development, as well as technical collaboration.
+Open to internship and junior software engineering opportunities in Android and full-stack web development, as well as technical collaboration.
 
 [Email](mailto:kevinreylapiz@gmail.com) · [Portfolio](https://kevinreylapiz.rf.gd) · [GitHub](https://github.com/kevinreylapiz-max)
