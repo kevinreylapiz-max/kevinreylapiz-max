@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://kevinreylapiz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kevinreylapiz.rf.gd-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://kevinreylapiz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kevinreylapiz.vercel.app-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://cacaoguard.cacaoguard.workers.dev"><img src="https://img.shields.io/badge/CacaoGuard-Live_Portal-238636?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="CacaoGuard Portal" /></a>
   <a href="https://spendlore.vercel.app"><img src="https://img.shields.io/badge/SpendLore-Live_App-0969da?style=for-the-badge&logo=vercel&logoColor=white" alt="SpendLore Live App" /></a>
   <a href="docs/RESUME.md"><img src="https://img.shields.io/badge/Resume-%26_Leadership-8957e5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
@@ -155,5 +155,5 @@ flowchart TD
 
 <p align="center">
   Open to junior software engineering and internship opportunities across Android and full-stack web development.<br />
-  <a href="mailto:kevinreylapiz@gmail.com"><strong>kevinreylapiz@gmail.com</strong></a> · <a href="https://kevinreylapiz.vercel.app"><strong>kevinreylapiz.rf.gd</strong></a> · <a href="https://github.com/kevinreylapiz-max"><strong>github.com/kevinreylapiz-max</strong></a>
+  <a href="mailto:kevinreylapiz@gmail.com"><strong>kevinreylapiz@gmail.com</strong></a> · <a href="https://kevinreylapiz.vercel.app"><strong>kevinreylapiz.vercel.app</strong></a> · <a href="https://github.com/kevinreylapiz-max"><strong>github.com/kevinreylapiz-max</strong></a>
 </p>
