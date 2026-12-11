@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=210&section=header&text=Kevin%20Rey%20Lapiz&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CS%20Student%20%C2%B7%20Android%20%26%20Full-Stack%20Builder%20%C2%B7%20Human-Directed%20AI%20Engineering&descAlignY=58&descSize=16" alt="Kevin Rey Lapiz Banner" />
+<img width="100%" src="assets/hero-banner.svg" alt="Kevin Rey Lapiz" />
 
 <a href="https://github.com/kevinreylapiz-max">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Offline-First+Android+%26+Full-Stack+Web+Apps;Plan+%E2%86%92+Build+%E2%86%92+Test+%E2%86%92+Verify+%E2%86%92+Human+Review;4th-Year+BSCS+%40+Bohol+Island+State+University+(Clarin);Engineering+with+Discipline%2C+Evidence%2C+and+Purpose" alt="Typing SVG" />
@@ -149,7 +149,7 @@ flowchart TD
 ### GitHub Metrics & Contact
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=kevinreylapiz-max&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="175" src="assets/github-stats.svg" alt="GitHub Overview" />
   <img height="175" src="https://streak-stats.demolab.com?user=kevinreylapiz-max&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
 

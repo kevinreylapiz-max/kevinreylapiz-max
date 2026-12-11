@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="100%" role="img" aria-label="Kevin Rey Lapiz">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" /><stop offset="55%" stop-color="#111d35" /><stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="heroWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.35" /><stop offset="50%" stop-color="#58a6ff" stop-opacity="0.55" /><stop offset="100%" stop-color="#238636" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="topGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb" /><stop offset="50%" stop-color="#58a6ff" /><stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="194" rx="14" fill="url(#heroBg)" stroke="#30363d" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="3.5" rx="1.5" fill="url(#topGlow)" />
+  <g stroke="#21262d" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="48" x2="900" y2="48" /><line x1="0" y1="98" x2="900" y2="98" /><line x1="0" y1="148" x2="900" y2="148" />
+    <line x1="180" y1="0" x2="180" y2="196" /><line x1="450" y1="0" x2="450" y2="196" /><line x1="720" y1="0" x2="720" y2="196" />
+  </g>
+  <path d="M0,152 Q225,124 450,152 T900,152 L900,195 L0,195 Z" fill="url(#heroWave)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0,152 Q225,124 450,152 T900,152 L900,195 L0,195 Z;M0,152 Q225,176 450,148 T900,152 L900,195 L0,195 Z;M0,152 Q225,124 450,152 T900,152 L900,195 L0,195 Z" />
+  </path>
+  <g transform="translate(450, 44)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <circle cx="-192" cy="-4" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" /></circle>
+    <text x="6" y="0" fill="#58a6ff" font-size="11.5" letter-spacing="1.4">BISU CLARIN · BSCS 4TH YEAR · NAVY RESERVIST</text>
+  </g>
+  <text x="450" y="98" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="0.5">Kevin Rey Lapiz</text>
+  <rect x="370" y="112" width="160" height="3" rx="1.5" fill="url(#topGlow)">
+    <animate attributeName="width" values="120;220;120" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="x" values="390;340;390" dur="5s" repeatCount="indefinite" />
+  </rect>
+  <text x="450" y="138" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5">Android Developer · Full-Stack Web Builder · Human-Directed AI Engineering</text>
+</svg>
