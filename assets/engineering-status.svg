@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 172" width="100%" role="img" aria-label="Kevin Rey Lapiz Engineering Telemetry">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" /><stop offset="100%" stop-color="#131923" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb" /><stop offset="50%" stop-color="#58a6ff" /><stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="170" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5" />
+  <rect x="1" y="1" width="838" height="3" rx="1.5" fill="url(#bar)" />
+  <circle cx="24" cy="23" r="5" fill="#f85149" /><circle cx="42" cy="23" r="5" fill="#d29922" /><circle cx="60" cy="23" r="5" fill="#3fb950" />
+  <text x="80" y="27" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">kevinreylapiz-max@bisu-clarin ~ ./system-telemetry.sh</text>
+  <rect x="466" y="16" width="7" height="13" fill="#58a6ff"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" /></rect>
+  <line x1="16" y1="40" x2="824" y2="40" stroke="#21262d" stroke-width="1" />
+  <g transform="translate(24, 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <circle cx="6" cy="-4" r="4" fill="#3fb950"><animate attributeName="r" values="3.5;5.5;3.5" dur="2.2s" repeatCount="indefinite" /><animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite" /></circle>
+    <text x="18" y="0" fill="#f0f6fc" font-size="13" font-weight="700">DEPLOYED SYSTEMS</text>
+    <text x="0" y="24" fill="#58a6ff" font-size="12">● SpendLore</text><text x="106" y="24" fill="#8b949e" font-size="11.5">React · RLS · TOTP MFA</text>
+    <text x="0" y="46" fill="#3fb950" font-size="12">● CacaoGuard</text><text x="106" y="46" fill="#8b949e" font-size="11.5">TFLite · Astro Portal</text>
+    <text x="0" y="68" fill="#d2a8ff" font-size="12">● SafeFileOrg</text><text x="106" y="68" fill="#8b949e" font-size="11.5">Quarantine · Undo CLI</text>
+  </g>
+  <line x1="296" y1="52" x2="296" y2="146" stroke="#21262d" stroke-width="1" />
+  <g transform="translate(316, 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <circle cx="6" cy="-4" r="4" fill="#58a6ff"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" /></circle>
+    <text x="18" y="0" fill="#f0f6fc" font-size="13" font-weight="700">SYNAPSE HARNESS</text>
+    <text x="0" y="24" fill="#c9d1d9" font-size="12">Memory: Isolated Project Cells</text>
+    <text x="0" y="46" fill="#c9d1d9" font-size="12">Checks: Playwright · Vitest · CI</text>
+    <text x="0" y="68" fill="#79c0ff" font-size="12">Gate:   Deterministic + Human Review</text>
+  </g>
+  <line x1="588" y1="52" x2="588" y2="146" stroke="#21262d" stroke-width="1" />
+  <g transform="translate(608, 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <circle cx="6" cy="-4" r="4" fill="#f0883e"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" /></circle>
+    <text x="18" y="0" fill="#f0f6fc" font-size="13" font-weight="700">LEADERSHIP &amp; OPS</text>
+    <text x="0" y="24" fill="#c9d1d9" font-size="12">NROTC: JSI · Bn N3 &amp; N5 Officer</text>
+    <text x="0" y="46" fill="#c9d1d9" font-size="12">OJT:   320h ISP Fiber &amp; Routing</text>
+    <text x="0" y="68" fill="#3fb950" font-size="12">Focus: Android &amp; Full-Stack Roles</text>
+  </g>
+  <rect x="24" y="150" width="792" height="4" rx="2" fill="#21262d" />
+  <rect x="24" y="150" width="220" height="4" rx="2" fill="#58a6ff"><animate attributeName="x" values="24;596;24" dur="6s" repeatCount="indefinite" /></rect>
+</svg>
