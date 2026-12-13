@@ -26,7 +26,7 @@ Clarin, Bohol, Philippines · [Email](mailto:kevinreylapiz@gmail.com) · [Portfo
 - Implemented CameraX capture, Room local persistence with explicit sync states (`pending`, `synced`, `failed`), optional GPS tagging, OSMDroid map layers (pins, clustering, heatmap), and Supabase backend sync.
 - Built an automated **PowerShell + ADB (`uiautomator`)** UI smoke-test suite covering authentication, detection, and navigation flows, plus a separate public project portal (**23/23** verification checks passing).
 - **Stack:** Kotlin, Jetpack Compose, MVVM, Hilt, TensorFlow Lite (YOLOv10n), CameraX, Room, OSMDroid, Supabase.
-- **Portal:** Astro, Cloudflare Workers ([Live portal](https://cacaoguard.cacaoguard.workers.dev)).
+- **Portal:** Astro, TypeScript, Leaflet, Cloudflare Workers, GitHub Actions ([Live portal](https://cacaoguard.cacaoguard.workers.dev)).
 
 ### SpendLore — Personal Expense Journal Web Application
 

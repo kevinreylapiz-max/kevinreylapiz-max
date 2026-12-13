@@ -21,7 +21,7 @@ CacaoGuard is an offline-first Android thesis application prototype for on-devic
 - **Architecture & offline sync:** Built with **MVVM** and **Hilt**, using Room for local persistence with explicit sync states (`pending`, `synced`, `failed`), optional GPS tagging, OSMDroid map layers (pins, clustering, heatmap), and Supabase backend sync.
 - **Automated verification:** Tested via a custom **PowerShell + ADB (`uiautomator`)** UI smoke-test suite covering authentication, detection, and navigation flows.
 - **Android technologies:** Kotlin · Jetpack Compose · MVVM · Hilt · TensorFlow Lite (YOLOv10n) · CameraX · Room · OSMDroid · Supabase.
-- **Project portal:** Astro · Cloudflare Workers; presents project context, app screens, field images, diagrams, results, limitations, and a system-demonstration video (23/23 verification checks passing on the latest recorded portal commit).
+- **Project portal:** Astro · TypeScript · Leaflet · Cloudflare Workers · GitHub Actions; presents project context, app screens, field images, privacy-scoped maps, diagrams, results, limitations, and a system-demonstration video (23/23 verification checks passing on the latest recorded portal commit).
 ## Scope & Boundaries
 
 - **Academic prototype:** Built for thesis exploration and software engineering development rather than validated commercial agricultural diagnostics.
