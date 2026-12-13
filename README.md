@@ -24,7 +24,7 @@
 
 4th-year **BS Computer Science** student at **Bohol Island State University (Clarin Campus)** building practical, offline-capable Android apps, full-stack web software, and deterministic AI-assisted engineering workflows.
 
-- **Edge ML & Mobile:** Defended an on-device TensorFlow Lite + Jetpack Compose thesis application (`CacaoGuard`) with Room persistence, offline OSMDroid mapping, and a public Astro companion portal.
+- **Edge ML & Mobile:** Defended an offline-first **MVVM + Hilt** Android thesis application (`CacaoGuard`) with on-device **YOLOv10n (TensorFlow Lite)** object detection, Room persistence, OSMDroid mapping, automated ADB UI smoke tests, and an Astro companion portal.
 - **Production Web & Security:** Shipped `SpendLore` with PostgreSQL Row-Level Security, TOTP authenticator MFA, and automated Vitest + Playwright CI checks.
 - **Leadership & Field Ops:** Naval ROTC Officer at BISU Clarin (Junior Staff Instructor, Battalion N3 & N5; Philippine Navy Reserve Force reservist) and 320 hours of ISP field networking OJT at DJTAL Network and Data Solution.
 
@@ -50,13 +50,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🌱 CacaoGuard <img src="https://img.shields.io/badge/DEFENDED_THESIS-238636?style=flat-square" alt="Defended Thesis" align="right" /></h3>
-      <p>Android prototype for cacao-pod image classification and geotagged detection records using on-device inference, offline maps, and an Astro companion portal (23/23 smoke &amp; build checks passing).</p>
-      <p><strong>Stack:</strong> <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>TFLite</code> · <code>CameraX</code> · <code>Room</code> · <code>OSMDroid</code> · <code>Astro</code></p>
+      <p>Offline-first <strong>MVVM + Hilt</strong> Android thesis prototype for on-device <strong>YOLOv10n (TFLite)</strong> cacao-pod object detection, Room-to-Supabase sync, offline OSMDroid maps, automated <strong>ADB UI smoke tests</strong>, and an Astro companion portal (23/23 portal checks passing).</p>
+      <p><strong>Stack:</strong> <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>MVVM</code> · <code>Hilt</code> · <code>YOLOv10n</code> · <code>TFLite</code> · <code>CameraX</code> · <code>Room</code> · <code>OSMDroid</code> · <code>ADB</code></p>
       <p>🌐 <a href="https://cacaoguard.cacaoguard.workers.dev"><strong>Live Portal</strong></a> · 📄 <a href="docs/CACAOGUARD_PORTAL.md">Portal Notes</a> · <a href="docs/CACAOGUARD_OVERVIEW.md">App Scope</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>💸 SpendLore <img src="https://img.shields.io/badge/LIVE_IN_PRODUCTION-1f6feb?style=flat-square" alt="Live" align="right" /></h3>
-      <p>Personal expense journal in PHP (<code>₱</code>) with analytics charts, date-filtered reports, TOTP MFA, PostgreSQL RLS, and optional BYO-AI insights.</p>
+      <p>Personal expense journal in Philippine Peso (<code>₱</code>) with analytics charts, date-filtered reports, TOTP MFA, PostgreSQL RLS, and optional BYO-AI insights.</p>
       <p><strong>Stack:</strong> <code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Supabase</code> · <code>PostgreSQL</code> · <code>Playwright</code> · <code>Vitest</code></p>
       <p>🚀 <a href="https://spendlore.vercel.app"><strong>Open Live App</strong></a> · Automated CI via GitHub Actions</p>
     </td>
@@ -70,8 +70,8 @@
     </td>
     <td width="50%" valign="top">
       <h3>🧠 SYNAPSE <img src="https://img.shields.io/badge/ACTIVE_SYSTEM-8957e5?style=flat-square" alt="Active System" align="right" /></h3>
-      <p>Human-directed AI engineering harness using isolated <strong>project cells</strong>, explicit acceptance criteria, and deterministic verification gates to prevent context bleed.</p>
-      <p><strong>Stack:</strong> <code>Agentic Workflows</code> · <code>Deterministic Checks</code> · <code>Evidence Gates</code></p>
+      <p>Local engineering harness in <strong>PowerShell &amp; JSON</strong> using isolated per-project Git <strong>cells</strong>, SHA-256 manifest context assembly, reusable <strong>ADB (<code>uiautomator</code>)</strong> UI smoke primitives, and human approval gates.</p>
+      <p><strong>Stack:</strong> <code>PowerShell</code> · <code>JSON</code> · <code>ADB uiautomator</code> · <code>SHA-256 Parity</code> · <code>Git Cells</code></p>
       <p>📐 <a href="docs/SYNAPSE_OVERVIEW.md"><strong>System Overview</strong></a> · <a href="AGENTIC_WORKFLOW.md">Workflow Spec</a></p>
     </td>
   </tr>
@@ -84,7 +84,7 @@
 ```mermaid
 flowchart LR
     A[Camera or image input] --> B[Android application]
-    B --> C[On-device TensorFlow Lite inference]
+    B --> C[On-device YOLOv10n TFLite detection]
     C --> D[Location-tagged detections]
     D --> E[Local detection history<br/>Room]
     D --> F[Map views<br/>OSMDroid]
@@ -128,9 +128,9 @@ flowchart TD
 
 | Domain | Technologies & Practices |
 | :--- | :--- |
-| **Mobile & Edge CV** | Kotlin, Jetpack Compose, CameraX, Room, OSMDroid, TensorFlow Lite, Roboflow, Ultralytics |
+| **Mobile & Edge CV** | Kotlin, Jetpack Compose, MVVM, Hilt, CameraX, Room, OSMDroid, TensorFlow Lite (YOLOv10n), Roboflow, Ultralytics |
 | **Full-Stack Web & Cloud** | React, TypeScript, Vite, Astro, Node.js, Express, PHP, PostgreSQL (RLS), Supabase, Cloudflare Workers, Vercel |
-| **Verification & Ops** | Playwright, Vitest, Python `unittest`, GitHub Actions CI, PowerShell Automation, ISP Field Networking |
+| **Verification & Ops** | ADB (`uiautomator`) UI Smoke Testing, Playwright, Vitest, Python `unittest`, GitHub Actions CI, PowerShell Automation, ISP Field Networking |
 
 ---
 
@@ -154,6 +154,6 @@ flowchart TD
 </div>
 
 <p align="center">
-  Open to junior software engineering and internship opportunities across Android and full-stack web development.<br />
+  Open to junior software engineering opportunities across Android, full-stack web, and applied AI development.<br />
   <a href="mailto:kevinreylapiz@gmail.com"><strong>kevinreylapiz@gmail.com</strong></a> · <a href="https://kevinreylapiz.vercel.app"><strong>kevinreylapiz.vercel.app</strong></a> · <a href="https://github.com/kevinreylapiz-max"><strong>github.com/kevinreylapiz-max</strong></a>
 </p>

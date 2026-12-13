@@ -11,26 +11,26 @@
 
 # Kevin Rey Lapiz
 
-**BS Computer Science Student · Android, Full-Stack Web & Human-Directed AI Engineering**  
+**Junior Software Engineer · Android, Full-Stack Web & Applied AI**  
 Clarin, Bohol, Philippines · [Email](mailto:kevinreylapiz@gmail.com) · [Portfolio](https://kevinreylapiz.vercel.app) · [GitHub](https://github.com/kevinreylapiz-max)
 
 ## Summary
 
-4th-year BS Computer Science student who builds offline-capable Android applications, full-stack web products, and human-directed AI-assisted engineering workflows. Experienced in mobile UI development, on-device machine learning, geotagged records, local databases, backend integration, responsive web development, testing, and Cloudflare deployment.
+4th-year BS Computer Science student (Expected 2027) building offline-first Android applications, full-stack web software, and deterministic AI-assisted engineering tooling. Experienced in Jetpack Compose, MVVM/Hilt architecture, on-device computer vision, local-to-cloud persistence, automated UI/browser testing, and edge web deployment.
 
 ## Projects
 
 ### CacaoGuard — Android Thesis Application
 
-- Built and defended an Android thesis prototype for cacao-pod image classification and location-tagged detection records.
-- Implemented camera and image capture, on-device TensorFlow Lite inference, Room local persistence, OSMDroid map views, geotagged history, and Supabase integration.
-- Added a separate public project portal that presents app screens, field images, project context, research results, a system demonstration, and scope limitations.
-- **Stack:** Kotlin, Jetpack Compose, TensorFlow Lite, CameraX, Room, OSMDroid, Supabase.
+- Built and defended an offline-first Android thesis prototype structured with **MVVM** and **Hilt** for on-device **YOLOv10n (TensorFlow Lite)** cacao-pod object detection (3 classes with confidence-threshold filtering) and geotagged field records.
+- Implemented CameraX capture, Room local persistence with explicit sync states (`pending`, `synced`, `failed`), optional GPS tagging, OSMDroid map layers (pins, clustering, heatmap), and Supabase backend sync.
+- Built an automated **PowerShell + ADB (`uiautomator`)** UI smoke-test suite covering authentication, detection, and navigation flows, plus a separate public project portal (**23/23** verification checks passing).
+- **Stack:** Kotlin, Jetpack Compose, MVVM, Hilt, TensorFlow Lite (YOLOv10n), CameraX, Room, OSMDroid, Supabase.
 - **Portal:** Astro, Cloudflare Workers ([Live portal](https://cacaoguard.cacaoguard.workers.dev)).
 
 ### SpendLore — Personal Expense Journal Web Application
 
-- Built and deployed a personal expense tracking web app with PHP currency formatting, analytics, date-based reports, searchable history, and deterministic exports.
+- Built and deployed a personal expense tracking web app with Philippine Peso (₱) currency formatting, analytics, date-based reports, searchable history, and deterministic exports.
 - Implemented authenticator TOTP MFA, PostgreSQL row-level security, optional bring-your-own-AI analysis, and automated unit, offline, and browser tests.
 - **Stack:** React, TypeScript, Vite, Supabase, PostgreSQL, Vitest, Playwright, GitHub Actions ([Live application](https://spendlore.vercel.app)).
 
@@ -40,10 +40,10 @@ Clarin, Bohol, Philippines · [Email](mailto:kevinreylapiz@gmail.com) · [Portfo
 - Designed for safety with dry-run previews and undo support so files are not deleted during normal operation.
 - **Stack:** Python Standard Library, `unittest` ([Repository](https://github.com/kevinreylapiz-max/SafeFileOrganizer)).
 
-### SYNAPSE — Human-Directed AI Engineering Workflow
+### SYNAPSE — Human-Directed AI Engineering Harness & Tooling
 
-- Developing a structured workflow for directing AI coding assistants with isolated project memory spaces (“cells”), explicit acceptance criteria, deterministic verification, traceable decisions, and human review gates.
-- Applied the workflow across application, portal, documentation, and verification work.
+- Engineered a local workflow harness in **PowerShell and JSON** to direct AI-assisted development using isolated per-project Git repositories (“cells”), a central project registry, and deterministic manifest-driven context assembly with SHA-256 parity checks.
+- Built reusable **ADB (`uiautomator`)** UI smoke-testing primitives (hierarchy XML validation, `logcat`, and screenshot capture) alongside prior-art lookup rules, traceable decision logs, and human approval gates.
 
 ## Experience
 
@@ -66,7 +66,7 @@ Department of Naval Science and Tactics · **2023–Present**
 ## Education
 
 **Bachelor of Science in Computer Science (4th Year)**  
-Bohol Island State University — Clarin Campus · **2023–Present**
+Bohol Island State University — Clarin Campus · **2023–Present (Expected Graduation: 2027)**
 
 **Senior High School — Technical-Vocational Track (Computer Systems Servicing)**  
 Clarin National School of Fisheries · **2021–2023** · **With Honor**
@@ -74,9 +74,9 @@ Clarin National School of Fisheries · **2021–2023** · **With Honor**
 ## Technical Skills
 
 - **Languages:** Kotlin, TypeScript, JavaScript, Python, SQL, PHP
-- **Mobile & Web:** Android, Jetpack Compose, CameraX, React, Vite, Astro, HTML/CSS
+- **Mobile & Web:** Android, Jetpack Compose, MVVM, Hilt, CameraX, React, Vite, Astro, HTML/CSS
 - **Backend & Databases:** Supabase, PostgreSQL, Node.js, Express, Room, SQLite, MySQL
-- **AI & Computer Vision:** TensorFlow Lite, Roboflow, Ultralytics
+- **AI & Computer Vision:** TensorFlow Lite, YOLOv10n, Roboflow, Ultralytics
 - **Maps & Hosting:** OSMDroid, Vercel, Cloudflare Workers
-- **Testing & DevOps:** Vitest, Playwright, `unittest`, Git, GitHub Actions
-- **Systems & Automation:** Linux/Windows workflows, PowerShell
+- **Testing & DevOps:** ADB / `uiautomator`, Vitest, Playwright, `unittest`, Git, GitHub Actions
+- **Systems & Automation:** PowerShell, Linux/Windows workflows

@@ -13,15 +13,15 @@
 
 ## Summary
 
-CacaoGuard is an Android thesis application prototype for cacao-pod image classification and location-tagged detection records. It was developed and defended as an academic thesis project, with continued maintenance and a companion public project portal.
+CacaoGuard is an offline-first Android thesis application prototype for on-device cacao-pod object detection (YOLOv10n) and location-tagged field records. It was developed and defended as an academic thesis project, with continued post-ship maintenance, automated ADB UI smoke testing, and a companion public project portal.
 
 ## Capabilities & Stack
 
-- **Capture & inference:** Camera/image input paired with on-device TensorFlow Lite classification.
-- **Records & maps:** Location-tagged detection entries, local history persistence, interactive map views, and backend integration.
-- **Android technologies:** Kotlin · Jetpack Compose · TensorFlow Lite · CameraX · Room · OSMDroid · Supabase.
-- **Project portal:** Astro · Cloudflare Workers; presents project context, app screens, field images, diagrams, results, limitations, and a system-demonstration video.
-
+- **Capture & on-device inference:** CameraX capture paired with on-device **YOLOv10n (TensorFlow Lite)** object detection across three classes (black pod rot, mirid damage, healthy) with confidence-threshold filtering.
+- **Architecture & offline sync:** Built with **MVVM** and **Hilt**, using Room for local persistence with explicit sync states (`pending`, `synced`, `failed`), optional GPS tagging, OSMDroid map layers (pins, clustering, heatmap), and Supabase backend sync.
+- **Automated verification:** Tested via a custom **PowerShell + ADB (`uiautomator`)** UI smoke-test suite covering authentication, detection, and navigation flows.
+- **Android technologies:** Kotlin · Jetpack Compose · MVVM · Hilt · TensorFlow Lite (YOLOv10n) · CameraX · Room · OSMDroid · Supabase.
+- **Project portal:** Astro · Cloudflare Workers; presents project context, app screens, field images, diagrams, results, limitations, and a system-demonstration video (23/23 verification checks passing on the latest recorded portal commit).
 ## Scope & Boundaries
 
 - **Academic prototype:** Built for thesis exploration and software engineering development rather than validated commercial agricultural diagnostics.

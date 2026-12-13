@@ -13,14 +13,13 @@
 
 ## Summary
 
-SYNAPSE is an evolving, human-directed AI engineering workflow and verification harness designed to keep problem framing, acceptance criteria, deterministic checks, and final approval under human control.
+SYNAPSE is an evolving, human-directed AI engineering harness and verification toolkit built in PowerShell and JSON. It keeps problem framing, prior-art lookup, deterministic checks, and final ship approval under human control.
 
 ## Key Concepts
 
-- **Human-Directed Control:** AI assists with planning, drafting, and analysis, while the engineer defines scope, runs checks, reviews evidence, and decides what is accepted.
-- **Project Cells:** Isolated project-specific memory and continuity spaces that keep state, decisions, checkpoints, and work items separated across projects (such as CacaoGuard) to avoid cross-project context bleed.
-- **Structured Discipline:** Uses explicit change/decision tracking, modular context assembly, and verification checks so progress stays traceable and reviewable.
-
+- **Human-Directed Control:** AI assists with planning, drafting, and analysis, while the engineer defines scope, runs shell checks, inspects evidence, and owns final acceptance at every ship gate.
+- **Isolated Project Cells:** Per-project Git repositories tracked through a central JSON registry (`registry.json`) that keep checkpoints, decisions, and work items separated across projects (such as CacaoGuard and SafeFileOrganizer) to prevent cross-project context bleed.
+- **Deterministic Assembly & Verification:** Manifest-driven context/kernel builds verified with SHA-256 byte-parity checks, paired with reusable **ADB (`uiautomator`)** UI smoke-testing primitives (`window_dump.xml`, `logcat`, and screenshot checks).
 ## Boundaries
 
 SYNAPSE is an active engineering system in development, not a claim of full autonomy or guaranteed output correctness. Core implementation, prompts, and project cells remain private.
