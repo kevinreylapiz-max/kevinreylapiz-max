@@ -1,0 +1,49 @@
+name: Refresh Contribution Gallery
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contrib-gallery-sync
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Regenerate live contribution SVGs
+        env:
+          GH_OWNER: kevinreylapiz-max
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-contrib-gallery.mjs --fetch-env
+
+      - name: Verify all SVGs and links
+        shell: pwsh
+        run: ./scripts/verify-portfolio.ps1
+
+      - name: Commit refreshed gallery if changed
+        run: |
+          if [ -z "$(git status --porcelain data assets/gallery docs/CONTRIBUTION_GALLERY.md)" ]; then
+            echo "No gallery changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json assets/gallery docs/CONTRIBUTION_GALLERY.md
+          git commit -m "chore(gallery): refresh live contribution SVGs"
+          git push
