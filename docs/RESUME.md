@@ -44,6 +44,7 @@ Clarin, Bohol, Philippines · [Email](mailto:kevinreylapiz@gmail.com) · [Portfo
 
 - Engineered a local workflow harness in **PowerShell and JSON** to direct AI-assisted development using isolated per-project Git repositories (“cells”), a central project registry, and deterministic manifest-driven context assembly with SHA-256 parity checks.
 - Built reusable **ADB (`uiautomator`)** UI smoke-testing primitives (hierarchy XML validation, `logcat`, and screenshot capture) alongside prior-art lookup rules, traceable decision logs, and human approval gates.
+- Added a **v3.8** read-only Command Center (**Command Deck**, **Living Brain**, **Memory & Governance**) with `Ctrl+K` focus-trapped navigation, ARIA tab wiring, tokenized CSS, `prefers-reduced-motion` support, modular JIT `skills/*.md` checklists, a fail-closed 11-check `doctor` audit, outbound secret redaction, and a 12-check automated Node/headless-browser QA suite.
 
 ## Experience
 

@@ -20,6 +20,9 @@ SYNAPSE is an evolving, human-directed AI engineering harness and verification t
 - **Human-Directed Control:** AI assists with planning, drafting, and analysis, while the engineer defines scope, runs shell checks, inspects evidence, and owns final acceptance at every ship gate.
 - **Isolated Project Cells:** Per-project Git repositories tracked through a central JSON registry (`registry.json`) that keep checkpoints, decisions, and work items separated across projects (such as CacaoGuard and SafeFileOrganizer) to prevent cross-project context bleed.
 - **Deterministic Assembly & Verification:** Manifest-driven context/kernel builds verified with SHA-256 byte-parity checks, paired with reusable **ADB (`uiautomator`)** UI smoke-testing primitives (`window_dump.xml`, `logcat`, and screenshot checks).
+- **Three-View Read-Only Command Center (v3.8):** Local browser interface combining **Command Deck** (cell status and packet builder), **Living Brain** (interactive architecture/dependency graph), and **Memory & Governance** (decisions, observations, backlog, and skills) with keyboard `Ctrl+K` navigation, `tablist`/`tabpanel` ARIA wiring, tokenized CSS, and `prefers-reduced-motion` support.
+- **JIT Skills & Automated Verification Gates:** Modular single-file `skills/*.md` checklists loaded within packet budgets, paired with a fail-closed 11-check `doctor` audit, a 12-check automated QA suite (syntax, data contract, full-stylesheet CSS token audit, ARIA/assets, privacy scan, headless browser E2E, geometry, routing, and packet contracts), and outbound secret/path redaction.
+
 ## Boundaries
 
 SYNAPSE is an active engineering system in development, not a claim of full autonomy or guaranteed output correctness. Core implementation, prompts, and project cells remain private.

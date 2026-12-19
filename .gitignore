@@ -1,0 +1,18 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Local visitor tracker runtime data
+data/
+visitors.json
+
+# Dependencies & build output
+node_modules/
+
+# Logs, temp & OS files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
