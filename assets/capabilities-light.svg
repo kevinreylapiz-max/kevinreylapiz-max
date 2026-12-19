@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="100%" role="img" aria-label="Core engineering capabilities">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="100%" role="img" aria-label="Core skills grouped into three clear areas">
   <rect x="0.5" y="0.5" width="879" height="147" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
   <line x1="294" y1="22" x2="294" y2="126" stroke="#D0D7DE" stroke-width="1" />
   <line x1="586" y1="22" x2="586" y2="126" stroke="#D0D7DE" stroke-width="1" />
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="28" y="46" fill="#1F2328" font-size="13.5" font-weight="700">Applied AI &amp; Edge CV</text>
-    <text x="28" y="72" fill="#424A53" font-size="12">YOLOv10n (TFLite), Ultralytics</text>
-    <text x="28" y="94" fill="#424A53" font-size="12">Roboflow datasets &amp; evaluation</text>
-    <text x="28" y="116" fill="#57606A" font-size="12">Fenced multi-AI QA workflows</text>
+    <text x="28" y="46" fill="#1F2328" font-size="13.5" font-weight="700">AI &amp; Computer Vision</text>
+    <text x="28" y="72" fill="#424A53" font-size="12">Offline object detection (YOLOv10n)</text>
+    <text x="28" y="94" fill="#424A53" font-size="12">Datasets &amp; model testing</text>
+    <text x="28" y="116" fill="#57606A" font-size="12">Safe, tested AI dev workflows</text>
 
-    <text x="322" y="46" fill="#1F2328" font-size="13.5" font-weight="700">Front-End &amp; UI/UX</text>
+    <text x="322" y="46" fill="#1F2328" font-size="13.5" font-weight="700">Web Design &amp; UI/UX</text>
     <text x="322" y="72" fill="#424A53" font-size="12">React, TypeScript, Vite, Astro</text>
-    <text x="322" y="94" fill="#424A53" font-size="12">Jetpack Compose &amp; tokenized CSS</text>
-    <text x="322" y="116" fill="#57606A" font-size="12">ARIA, focus traps, dark/light SVGs</text>
+    <text x="322" y="94" fill="#424A53" font-size="12">Accessible keyboard &amp; screen reader UI</text>
+    <text x="322" y="116" fill="#57606A" font-size="12">Dark/light themes &amp; clean layouts</text>
 
-    <text x="614" y="46" fill="#1F2328" font-size="13.5" font-weight="700">Mobile, Backend &amp; Ops</text>
-    <text x="614" y="72" fill="#424A53" font-size="12">Kotlin, MVVM, Hilt, Room, OSMDroid</text>
-    <text x="614" y="94" fill="#424A53" font-size="12">Supabase, Postgres RLS, TOTP MFA</text>
-    <text x="614" y="116" fill="#57606A" font-size="12">Playwright, Vitest, CI, PowerShell</text>
+    <text x="614" y="46" fill="#1F2328" font-size="13.5" font-weight="700">Mobile, Data &amp; Automation</text>
+    <text x="614" y="72" fill="#424A53" font-size="12">Android (Kotlin, Compose, Room)</text>
+    <text x="614" y="94" fill="#424A53" font-size="12">Supabase, Postgres security, login MFA</text>
+    <text x="614" y="116" fill="#57606A" font-size="12">Automated tests, CI &amp; PowerShell</text>
   </g>
 </svg>
