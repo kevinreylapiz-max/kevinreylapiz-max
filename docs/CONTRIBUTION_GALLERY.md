@@ -24,24 +24,24 @@
 ---
 <!-- PORTFOLIO-NAV-END -->
 
-# Contribution Visual Ladder (32 Live Specimens)
+# Contribution Visual Gallery (16 Verified Specimens)
 
-Every SVG below is generated directly from live GitHub GraphQL data for **`kevinreylapiz-max`** using the strict 13-token **AI Systems Lab v5** dark and light palettes, pure CSS keyframes (zero SMIL), `prefers-reduced-motion` fallbacks, and minimum `11.5px` typography.
+Curated and audited for **trust at first glance**: trimmed from the initial 32 prototypes down to **16 verified, live-data SVGs** wired to GitHub GraphQL (`kevinreylapiz-max`). Every chart uses the strict 13-token **AI Systems Lab v5** dark and light palettes, explicit `<clipPath>` bounds, normalized `pathLength="100"` CSS animations (zero SMIL), `prefers-reduced-motion` fallbacks, and minimum `11.5px` typography.
 
 | Total (YTD) | Current Streak | Longest Streak | Active Days | Peak Day | Public Repos | Synced (UTC) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **746** | **41d** | **41d** | **80 / 371** | **96** (`2026-12-14`) | **2** | `2026-12-19 15:29` |
 
 <p align="center">
-  <a href="#tier-1-common"><strong>Common (5)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-2-uncommon"><strong>Uncommon (5)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-3-rare"><strong>Rare (6)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-4-epic"><strong>Epic (6)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-5-legendary"><strong>Legendary (5)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-6-mythic"><strong>Mythic (5)</strong></a>
+  <a href="#tier-1-foundations"><strong>Foundations (4)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-2-telemetry"><strong>Telemetry (4)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-3-analytical"><strong>Analytical (4)</strong></a> &nbsp;&#183;&nbsp;   <a href="#tier-4-flagships"><strong>Flagships (4)</strong></a>
 </p>
 
 ---
 
-## Tier 1 Common
+## Tier 1 Foundations
 
 ### 01 AI Lab Signal Heatmap
-*Common · Static · Native Theme* - Classic 53x7 calendar mapped to strict v5 luminance buckets.
+*Foundations · Static · Native Baseline* — Dynamic 52-54 week calendar mapped to strict v5 luminance buckets.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/01-signal-heatmap-dark.svg" />
@@ -49,303 +49,151 @@ Every SVG below is generated directly from live GitHub GraphQL data for **`kevin
   <img width="100%" src="../assets/gallery/01-signal-heatmap-dark.svg" alt="AI Lab Signal Heatmap" />
 </picture>
 
-### 02 Neural Cyan-Cobalt Ramp
-*Common · Static · Color Theme* - Monochrome cyan intensity steps with crisp active outlines.
+### 02 Precision Dot Matrix
+*Foundations · Static · Precision Blueprint* — Sqrt-scaled circles aligned identically to calendar month ticks.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/02-cyan-cobalt-mono-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/02-cyan-cobalt-mono-light.svg" />
-  <img width="100%" src="../assets/gallery/02-cyan-cobalt-mono-dark.svg" alt="Neural Cyan-Cobalt Ramp" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/02-minimal-dot-matrix-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/02-minimal-dot-matrix-light.svg" />
+  <img width="100%" src="../assets/gallery/02-minimal-dot-matrix-dark.svg" alt="Precision Dot Matrix" />
 </picture>
 
-### 03 Precision Dot Matrix
-*Common · Static · Color Theme* - Sqrt-scaled circles on an architectural blueprint grid.
+### 03 Binary Commit Barcode
+*Foundations · Static · Continuity Ledger* — Daily continuity strip with month markers and clean bar spacing.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/03-minimal-dot-matrix-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/03-minimal-dot-matrix-light.svg" />
-  <img width="100%" src="../assets/gallery/03-minimal-dot-matrix-dark.svg" alt="Precision Dot Matrix" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/03-binary-ledger-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/03-binary-ledger-light.svg" />
+  <img width="100%" src="../assets/gallery/03-binary-ledger-dark.svg" alt="Binary Commit Barcode" />
 </picture>
 
-### 04 Binary Commit Barcode
-*Common · Static · Original* - 371-day continuity ledger exposing active runs vs gaps.
+### 04 Monthly Aggregate Ribbon
+*Foundations · Static · Aggregate View* — 13 capsule gauges strictly clamped with unique month labels.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/04-binary-ledger-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/04-binary-ledger-light.svg" />
-  <img width="100%" src="../assets/gallery/04-binary-ledger-dark.svg" alt="Binary Commit Barcode" />
-</picture>
-
-### 05 Monthly Aggregate Ribbon
-*Common · Static · Original* - 13 capsule gauges comparing total monthly output.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/05-monthly-pill-ribbon-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/05-monthly-pill-ribbon-light.svg" />
-  <img width="100%" src="../assets/gallery/05-monthly-pill-ribbon-dark.svg" alt="Monthly Aggregate Ribbon" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/04-monthly-pill-ribbon-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/04-monthly-pill-ribbon-light.svg" />
+  <img width="100%" src="../assets/gallery/04-monthly-pill-ribbon-dark.svg" alt="Monthly Aggregate Ribbon" />
 </picture>
 
 ---
 
-## Tier 2 Uncommon
+## Tier 2 Telemetry
 
-### 06 Weekday Cadence Bars
-*Uncommon · Static · Analytical* - Distribution of engineering output by day of week.
+### 05 Weekday Cadence Bars
+*Telemetry · Static · Analytical Telemetry* — Output distribution across days of the week with share & active days.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/06-weekday-radar-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/06-weekday-radar-light.svg" />
-  <img width="100%" src="../assets/gallery/06-weekday-radar-dark.svg" alt="Weekday Cadence Bars" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/05-weekday-cadence-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/05-weekday-cadence-light.svg" />
+  <img width="100%" src="../assets/gallery/05-weekday-cadence-dark.svg" alt="Weekday Cadence Bars" />
 </picture>
 
-### 07 YTD Cumulative Growth Curve
-*Uncommon · Static · Analytical* - Running contribution sum across all 53 weeks.
+### 06 YTD Cumulative Growth Curve
+*Telemetry · Static · Analytical Telemetry* — Running contribution total across every week in the rolling window.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/07-cumulative-curve-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/07-cumulative-curve-light.svg" />
-  <img width="100%" src="../assets/gallery/07-cumulative-curve-dark.svg" alt="YTD Cumulative Growth Curve" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/06-cumulative-curve-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/06-cumulative-curve-light.svg" />
+  <img width="100%" src="../assets/gallery/06-cumulative-curve-dark.svg" alt="YTD Cumulative Growth Curve" />
 </picture>
 
-### 08 Contribution Mix Telemetry
-*Uncommon · Static · Analytical* - Public vs private breakdown from live GraphQL.
+### 07 Contribution Mix Telemetry
+*Telemetry · Static · Client Trust Breakdown* — True-proportion breakdown of private, commit, PR, repo, and issue activity.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/08-stacked-activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/08-stacked-activity-light.svg" />
-  <img width="100%" src="../assets/gallery/08-stacked-activity-dark.svg" alt="Contribution Mix Telemetry" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/07-contribution-mix-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/07-contribution-mix-light.svg" />
+  <img width="100%" src="../assets/gallery/07-contribution-mix-dark.svg" alt="Contribution Mix Telemetry" />
 </picture>
 
-### 09 53-Week Velocity Histogram
-*Uncommon · Static · Analytical* - Weekly bar chart with 4-week rolling average trend.
+### 08 53-Week Velocity Histogram
+*Telemetry · Static · Analytical Telemetry* — Weekly bar chart with 4-week rolling average and non-overlapping legend.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/09-weekly-bars-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/09-weekly-bars-light.svg" />
-  <img width="100%" src="../assets/gallery/09-weekly-bars-dark.svg" alt="53-Week Velocity Histogram" />
-</picture>
-
-### 10 Streak & Spike Timeline
-*Uncommon · Static · Original* - Chronological spans of continuous coding runs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/10-streak-timeline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/10-streak-timeline-light.svg" />
-  <img width="100%" src="../assets/gallery/10-streak-timeline-dark.svg" alt="Streak &amp; Spike Timeline" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/08-weekly-velocity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/08-weekly-velocity-light.svg" />
+  <img width="100%" src="../assets/gallery/08-weekly-velocity-dark.svg" alt="53-Week Velocity Histogram" />
 </picture>
 
 ---
 
-## Tier 3 Rare
+## Tier 3 Analytical
 
-### 11 Live Audio Equalizer
-*Rare · Motion · Open-Source Inspired (contribution-fx)* - Weekly spectrum bars pulsing with staggered CSS phase.
+### 09 Streak & Spike Timeline
+*Analytical · Static · Cadence History* — Chronological continuous coding runs with clamped peak & month axis.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/11-equalizer-bars-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/11-equalizer-bars-light.svg" />
-  <img width="100%" src="../assets/gallery/11-equalizer-bars-dark.svg" alt="Live Audio Equalizer" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/09-streak-timeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/09-streak-timeline-light.svg" />
+  <img width="100%" src="../assets/gallery/09-streak-timeline-dark.svg" alt="Streak &amp; Spike Timeline" />
 </picture>
 
-### 12 OHLC Candlestick Feed
-*Rare · Motion · Open-Source Inspired (contribution-fx)* - Each week mapped as min/max wick and open/close candle.
+### 10 Topographic Ridgeline
+*Analytical · Static · Elevation View* — Clean static terrain profile of daily intensity across the last 8 months.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/12-candlestick-fx-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/12-candlestick-fx-light.svg" />
-  <img width="100%" src="../assets/gallery/12-candlestick-fx-dark.svg" alt="OHLC Candlestick Feed" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/10-topographic-ridgeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/10-topographic-ridgeline-light.svg" />
+  <img width="100%" src="../assets/gallery/10-topographic-ridgeline-dark.svg" alt="Topographic Ridgeline" />
 </picture>
 
-### 13 Peak-Origin Ripple Wave
-*Rare · Motion · Open-Source Inspired (contribution-fx)* - CSS phase wave radiating from your highest commit day.
+### 11 KPI Telemetry Status Board
+*Analytical · Motion · Systems Monitor* — Clean live metrics cards with crisp separators and subtle status pulse.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/13-ripple-grid-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/13-ripple-grid-light.svg" />
-  <img width="100%" src="../assets/gallery/13-ripple-grid-dark.svg" alt="Peak-Origin Ripple Wave" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/11-kpi-telemetry-board-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/11-kpi-telemetry-board-light.svg" />
+  <img width="100%" src="../assets/gallery/11-kpi-telemetry-board-dark.svg" alt="KPI Telemetry Status Board" />
 </picture>
 
-### 14 Diagonal Phase Shimmer
-*Rare · Motion · Open-Source Inspired (contribution-fx)* - Real grid lit by soft diagonal cyan-indigo sweeps.
+### 12 Lab Oscilloscope Trace
+*Analytical · Motion · Lab Instrument* — Single normalized pathLength sweep over a real daily CRT graticule.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/14-neon-shimmer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/14-neon-shimmer-light.svg" />
-  <img width="100%" src="../assets/gallery/14-neon-shimmer-dark.svg" alt="Diagonal Phase Shimmer" />
-</picture>
-
-### 15 Split-Flap Telemetry Board
-*Rare · Motion · Open-Source Inspired (contribution-fx)* - Airport-style monospace flip tiles synced to live totals.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/15-splitflap-kpi-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/15-splitflap-kpi-light.svg" />
-  <img width="100%" src="../assets/gallery/15-splitflap-kpi-dark.svg" alt="Split-Flap Telemetry Board" />
-</picture>
-
-### 16 Classic Snake Trace
-*Rare · Motion · Open-Source Inspired (Platane/snk)* - Iconic snake sweep across real activity (benchmark vs #32).
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/16-classic-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/16-classic-snake-light.svg" />
-  <img width="100%" src="../assets/gallery/16-classic-snake-dark.svg" alt="Classic Snake Trace" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/12-oscilloscope-trace-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/12-oscilloscope-trace-light.svg" />
+  <img width="100%" src="../assets/gallery/12-oscilloscope-trace-dark.svg" alt="Lab Oscilloscope Trace" />
 </picture>
 
 ---
 
-## Tier 4 Epic
+## Tier 4 Flagships
 
-### 17 3D Isometric Skyline
-*Epic · Motion · Open-Source Inspired (3d-contrib)* - Real 53x7 calendar extruded into an isometric cityscape.
+### 13 Centered Isometric Skyline
+*Flagships · Motion · 3D Projection* — Gap-free centered 27x7 oblique extrusion with clamped peaks & glow caps.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/17-isometric-skyline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/17-isometric-skyline-light.svg" />
-  <img width="100%" src="../assets/gallery/17-isometric-skyline-dark.svg" alt="3D Isometric Skyline" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/13-isometric-skyline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/13-isometric-skyline-light.svg" />
+  <img width="100%" src="../assets/gallery/13-isometric-skyline-dark.svg" alt="Centered Isometric Skyline" />
 </picture>
 
-### 18 Conway Game of Life B3/S23
-*Epic · Motion · Open-Source Inspired (contribution-life)* - Real commit seed evolving across 3 automaton generations.
+### 14 PCB Circuit Signal Trace
+*Flagships · Motion · Hardware Aesthetic* — Orthogonal Manhattan bus routed ON TOP of each week peak cell.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/18-game-of-life-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/18-game-of-life-light.svg" />
-  <img width="100%" src="../assets/gallery/18-game-of-life-dark.svg" alt="Conway Game of Life B3/S23" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/14-pcb-circuit-trace-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/14-pcb-circuit-trace-light.svg" />
+  <img width="100%" src="../assets/gallery/14-pcb-circuit-trace-dark.svg" alt="PCB Circuit Signal Trace" />
 </picture>
 
-### 19 Commit Constellation Map
-*Epic · Motion · Open-Source Inspired (contribution-fx)* - Top active days linked as star nodes with CSS twinkle.
+### 15 Neural Weight Network
+*Flagships · Motion · Applied-AI Architecture* — 4-layer DAG summing ALL 53+ weeks, real bucket counts & live outputs.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/19-constellation-map-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/19-constellation-map-light.svg" />
-  <img width="100%" src="../assets/gallery/19-constellation-map-dark.svg" alt="Commit Constellation Map" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/15-neural-weight-network-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/15-neural-weight-network-light.svg" />
+  <img width="100%" src="../assets/gallery/15-neural-weight-network-dark.svg" alt="Neural Weight Network" />
 </picture>
 
-### 20 PCB Circuit Signal Trace
-*Epic · Motion · Open-Source Inspired (contribution-fx)* - High-activity weeks routed as orthogonal circuit pulses.
+### 16 AI Systems Lab Telemetry Pulse — **Recommended Flagship (Active on README)**
+*Flagships · Motion · Recommended #1 Flagship* — Dynamic grid + orthogonal peak trace on top + overflow-safe KPI strip.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/20-circuit-pcb-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/20-circuit-pcb-light.svg" />
-  <img width="100%" src="../assets/gallery/20-circuit-pcb-dark.svg" alt="PCB Circuit Signal Trace" />
-</picture>
-
-### 21 Polar Year Radar Dial
-*Epic · Motion · Original* - 371-day polar plot swept by a rotating CSS beam.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/21-radar-sweep-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/21-radar-sweep-light.svg" />
-  <img width="100%" src="../assets/gallery/21-radar-sweep-dark.svg" alt="Polar Year Radar Dial" />
-</picture>
-
-### 22 Topographic Ridgeline
-*Epic · Motion · Original* - Overlapping monthly commit terrain waves.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/22-ridgeline-elevation-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/22-ridgeline-elevation-light.svg" />
-  <img width="100%" src="../assets/gallery/22-ridgeline-elevation-dark.svg" alt="Topographic Ridgeline" />
-</picture>
-
----
-
-## Tier 5 Legendary
-
-### 23 Falling Tetromino Mosaic
-*Legendary · Motion · Open-Source Inspired (graph-art)* - Real beveled commit grid with animated falling pieces.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/23-tetris-drop-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/23-tetris-drop-light.svg" />
-  <img width="100%" src="../assets/gallery/23-tetris-drop-dark.svg" alt="Falling Tetromino Mosaic" />
-</picture>
-
-### 24 Vector Breakout Arena
-*Legendary · Motion · Open-Source Inspired (github-breakout)* - Real bricks + animated paddle & ball trajectory arc.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/24-breakout-grid-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/24-breakout-grid-light.svg" />
-  <img width="100%" src="../assets/gallery/24-breakout-grid-dark.svg" alt="Vector Breakout Arena" />
-</picture>
-
-### 25 Neural Weight Network
-*Legendary · Motion · Original* - 4-layer DAG encoding real quarters, buckets & output KPIs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/25-neural-flow-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/25-neural-flow-light.svg" />
-  <img width="100%" src="../assets/gallery/25-neural-flow-dark.svg" alt="Neural Weight Network" />
-</picture>
-
-### 26 DNA Double Helix Strand
-*Legendary · Motion · Original* - 53 weeks twisted into pulsing activity base pairs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/26-dna-helix-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/26-dna-helix-light.svg" />
-  <img width="100%" src="../assets/gallery/26-dna-helix-dark.svg" alt="DNA Double Helix Strand" />
-</picture>
-
-### 27 Lab Oscilloscope Trace
-*Legendary · Motion · Original* - CRT graticule plotting live daily spikes & streak run.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/27-oscilloscope-ecg-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/27-oscilloscope-ecg-light.svg" />
-  <img width="100%" src="../assets/gallery/27-oscilloscope-ecg-dark.svg" alt="Lab Oscilloscope Trace" />
-</picture>
-
----
-
-## Tier 6 Mythic
-
-### 28 Orbital Commit Orrery
-*Mythic · Motion · Original* - Quarterly orbits carrying moons sized to real volume.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/28-orbital-orrery-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/28-orbital-orrery-light.svg" />
-  <img width="100%" src="../assets/gallery/28-orbital-orrery-dark.svg" alt="Orbital Commit Orrery" />
-</picture>
-
-### 29 Engineering Transit Map
-*Mythic · Motion · Original* - Year routed as metro lines with stations & moving train.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/29-subway-transit-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/29-subway-transit-light.svg" />
-  <img width="100%" src="../assets/gallery/29-subway-transit-dark.svg" alt="Engineering Transit Map" />
-</picture>
-
-### 30 Lab Telemetry Rain
-*Mythic · Motion · Original* - Weekly monospace rain columns framing pinned live KPIs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/30-matrix-telemetry-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/30-matrix-telemetry-light.svg" />
-  <img width="100%" src="../assets/gallery/30-matrix-telemetry-dark.svg" alt="Lab Telemetry Rain" />
-</picture>
-
-### 31 Isobaric Contour Field
-*Mythic · Motion · Original* - Gaussian density contour rings mapped from real peaks.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/31-topographic-heatmap-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/31-topographic-heatmap-light.svg" />
-  <img width="100%" src="../assets/gallery/31-topographic-heatmap-dark.svg" alt="Isobaric Contour Field" />
-</picture>
-
-### 32 AI Systems Lab Telemetry Pulse - **Recommended Flagship (Active on README)**
-*Mythic · Motion · Recommended #1 Hybrid* - Circuit-trace 53x7 grid + split-flap live KPI telemetry strip.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/32-hybrid-telemetry-pulse-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/32-hybrid-telemetry-pulse-light.svg" />
-  <img width="100%" src="../assets/gallery/32-hybrid-telemetry-pulse-dark.svg" alt="AI Systems Lab Telemetry Pulse" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/16-hybrid-telemetry-pulse-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/16-hybrid-telemetry-pulse-light.svg" />
+  <img width="100%" src="../assets/gallery/16-hybrid-telemetry-pulse-dark.svg" alt="AI Systems Lab Telemetry Pulse" />
 </picture>
 
 ---
