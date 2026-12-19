@@ -1,45 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 160" width="100%" role="img" aria-label="Core craft areas">
-  <rect x="0.5" y="0.5" width="879" height="159" rx="12" fill="#0B0B0D" stroke="#272730" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="100%" role="img" aria-label="Core engineering capability domains">
+  <rect x="0.5" y="0.5" width="879" height="155" rx="12" fill="#080B12" stroke="#222E44" stroke-width="1" />
 
-  <!-- Card A -->
-  <rect x="24" y="20" width="266" height="120" rx="9" fill="#121216" stroke="#272730" stroke-width="1" />
-  <g stroke="#FF5A36" stroke-width="1.4" fill="none">
-    <path d="M 42 44 L 42 36 L 50 36" />
-    <path d="M 52 36 L 60 36 L 60 44" />
-    <path d="M 42 48 L 42 54 L 50 54" />
-    <path d="M 52 54 L 60 54 L 60 48" />
+  <rect x="24" y="18" width="266" height="120" rx="9" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+  <g stroke="#38BDF8" stroke-width="1.4" fill="none">
+    <path d="M 42 42 L 42 34 L 50 34" />
+    <path d="M 52 34 L 60 34 L 60 42" />
+    <path d="M 42 46 L 42 52 L 50 52" />
+    <path d="M 52 52 L 60 52 L 60 46" />
   </g>
-  <text x="272" y="48" text-anchor="end" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">A</text>
+  <text x="272" y="46" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="42" y="79" fill="#F5F5F4" font-size="13.5" font-weight="700">AI &amp; Computer Vision</text>
-    <text x="42" y="102" fill="#C4C4CC" font-size="12">On-device YOLOv10n (TFLite)</text>
-    <text x="42" y="122" fill="#8E8E99" font-size="12">Datasets, testing &amp; safe loops</text>
-  </g>
-
-  <!-- Card B -->
-  <rect x="307" y="20" width="266" height="120" rx="9" fill="#121216" stroke="#272730" stroke-width="1" />
-  <g stroke="#FF5A36" stroke-width="1.4" fill="none">
-    <rect x="325" y="36" width="18" height="10" rx="2" />
-    <path d="M 325 51 L 343 51" />
-    <path d="M 325 55 L 337 55" />
-  </g>
-  <text x="555" y="48" text-anchor="end" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">B</text>
-  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="325" y="79" fill="#F5F5F4" font-size="13.5" font-weight="700">Interface &amp; Design Systems</text>
-    <text x="325" y="102" fill="#C4C4CC" font-size="12">React, TypeScript, Vite, Astro</text>
-    <text x="325" y="122" fill="#8E8E99" font-size="12">Tokens, ARIA &amp; keyboard nav</text>
+    <text x="42" y="77" fill="#F0F6FC" font-size="13.5" font-weight="700">Applied AI &amp; Vision</text>
+    <text x="42" y="100" fill="#C6D3E3" font-size="12">On-device YOLOv10n (TFLite)</text>
+    <text x="42" y="120" fill="#8A9BB5" font-size="12">Datasets, evals &amp; gated loops</text>
   </g>
 
-  <!-- Card C -->
-  <rect x="590" y="20" width="266" height="120" rx="9" fill="#121216" stroke="#272730" stroke-width="1" />
-  <g stroke="#FF5A36" stroke-width="1.4" fill="none" stroke-linecap="round">
-    <path d="M 608 39 L 614 45 L 608 51" />
-    <line x1="618" y1="51" x2="626" y2="51" />
+  <rect x="307" y="18" width="266" height="120" rx="9" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+  <g stroke="#818CF8" stroke-width="1.4" fill="none">
+    <rect x="325" y="34" width="18" height="10" rx="2" />
+    <path d="M 325 49 L 343 49" />
+    <path d="M 325 53 L 337 53" />
   </g>
-  <text x="838" y="48" text-anchor="end" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">C</text>
+  <text x="555" y="46" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="608" y="79" fill="#F5F5F4" font-size="13.5" font-weight="700">Mobile, Data &amp; Ops</text>
-    <text x="608" y="102" fill="#C4C4CC" font-size="12">Kotlin, Compose, Room, Supabase</text>
-    <text x="608" y="122" fill="#8E8E99" font-size="12">RLS, MFA, Playwright &amp; CI</text>
+    <text x="325" y="77" fill="#F0F6FC" font-size="13.5" font-weight="700">Web &amp; Interface Systems</text>
+    <text x="325" y="100" fill="#C6D3E3" font-size="12">React, TypeScript, Vite, Astro</text>
+    <text x="325" y="120" fill="#8A9BB5" font-size="12">Design tokens, ARIA &amp; SVG</text>
+  </g>
+
+  <rect x="590" y="18" width="266" height="120" rx="9" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+  <g stroke="#34D399" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <path d="M 608 37 L 614 43 L 608 49" />
+    <line x1="618" y1="49" x2="626" y2="49" />
+  </g>
+  <text x="838" y="46" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="608" y="77" fill="#F0F6FC" font-size="13.5" font-weight="700">Mobile, Data &amp; Ops</text>
+    <text x="608" y="100" fill="#C6D3E3" font-size="12">Kotlin, Compose, Room, Supabase</text>
+    <text x="608" y="120" fill="#8A9BB5" font-size="12">RLS, MFA, Playwright &amp; CI</text>
   </g>
 </svg>

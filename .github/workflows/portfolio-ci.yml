@@ -1,0 +1,22 @@
+name: Portfolio Quality Gate
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Verify SVGs, design tokens, navigation, and links
+        shell: pwsh
+        run: ./scripts/verify-portfolio.ps1

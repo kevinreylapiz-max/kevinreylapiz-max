@@ -1,49 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 208" width="100%" role="img" aria-label="CacaoGuard phone scanner preview and workflow">
-  <rect x="0.5" y="0.5" width="439" height="207" rx="12" fill="#0B0B0D" stroke="#272730" stroke-width="1" />
-  <rect x="1" y="1" width="438" height="37" rx="11" fill="#121216" />
-  <rect x="1" y="24" width="438" height="14" fill="#121216" />
-  <line x1="0.5" y1="38" x2="439.5" y2="38" stroke="#272730" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 208" width="100%" role="img" aria-label="CacaoGuard offline computer vision scanner preview">
+  <rect x="0.5" y="0.5" width="439" height="207" rx="12" fill="#080B12" stroke="#222E44" stroke-width="1" />
+  <rect x="1" y="1" width="438" height="37" rx="11" fill="#0E1420" />
+  <rect x="1" y="24" width="438" height="14" fill="#0E1420" />
+  <line x1="0.5" y1="38" x2="439.5" y2="38" stroke="#222E44" stroke-width="1" />
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="20" y="24" fill="#F5F5F4" font-size="13" font-weight="700">CacaoGuard</text>
-    <text x="420" y="24" text-anchor="end" fill="#8E8E99" font-size="11.5">Offline field scanner</text>
+    <text x="20" y="24" fill="#F0F6FC" font-size="13" font-weight="700">CacaoGuard</text>
+    <text x="420" y="24" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">EDGE AI</text>
 
-    <!-- Stylized Android phone viewport -->
-    <rect x="20" y="54" width="112" height="136" rx="14" fill="#121216" stroke="#3F3F4B" stroke-width="1.4" />
-    <rect x="58" y="61" width="36" height="4" rx="2" fill="#1E1E26" />
-    <rect x="28" y="72" width="96" height="94" rx="6" fill="#19191F" stroke="#272730" stroke-width="1" />
+    <!-- Phone viewport -->
+    <rect x="20" y="54" width="114" height="136" rx="14" fill="#0E1420" stroke="#334566" stroke-width="1.3" />
+    <rect x="59" y="61" width="36" height="4" rx="2" fill="#1B2436" />
+    <rect x="28" y="72" width="98" height="94" rx="6" fill="#141C2B" stroke="#222E44" stroke-width="1" />
 
-    <!-- Minimal cacao pod shape + vermilion detection brackets -->
-    <path d="M 76 88 C 94 94, 98 118, 76 138 C 54 118, 58 94, 76 88 Z" fill="#1E1E26" stroke="#C4C4CC" stroke-width="1.2" />
-    <path d="M 76 88 L 76 138" stroke="#8E8E99" stroke-width="0.9" />
-    <path d="M 67 98 Q 76 113 67 128" fill="none" stroke="#8E8E99" stroke-width="0.8" />
-    <path d="M 85 98 Q 76 113 85 128" fill="none" stroke="#8E8E99" stroke-width="0.8" />
+    <!-- Stylized cacao pod + cyan CV brackets -->
+    <path d="M 77 88 C 94 94, 98 118, 77 138 C 56 118, 60 94, 77 88 Z" fill="#1B2436" stroke="#C6D3E3" stroke-width="1.2" />
+    <path d="M 77 88 L 77 138" stroke="#8A9BB5" stroke-width="0.9" />
+    <path d="M 68 98 Q 77 113 68 128" fill="none" stroke="#8A9BB5" stroke-width="0.8" />
+    <path d="M 86 98 Q 77 113 86 128" fill="none" stroke="#8A9BB5" stroke-width="0.8" />
 
-    <g stroke="#FF5A36" stroke-width="2" fill="none">
+    <g stroke="#38BDF8" stroke-width="2" fill="none">
       <path d="M 48 94 L 48 82 L 60 82" />
-      <path d="M 92 82 L 104 82 L 104 94" />
+      <path d="M 94 82 L 106 82 L 106 94" />
       <path d="M 48 132 L 48 144 L 60 144" />
-      <path d="M 92 144 L 104 144 L 104 132" />
+      <path d="M 94 144 L 106 144 L 106 132" />
     </g>
-    <text x="76" y="160" text-anchor="middle" fill="#FF5A36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">ON-DEVICE</text>
+    <text x="77" y="160" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">OFFLINE</text>
+    <rect x="59" y="177" width="36" height="3" rx="1.5" fill="#334566" />
 
-    <!-- Bottom bar indicator -->
-    <rect x="58" y="177" width="36" height="3" rx="1.5" fill="#3F3F4B" />
+    <!-- 3 concise pipeline cards -->
+    <rect x="152" y="54" width="268" height="40" rx="8" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+    <text x="168" y="72" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
+    <text x="192" y="72" fill="#F0F6FC" font-size="12.5" font-weight="700">Capture cacao pod</text>
+    <text x="192" y="88" fill="#8A9BB5" font-size="11.5">CameraX &#183; Android app</text>
 
-    <!-- 3 concise steps -->
-    <rect x="152" y="54" width="268" height="40" rx="8" fill="#121216" stroke="#272730" stroke-width="1" />
-    <text x="168" y="72" fill="#FF5A36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
-    <text x="192" y="72" fill="#F5F5F4" font-size="12.5" font-weight="700">Snap cacao pod</text>
-    <text x="192" y="88" fill="#8E8E99" font-size="11.5">CameraX &#183; Android app</text>
+    <rect x="152" y="102" width="268" height="40" rx="8" fill="#0E1420" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1" />
+    <text x="168" y="120" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
+    <text x="192" y="120" fill="#F0F6FC" font-size="12.5" font-weight="700">Detect without signal</text>
+    <text x="192" y="136" fill="#8A9BB5" font-size="11.5">YOLOv10n (TFLite)</text>
 
-    <rect x="152" y="102" width="268" height="40" rx="8" fill="#121216" stroke="#FF5A36" stroke-opacity="0.55" stroke-width="1" />
-    <text x="168" y="120" fill="#FF5A36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
-    <text x="192" y="120" fill="#F5F5F4" font-size="12.5" font-weight="700">Detect with zero signal</text>
-    <text x="192" y="136" fill="#8E8E99" font-size="11.5">YOLOv10n (TFLite)</text>
-
-    <rect x="152" y="150" width="268" height="40" rx="8" fill="#121216" stroke="#272730" stroke-width="1" />
-    <text x="168" y="168" fill="#FF5A36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
-    <text x="192" y="168" fill="#F5F5F4" font-size="12.5" font-weight="700">Save, map &amp; sync</text>
-    <text x="192" y="184" fill="#8E8E99" font-size="11.5">Room + OSMDroid &#183; 23/23 checks</text>
+    <rect x="152" y="150" width="268" height="40" rx="8" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+    <text x="168" y="168" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
+    <text x="192" y="168" fill="#F0F6FC" font-size="12.5" font-weight="700">Save, map &amp; sync</text>
+    <text x="192" y="184" fill="#8A9BB5" font-size="11.5">Room + OSMDroid &#183; 23/23 checks</text>
   </g>
 </svg>

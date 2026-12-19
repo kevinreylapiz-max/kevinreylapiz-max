@@ -1,44 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="100%" role="img" aria-label="Five-step evidence-gated build process">
-  <rect x="0.5" y="0.5" width="879" height="183" rx="12" fill="#0B0B0D" stroke="#272730" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="100%" role="img" aria-label="Five-step deterministic AI engineering workflow">
+  <rect x="0.5" y="0.5" width="879" height="179" rx="12" fill="#080B12" stroke="#222E44" stroke-width="1" />
 
-  <!-- Connecting rail -->
-  <g stroke="#3F3F4B" stroke-width="1.4">
-    <line x1="180" y1="73" x2="199" y2="73" />
-    <line x1="347" y1="73" x2="366" y2="73" />
-    <line x1="514" y1="73" x2="533" y2="73" />
-    <line x1="681" y1="73" x2="700" y2="73" />
+  <g stroke="#334566" stroke-width="1.4">
+    <line x1="180" y1="71" x2="199" y2="71" />
+    <line x1="347" y1="71" x2="366" y2="71" />
+    <line x1="514" y1="71" x2="533" y2="71" />
+    <line x1="681" y1="71" x2="700" y2="71" />
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="32" y="30" width="148" height="86" rx="9" fill="#121216" stroke="#272730" stroke-width="1" />
-    <text x="48" y="54" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
-    <text x="48" y="77" fill="#F5F5F4" font-size="13.5" font-weight="700">Define Goal</text>
-    <text x="48" y="98" fill="#8E8E99" font-size="12">Scope &amp; limits</text>
+    <rect x="32" y="28" width="148" height="86" rx="9" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+    <text x="48" y="52" fill="#8A9BB5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
+    <text x="48" y="75" fill="#F0F6FC" font-size="13.5" font-weight="700">Define Spec</text>
+    <text x="48" y="96" fill="#8A9BB5" font-size="12">Scope &amp; limits</text>
 
-    <rect x="199" y="30" width="148" height="86" rx="9" fill="#121216" stroke="#272730" stroke-width="1" />
-    <text x="215" y="54" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
-    <text x="215" y="77" fill="#F5F5F4" font-size="13.5" font-weight="700">Plan With AI</text>
-    <text x="215" y="98" fill="#8E8E99" font-size="12">Explicit steps</text>
+    <rect x="199" y="28" width="148" height="86" rx="9" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+    <text x="215" y="52" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
+    <text x="215" y="75" fill="#F0F6FC" font-size="13.5" font-weight="700">Plan With AI</text>
+    <text x="215" y="96" fill="#8A9BB5" font-size="12">Explicit steps</text>
 
-    <rect x="366" y="30" width="148" height="86" rx="9" fill="#121216" stroke="#272730" stroke-width="1" />
-    <text x="382" y="54" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
-    <text x="382" y="77" fill="#F5F5F4" font-size="13.5" font-weight="700">Build Changes</text>
-    <text x="382" y="98" fill="#8E8E99" font-size="12">Small diffs</text>
+    <rect x="366" y="28" width="148" height="86" rx="9" fill="#0E1420" stroke="#222E44" stroke-width="1" />
+    <text x="382" y="52" fill="#8A9BB5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
+    <text x="382" y="75" fill="#F0F6FC" font-size="13.5" font-weight="700">Build Diffs</text>
+    <text x="382" y="96" fill="#8A9BB5" font-size="12">Scoped edits</text>
 
-    <rect x="533" y="30" width="148" height="86" rx="9" fill="#121216" stroke="#3F3F4B" stroke-width="1.3" />
-    <text x="549" y="54" fill="#F5F5F4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">04</text>
-    <text x="549" y="77" fill="#F5F5F4" font-size="13.5" font-weight="700">Check Quality</text>
-    <text x="549" y="98" fill="#8E8E99" font-size="12">Tests &amp; CI</text>
+    <rect x="533" y="28" width="148" height="86" rx="9" fill="#0E1420" stroke="#38BDF8" stroke-width="1.3" />
+    <text x="549" y="52" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">04</text>
+    <text x="549" y="75" fill="#F0F6FC" font-size="13.5" font-weight="700">Verify Gates</text>
+    <text x="549" y="96" fill="#8A9BB5" font-size="12">QA, audit &amp; CI</text>
 
-    <rect x="700" y="30" width="148" height="86" rx="9" fill="#121216" stroke="#FF5A36" stroke-width="1.4" />
-    <rect x="716" y="30" width="116" height="3" rx="1.5" fill="#FF5A36" />
-    <text x="716" y="54" fill="#FF5A36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">05</text>
-    <text x="716" y="77" fill="#F5F5F4" font-size="13.5" font-weight="700">Ship</text>
-    <text x="716" y="98" fill="#8E8E99" font-size="12">Human review</text>
+    <rect x="700" y="28" width="148" height="86" rx="9" fill="#0E1420" stroke="#34D399" stroke-width="1.4" />
+    <rect x="716" y="28" width="116" height="3" rx="1.5" fill="#34D399" />
+    <text x="716" y="52" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">05</text>
+    <text x="716" y="75" fill="#F0F6FC" font-size="13.5" font-weight="700">Human Ship</text>
+    <text x="716" y="96" fill="#8A9BB5" font-size="12">Evidence &amp; merge</text>
   </g>
 
-  <!-- Vermilion return loop -->
-  <path d="M 607 116 L 607 146 L 440 146 L 440 120" fill="none" stroke="#FF5A36" stroke-width="1.2" stroke-dasharray="4 4" />
-  <polygon points="440,117 436,124 444,124" fill="#FF5A36" />
-  <text x="524" y="166" text-anchor="middle" fill="#8E8E99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">If any check fails, fix and re-run before merging</text>
+  <path d="M 607 114 L 607 143 L 440 143 L 440 118" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 4" />
+  <polygon points="440,115 436,122 444,122" fill="#38BDF8" />
+  <text x="524" y="163" text-anchor="middle" fill="#8A9BB5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">If any gate fails, patch and re-run before merging</text>
 </svg>
