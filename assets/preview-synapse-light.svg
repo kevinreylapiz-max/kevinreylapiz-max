@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="100%" role="img" aria-label="SYNAPSE workstation schematic">
+  <style>
+    @keyframes coreRing {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.25; }
+    }
+    .core-ring { animation: coreRing 3s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .core-ring { animation: none !important; opacity: 0.85 !important; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="235" rx="12" fill="#FAF9F6" stroke="#DDD9D0" stroke-width="1" />
+
+  <!-- Workstation top bar -->
+  <rect x="1" y="1" width="878" height="41" rx="11" fill="#FFFFFF" />
+  <rect x="1" y="26" width="878" height="16" fill="#FFFFFF" />
+  <line x1="0.5" y1="42" x2="879.5" y2="42" stroke="#DDD9D0" stroke-width="1" />
+
+  <circle cx="26" cy="21.5" r="4" fill="#B83214" />
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">
+    <text x="40" y="26" fill="#141416" font-weight="700">SYNAPSE v3.8</text>
+    <line x1="142" y1="12" x2="142" y2="30" stroke="#DDD9D0" stroke-width="1" />
+    <text x="158" y="26" fill="#141416" font-weight="600">Command Deck</text>
+    <line x1="158" y1="41" x2="256" y2="41" stroke="#B83214" stroke-width="2" />
+    <text x="278" y="26" fill="#5F5D57">Living Brain</text>
+    <text x="372" y="26" fill="#5F5D57">Memory</text>
+  </g>
+  <rect x="786" y="11" width="70" height="22" rx="5" fill="#F1EFEA" stroke="#B8B2A6" stroke-width="1" />
+  <text x="821" y="26" text-anchor="middle" fill="#3F3F46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Ctrl+K</text>
+
+  <!-- 3 Bento panels -->
+  <rect x="20" y="58" width="212" height="158" rx="9" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1" />
+  <rect x="248" y="58" width="388" height="158" rx="9" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1" />
+  <rect x="652" y="58" width="208" height="158" rx="9" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1" />
+
+  <!-- Left rail -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+    <text x="36" y="81" fill="#5F5D57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">WORKSPACES</text>
+    <line x1="20" y1="92" x2="232" y2="92" stroke="#DDD9D0" stroke-width="1" />
+
+    <rect x="30" y="102" width="192" height="26" rx="5" fill="#FCECE8" stroke="#B83214" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="43" cy="115" r="3" fill="#B83214" />
+    <text x="53" y="119" fill="#141416" font-weight="700">Synapse Core</text>
+
+    <text x="42" y="149" fill="#3F3F46">Portfolio</text>
+    <text x="42" y="175" fill="#3F3F46">CacaoGuard</text>
+    <text x="42" y="201" fill="#3F3F46">SpendLore</text>
+  </g>
+
+  <!-- Center constellation graph -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">
+    <text x="266" y="81" fill="#5F5D57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700">TOPOLOGY &#183; FENCED LOOP</text>
+    <line x1="248" y1="92" x2="636" y2="92" stroke="#DDD9D0" stroke-width="1" />
+
+    <!-- Hairline spokes -->
+    <g stroke="#B8B2A6" stroke-width="1.2">
+      <line x1="342" y1="120" x2="418" y2="140" />
+      <line x1="342" y1="162" x2="418" y2="148" />
+      <line x1="466" y1="140" x2="542" y2="120" />
+      <line x1="466" y1="148" x2="542" y2="162" />
+    </g>
+
+    <!-- Nodes -->
+    <g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700">
+      <rect x="272" y="106" width="70" height="28" rx="6" fill="#FAF9F6" stroke="#B8B2A6" stroke-width="1" />
+      <text x="307" y="124" fill="#3F3F46">SPEC</text>
+
+      <rect x="272" y="148" width="70" height="28" rx="6" fill="#FAF9F6" stroke="#B8B2A6" stroke-width="1" />
+      <text x="307" y="166" fill="#3F3F46">PLAN</text>
+
+      <circle class="core-ring" cx="442" cy="144" r="32" fill="none" stroke="#B83214" stroke-width="1.2" stroke-dasharray="4 4" />
+      <circle cx="442" cy="144" r="25" fill="#FAF9F6" stroke="#B83214" stroke-width="1.8" />
+      <text x="442" y="148" fill="#141416">CORE</text>
+
+      <rect x="542" y="106" width="70" height="28" rx="6" fill="#FAF9F6" stroke="#B8B2A6" stroke-width="1" />
+      <text x="577" y="124" fill="#3F3F46">TEST</text>
+
+      <rect x="542" y="148" width="70" height="28" rx="6" fill="#FCECE8" stroke="#B83214" stroke-width="1.2" />
+      <text x="577" y="166" fill="#B83214">SHIP</text>
+    </g>
+
+    <text x="442" y="203" text-anchor="middle" fill="#5F5D57">Budget &lt;=13.5 KB &#183; Secrets filtered automatically</text>
+  </g>
+
+  <!-- Right rail checks -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+    <text x="668" y="81" fill="#5F5D57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">SYSTEM CHECKS</text>
+    <line x1="652" y1="92" x2="860" y2="92" stroke="#DDD9D0" stroke-width="1" />
+
+    <text x="668" y="119" fill="#3F3F46">Health audit</text>
+    <text x="844" y="119" text-anchor="end" fill="#141416" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">11/11</text>
+
+    <text x="668" y="147" fill="#3F3F46">QA suite</text>
+    <text x="844" y="147" text-anchor="end" fill="#141416" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">12/12</text>
+
+    <text x="668" y="175" fill="#3F3F46">Keyboard nav</text>
+    <text x="844" y="175" text-anchor="end" fill="#B83214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">PASS</text>
+
+    <text x="668" y="203" fill="#3F3F46">Secret filter</text>
+    <text x="844" y="203" text-anchor="end" fill="#B83214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">ON</text>
+  </g>
+</svg>

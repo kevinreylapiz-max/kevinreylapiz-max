@@ -1,85 +1,127 @@
-<div align="center">
-
-<img width="100%" src="assets/hero-banner.svg" alt="Kevin Rey Lapiz" />
-
-<a href="https://github.com/kevinreylapiz-max">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Offline-First+Android+%26+Full-Stack+Web+Apps;Plan+%E2%86%92+Build+%E2%86%92+Test+%E2%86%92+Verify+%E2%86%92+Human+Review;4th-Year+BSCS+%40+Bohol+Island+State+University+(Clarin);Engineering+with+Discipline%2C+Evidence%2C+and+Purpose" alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://kevinreylapiz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kevinreylapiz.vercel.app-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://cacaoguard.cacaoguard.workers.dev"><img src="https://img.shields.io/badge/CacaoGuard-Live_Portal-238636?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="CacaoGuard Portal" /></a>
-  <a href="https://spendlore.vercel.app"><img src="https://img.shields.io/badge/SpendLore-Live_App-0969da?style=for-the-badge&logo=vercel&logoColor=white" alt="SpendLore Live App" /></a>
-  <a href="docs/RESUME.md"><img src="https://img.shields.io/badge/Resume-%26_Leadership-8957e5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
-  <a href="mailto:kevinreylapiz@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-bc4c00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=kevinreylapiz-max&label=PROFILE+VIEWS&color=1f6feb&style=flat-square" alt="Profile views" />
-
-</div>
-
----
-
-### About Me
-
-4th-year **BS Computer Science** student at **Bohol Island State University (Clarin Campus)** building practical, offline-capable Android apps, full-stack web software, and deterministic AI-assisted engineering workflows.
-
-- **Edge ML & Mobile:** Defended an offline-first **MVVM + Hilt** Android thesis application (`CacaoGuard`) with on-device **YOLOv10n (TensorFlow Lite)** object detection, Room persistence, OSMDroid mapping, automated ADB UI smoke tests, and an Astro companion portal.
-- **Production Web & Security:** Shipped `SpendLore` with PostgreSQL Row-Level Security, TOTP authenticator MFA, and automated Vitest + Playwright CI checks.
-- **Leadership & Field Ops:** Naval ROTC Officer at BISU Clarin (Junior Staff Instructor, Battalion N3 & N5; Philippine Navy Reserve Force reservist) and 320 hours of ISP field networking OJT at DJTAL Network and Data Solution.
-
-<div align="center">
-  <img src="assets/engineering-status.svg" alt="Engineering Telemetry Card" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cover-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-cover-light.svg" />
+  <img width="100%" src="assets/profile-cover-dark.svg" alt="Kevin Rey Lapiz — Selected Works, Edition 04" />
+</picture>
 
 <br />
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proof-strip-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/proof-strip-light.svg" />
+  <img width="100%" src="assets/proof-strip-dark.svg" alt="Verified engineering highlights" />
+</picture>
+
+<p>
+  <a href="https://kevinreylapiz.vercel.app"><strong>Live Website &#8599;</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/RESUME.md">Resume</a>
+  &nbsp;&#183;&nbsp;
+  <a href="https://github.com/kevinreylapiz-max/SafeFileOrganizer">SafeFileOrganizer</a>
+  &nbsp;&#183;&nbsp;
+  <a href="mailto:kevinreylapiz@gmail.com">Email</a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/INDEX.md">All Docs</a>
+</p>
+
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-dossier-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/btn-dossier-light.svg" />
+      <img width="100%" src="assets/btn-dossier-dark.svg" alt="Explore Full Portfolio — click to show projects, process, skills and background" />
+    </picture>
+  </summary>
+
+<br />
+
+### Quick Navigation
+
+[Projects](#projects) &#183; [How I Build](#how-i-build) &#183; [Skills and Tools](#skills-and-tools) &#183; [Experience and Docs](#experience-and-docs) &#183; [Links and Contact](#links-and-contact)
 
 ---
 
-### Featured Engineering Projects
+### Projects
+
+<a href="docs/SYNAPSE_OVERVIEW.md">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/preview-synapse-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/preview-synapse-light.svg" />
+  <img width="100%" src="assets/preview-synapse-dark.svg" alt="SYNAPSE workstation schematic" />
+</picture>
+</a>
+
+**01 &#183; SYNAPSE (v3.8) &#8212; Personal AI Coding Workspace** *(Private source)*<br />
+A local workspace tool that keeps multiple coding projects separate and checks AI-assisted code with automated tests before anything gets merged.<br />
+*Inside:* Isolated Git folders, read-only dashboard (**Command Deck**, **Living Brain**, **Memory**), `Ctrl+K` keyboard navigation, automatic secret filtering, 11-check health audit, and 12-check automated QA suite.<br />
+`PowerShell` &#183; `Node.js` &#183; `JSON` &#183; `Accessible UI` &#183; `Headless QA`<br />
+[Read Overview](docs/SYNAPSE_OVERVIEW.md) &#183; [See Workflow](AGENTIC_WORKFLOW.md)
+
+<br />
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 CacaoGuard <img src="https://img.shields.io/badge/DEFENDED_THESIS-238636?style=flat-square" alt="Defended Thesis" align="right" /></h3>
-      <p>Offline-first <strong>MVVM + Hilt</strong> Android thesis prototype for on-device <strong>YOLOv10n (TFLite)</strong> cacao-pod object detection, Room-to-Supabase sync, offline OSMDroid maps, automated <strong>ADB UI smoke tests</strong>, and an Astro companion portal (23/23 portal checks passing).</p>
-      <p><strong>Stack:</strong> <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>MVVM</code> · <code>Hilt</code> · <code>YOLOv10n</code> · <code>TFLite</code> · <code>CameraX</code> · <code>Room</code> · <code>OSMDroid</code> · <code>ADB</code></p>
-      <p>🌐 <a href="https://cacaoguard.cacaoguard.workers.dev"><strong>Live Portal</strong></a> · 📄 <a href="docs/CACAOGUARD_PORTAL.md">Portal Notes</a> · <a href="docs/CACAOGUARD_OVERVIEW.md">App Scope</a></p>
+      <a href="https://cacaoguard.cacaoguard.workers.dev">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/preview-cacaoguard-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/preview-cacaoguard-light.svg" />
+          <img width="100%" src="assets/preview-cacaoguard-dark.svg" alt="CacaoGuard phone scanner preview and workflow" />
+        </picture>
+      </a>
+      <h4>02 &#183; CacaoGuard</h4>
+      <p><strong>Defended college thesis.</strong> Android app that scans cacao pods using AI right on the phone with <strong>no internet needed</strong>, then saves and maps each scan automatically.</p>
+      <p><em>Tech:</em> <code>Kotlin</code> &#183; <code>Compose</code> &#183; <code>TFLite</code> &#183; <code>Room</code> &#183; <code>Astro</code><br />
+      Public web portal verified with <strong>23/23</strong> automated checks.</p>
+      <p><a href="https://cacaoguard.cacaoguard.workers.dev"><strong>Try Live Portal &#8599;</strong></a> &#183; <a href="docs/CACAOGUARD_PORTAL.md">Portal Notes</a> &#183; <a href="docs/CACAOGUARD_OVERVIEW.md">App Details</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>💸 SpendLore <img src="https://img.shields.io/badge/LIVE_IN_PRODUCTION-1f6feb?style=flat-square" alt="Live" align="right" /></h3>
-      <p>Personal expense journal in Philippine Peso (<code>₱</code>) with analytics charts, date-filtered reports, TOTP MFA, PostgreSQL RLS, and optional BYO-AI insights.</p>
-      <p><strong>Stack:</strong> <code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Supabase</code> · <code>PostgreSQL</code> · <code>Playwright</code> · <code>Vitest</code></p>
-      <p>🚀 <a href="https://spendlore.vercel.app"><strong>Open Live App</strong></a> · Automated CI via GitHub Actions</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗂️ SafeFileOrganizer <img src="https://img.shields.io/badge/OPEN_SOURCE_CLI-0969da?style=flat-square" alt="Open Source" align="right" /></h3>
-      <p>Safety-first Python utility that classifies files and isolates duplicates into a review quarantine with dry-run previews and full undo—zero destructive deletes.</p>
-      <p><strong>Stack:</strong> <code>Python</code> · <code>Standard Library</code> · <code>unittest</code></p>
-      <p>📦 <a href="https://github.com/kevinreylapiz-max/SafeFileOrganizer"><strong>Public Repository</strong></a> · <em>Tested on Windows</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 SYNAPSE <img src="https://img.shields.io/badge/ACTIVE_SYSTEM-8957e5?style=flat-square" alt="Active System" align="right" /></h3>
-      <p>Local engineering harness (<strong>v3.8</strong>) in <strong>PowerShell, Node &amp; JSON</strong> featuring isolated per-project Git <strong>cells</strong>, a read-only three-view Command Center (<strong>Command Deck</strong>, <strong>Living Brain</strong>, <strong>Memory &amp; Governance</strong>), lean JIT <code>skills/*.md</code> checklists, an 11-check <code>doctor</code> audit, and automated UI/accessibility/privacy QA.</p>
-      <p><strong>Stack:</strong> <code>PowerShell</code> · <code>Node.js</code> · <code>JSON</code> · <code>Command Center UI</code> · <code>ADB uiautomator</code> · <code>QA Suite</code></p>
-      <p>📐 <a href="docs/SYNAPSE_OVERVIEW.md"><strong>System Overview</strong></a> · <a href="AGENTIC_WORKFLOW.md">Workflow Spec</a></p>
+      <a href="https://spendlore.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/preview-spendlore-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/preview-spendlore-light.svg" />
+          <img width="100%" src="assets/preview-spendlore-dark.svg" alt="SpendLore sample UI preview" />
+        </picture>
+      </a>
+      <h4>03 &#183; SpendLore</h4>
+      <p><strong>Live web app.</strong> Daily expense tracker in Philippine Peso (<code>&#8369;</code>) with simple spending charts, date-filtered exports, and account-level privacy.</p>
+      <p><em>Tech:</em> <code>React</code> &#183; <code>TypeScript</code> &#183; <code>Vite</code> &#183; <code>Supabase</code> &#183; <code>Playwright</code><br />
+      Includes 2-step sign-in (TOTP MFA), Postgres privacy rules (RLS), optional AI tips, and CI tests.</p>
+      <p><a href="https://spendlore.vercel.app"><strong>Open Live App &#8599;</strong></a> &#183; Automated tests on GitHub Actions</p>
     </td>
   </tr>
 </table>
 
+> **04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer):** Open-source Python command-line tool that sorts messy folders and moves duplicate files into quarantine &#8212; with **preview mode** and **full undo** so nothing is deleted by mistake. (`Python` &#183; `unittest`)
+
+<p align="right"><sub><a href="#quick-navigation">&#8593; Back to menu</a></sub></p>
+
+---
+
+### How I Build
+
+AI speeds up exploration, while **clear goals, automated checks, and human review** keep the output sharp.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/synapse-pipeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/synapse-pipeline-light.svg" />
+  <img width="100%" src="assets/synapse-pipeline-dark.svg" alt="Five-step evidence-gated build process" />
+</picture>
+
 <details>
-  <summary><strong>📐 View CacaoGuard Conceptual Architecture Diagram</strong></summary>
-  <br />
+  <summary>View technical flowcharts (Mermaid)</summary>
+
+<br />
+
+```mermaid
+flowchart LR
+    A[01 Define Goal<br/>Scope &amp; Limits] --> B[02 Plan With AI<br/>Explicit Steps]
+    B --> C[03 Build Changes<br/>Small Diffs]
+    C --> D{04 Check Quality<br/>Tests &middot; CI}
+    D -- Fail --> E[Fix &amp; Re-run]
+    E --> C
+    D -- Pass --> F[05 Ship<br/>Human Review]
+```
 
 ```mermaid
 flowchart LR
@@ -94,66 +136,60 @@ flowchart LR
 
 </details>
 
-<details>
-  <summary><strong>⚙️ View SYNAPSE Human-Directed Verification Loop</strong></summary>
-  <br />
+<p align="right"><sub><a href="#quick-navigation">&#8593; Back to menu</a></sub></p>
 
-```mermaid
-flowchart TD
-    A[Human defines problem, constraints, and acceptance criteria]
-    --> B[Plan approach and identify relevant context]
-    B --> C[Provide focused context to AI collaborator]
-    C --> D[Implement in small, reviewable steps]
-    D --> E[Run deterministic tests and checks]
-    E --> F{Does the evidence support the result?}
-    F -- No --> G[Diagnose, revise, and retest]
-    G --> D
-    F -- Yes --> H[Human review and acceptance decision]
-    H --> I[Document decisions, trade-offs, and follow-up work]
-```
+---
+
+### Skills and Tools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg" />
+  <img width="100%" src="assets/capabilities-dark.svg" alt="Core craft areas" />
+</picture>
+
+<br />
+
+| Area | Stack &amp; Craft |
+| :--- | :--- |
+| **A &#183; AI &amp; Computer Vision** | TensorFlow Lite (`YOLOv10n`), Ultralytics, Roboflow, structured multi-AI workflows, automated quality checks |
+| **B &#183; Interface &amp; Design Systems** | React, TypeScript, Vite, Astro, Jetpack Compose, design tokens, keyboard focus traps, ARIA accessibility, dark/light SVG systems |
+| **C &#183; Mobile, Data &amp; Ops** | Kotlin, MVVM, Hilt, CameraX, Room, OSMDroid, Node.js, Express, PHP, Supabase, PostgreSQL (RLS), TOTP MFA, Cloudflare Workers, Vercel, Playwright, Vitest, ADB `uiautomator`, GitHub Actions, PowerShell |
+
+<p align="right"><sub><a href="#quick-navigation">&#8593; Back to menu</a></sub></p>
+
+---
+
+### Experience and Docs
+
+| Track | Highlights |
+| :--- | :--- |
+| **Field Training / OJT (320 hrs)** | **DJTAL Network and Data Solution** (Tubigon, Bohol) &#8212; fiber-optic, multi-core &amp; UTP cabling, home/office internet installs, and field troubleshooting ([Read OJT Notes](docs/OJT_EXPERIENCE.md)) |
+| **Leadership &amp; Service** | **Naval ROTC Officer**, BISU Clarin &#8212; Junior Staff Instructor (AY 2026&#8211;2027), Bn N3 &amp; Bn N5; Philippine Navy Reserve Force ([Read Resume](docs/RESUME.md)) |
+| **More Reading** | [Engineering Philosophy](docs/ENGINEERING_PHILOSOPHY.md) &#183; [Agentic Workflow](AGENTIC_WORKFLOW.md) &#183; [Browse All Docs](docs/INDEX.md) |
+
+<p align="right"><sub><a href="#quick-navigation">&#8593; Back to menu</a></sub></p>
 
 </details>
 
 ---
 
-### Tech Stack & Core Capabilities
+### Links and Contact
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,ts,js,py,php,react,vite,astro,nodejs,express&perline=11" alt="Languages and Frameworks" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,sqlite,tensorflow,cloudflare,vercel,git,github,githubactions,powershell&perline=11" alt="Databases, ML, Cloud, and DevOps" />
-</div>
+Built in Clarin, Bohol, Philippines.
 
-<br />
-
-| Domain | Technologies & Practices |
-| :--- | :--- |
-| **Mobile & Edge CV** | Kotlin, Jetpack Compose, MVVM, Hilt, CameraX, Room, OSMDroid, TensorFlow Lite (YOLOv10n), Roboflow, Ultralytics |
-| **Full-Stack Web & Cloud** | React, TypeScript, Vite, Astro, Node.js, Express, PHP, PostgreSQL (RLS), Supabase, Cloudflare Workers, Vercel |
-| **Verification & Ops** | ADB (`uiautomator`) UI Smoke Testing, Playwright, Vitest, Python `unittest`, GitHub Actions CI, PowerShell Automation, ISP Field Networking |
-
----
-
-### Documentation & Evidence Index
-
-| Document | Focus |
-| :--- | :--- |
-| **[Resume](docs/RESUME.md)** | Education, Naval ROTC leadership, technical skills, and project experience |
-| **[CacaoGuard Portal](docs/CACAOGUARD_PORTAL.md)** | Live companion site details (`cacaoguard.cacaoguard.workers.dev`) and verification checks |
-| **[OJT Experience](docs/OJT_EXPERIENCE.md)** | 320-hour ISP & field networking placement at DJTAL Network and Data Solution |
-| **[Engineering Philosophy](docs/ENGINEERING_PHILOSOPHY.md)** | Problem scoping, deterministic verification, and evidence-based claims |
-| **[Documentation Index](docs/INDEX.md)** | Full index including sample checkpoints and smoke-test artifacts |
-
----
-
-### GitHub Metrics & Contact
-
-<div align="center">
-  <img height="175" src="assets/github-stats.svg" alt="GitHub Overview" />
-  <img height="175" src="https://streak-stats.demolab.com?user=kevinreylapiz-max&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</div>
-
-<p align="center">
-  Open to junior software engineering opportunities across Android, full-stack web, and applied AI development.<br />
-  <a href="mailto:kevinreylapiz@gmail.com"><strong>kevinreylapiz@gmail.com</strong></a> · <a href="https://kevinreylapiz.vercel.app"><strong>kevinreylapiz.vercel.app</strong></a> · <a href="https://github.com/kevinreylapiz-max"><strong>github.com/kevinreylapiz-max</strong></a>
+<p>
+  <a href="mailto:kevinreylapiz@gmail.com"><strong>kevinreylapiz@gmail.com</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="https://kevinreylapiz.vercel.app"><strong>kevinreylapiz.vercel.app &#8599;</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/RESUME.md">Resume</a>
+  &nbsp;&#183;&nbsp;
+  <a href="https://github.com/kevinreylapiz-max">GitHub</a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution activity animation" src="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>

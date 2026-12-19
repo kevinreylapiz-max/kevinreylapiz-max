@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 160" width="100%" role="img" aria-label="Core craft areas">
+  <rect x="0.5" y="0.5" width="879" height="159" rx="12" fill="#FAF9F6" stroke="#DDD9D0" stroke-width="1" />
+
+  <!-- Card A -->
+  <rect x="24" y="20" width="266" height="120" rx="9" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1" />
+  <g stroke="#B83214" stroke-width="1.4" fill="none">
+    <path d="M 42 44 L 42 36 L 50 36" />
+    <path d="M 52 36 L 60 36 L 60 44" />
+    <path d="M 42 48 L 42 54 L 50 54" />
+    <path d="M 52 54 L 60 54 L 60 48" />
+  </g>
+  <text x="272" y="48" text-anchor="end" fill="#5F5D57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">A</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="42" y="79" fill="#141416" font-size="13.5" font-weight="700">AI &amp; Computer Vision</text>
+    <text x="42" y="102" fill="#3F3F46" font-size="12">On-device YOLOv10n (TFLite)</text>
+    <text x="42" y="122" fill="#5F5D57" font-size="12">Datasets, testing &amp; safe loops</text>
+  </g>
+
+  <!-- Card B -->
+  <rect x="307" y="20" width="266" height="120" rx="9" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1" />
+  <g stroke="#B83214" stroke-width="1.4" fill="none">
+    <rect x="325" y="36" width="18" height="10" rx="2" />
+    <path d="M 325 51 L 343 51" />
+    <path d="M 325 55 L 337 55" />
+  </g>
+  <text x="555" y="48" text-anchor="end" fill="#5F5D57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">B</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="325" y="79" fill="#141416" font-size="13.5" font-weight="700">Interface &amp; Design Systems</text>
+    <text x="325" y="102" fill="#3F3F46" font-size="12">React, TypeScript, Vite, Astro</text>
+    <text x="325" y="122" fill="#5F5D57" font-size="12">Tokens, ARIA &amp; keyboard nav</text>
+  </g>
+
+  <!-- Card C -->
+  <rect x="590" y="20" width="266" height="120" rx="9" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1" />
+  <g stroke="#B83214" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <path d="M 608 39 L 614 45 L 608 51" />
+    <line x1="618" y1="51" x2="626" y2="51" />
+  </g>
+  <text x="838" y="48" text-anchor="end" fill="#5F5D57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">C</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="608" y="79" fill="#141416" font-size="13.5" font-weight="700">Mobile, Data &amp; Ops</text>
+    <text x="608" y="102" fill="#3F3F46" font-size="12">Kotlin, Compose, Room, Supabase</text>
+    <text x="608" y="122" fill="#5F5D57" font-size="12">RLS, MFA, Playwright &amp; CI</text>
+  </g>
+</svg>
