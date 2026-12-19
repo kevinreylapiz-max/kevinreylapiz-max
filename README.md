@@ -161,8 +161,14 @@ flowchart LR
   Clarin, Bohol, Philippines
 </p>
 
+<a href="docs/CONTRIBUTION_GALLERY.md">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution activity animation" src="https://raw.githubusercontent.com/kevinreylapiz-max/kevinreylapiz-max/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gallery/32-hybrid-telemetry-pulse-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/gallery/32-hybrid-telemetry-pulse-light.svg" />
+  <img width="100%" src="assets/gallery/32-hybrid-telemetry-pulse-dark.svg" alt="Live GitHub contribution telemetry pulse" />
 </picture>
+</a>
+
+<p align="center">
+  <a href="docs/CONTRIBUTION_GALLERY.md"><strong>Explore all 32 live contribution graph designs (Common &#8594; Mythic) &#8594;</strong></a>
+</p>

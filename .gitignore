@@ -4,7 +4,7 @@
 !.env.example
 
 # Local visitor tracker runtime data
-data/
+**/data/*
 visitors.json
 
 # Dependencies & build output
@@ -16,3 +16,4 @@ node_modules/
 *.bak
 .DS_Store
 Thumbs.db
+!/data/contributions.json
