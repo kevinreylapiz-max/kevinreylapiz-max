@@ -1,13 +1,28 @@
-<!-- PROFILE-NAV -->
-<p align="left">
-  <a href="../README.md"><img src="https://img.shields.io/badge/%E2%86%90_Back_to_Profile-0d1117?style=flat-square&logo=github&logoColor=white" alt="Back to Profile" /></a>
-  <a href="RESUME.md"><img src="https://img.shields.io/badge/Resume-8957e5?style=flat-square" alt="Resume" /></a>
-  <a href="CACAOGUARD_PORTAL.md"><img src="https://img.shields.io/badge/CacaoGuard-238636?style=flat-square" alt="CacaoGuard" /></a>
-  <a href="SYNAPSE_OVERVIEW.md"><img src="https://img.shields.io/badge/SYNAPSE-1f6feb?style=flat-square" alt="SYNAPSE" /></a>
-  <a href="OJT_EXPERIENCE.md"><img src="https://img.shields.io/badge/ISP_OJT-bc4c00?style=flat-square" alt="OJT" /></a>
-  <a href="INDEX.md"><img src="https://img.shields.io/badge/All_Docs-30363d?style=flat-square" alt="Docs Index" /></a>
+<!-- PORTFOLIO-NAV-START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/doc-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/doc-header-light.svg" />
+  <img width="100%" src="../assets/doc-header-dark.svg" alt="Kevin Rey Lapiz Engineering Archive" />
+</picture>
+
+<p align="center">
+  <a href="../README.md"><strong>&larr; Profile</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="../docs/INDEX.md">Docs Index</a>
+  &nbsp;&#183;&nbsp;
+  <a href="../docs/RESUME.md">Resume</a>
+  &nbsp;&#183;&nbsp;
+  <a href="../docs/SYNAPSE_OVERVIEW.md">SYNAPSE</a>
+  &nbsp;&#183;&nbsp;
+  <a href="../docs/CACAOGUARD_OVERVIEW.md">CacaoGuard</a>
+  &nbsp;&#183;&nbsp;
+  <a href="../AGENTIC_WORKFLOW.md">Workflow</a>
+  &nbsp;&#183;&nbsp;
+  <a href="https://kevinreylapiz.vercel.app">Live Site &nearr;</a>
 </p>
-<!-- /PROFILE-NAV -->
+
+---
+<!-- PORTFOLIO-NAV-END -->
 
 # On-the-Job Training — DJTAL Network and Data Solution
 
@@ -30,3 +45,16 @@ Completed 320 hours of on-the-job training with an Internet service provider, co
 
 - [Resume](RESUME.md)
 - [Portfolio](../README.md)
+
+<!-- PORTFOLIO-FOOTER-START -->
+
+---
+
+<p align="center">
+  <a href="../docs/ENGINEERING_PHILOSOPHY.md">&larr; Engineering Philosophy</a>
+  &nbsp;&#183;&nbsp;
+  <a href="../README.md"><strong>&uarr; Back to Profile</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="../evidence/sample-checkpoint.md">Sample Checkpoint &rarr;</a>
+</p>
+<!-- PORTFOLIO-FOOTER-END -->

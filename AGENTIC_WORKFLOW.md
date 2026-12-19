@@ -1,3 +1,29 @@
+<!-- PORTFOLIO-NAV-START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/doc-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/doc-header-light.svg" />
+  <img width="100%" src="assets/doc-header-dark.svg" alt="Kevin Rey Lapiz Engineering Archive" />
+</picture>
+
+<p align="center">
+  <a href="README.md"><strong>&larr; Profile</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/INDEX.md">Docs Index</a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/RESUME.md">Resume</a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/SYNAPSE_OVERVIEW.md">SYNAPSE</a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/CACAOGUARD_OVERVIEW.md">CacaoGuard</a>
+  &nbsp;&#183;&nbsp;
+  <strong>Workflow</strong>
+  &nbsp;&#183;&nbsp;
+  <a href="https://kevinreylapiz.vercel.app">Live Site &nearr;</a>
+</p>
+
+---
+<!-- PORTFOLIO-NAV-END -->
+
 # Agentic Development Workflow
 
 This workflow describes how I use AI agents as engineering collaborators while keeping human direction, deterministic execution, and verification at the center.
@@ -52,3 +78,16 @@ For each task I aim to produce:
 - a short record of what worked, what failed, and what should improve next.
 
 > AI accelerates development, but engineering quality comes from clear context, deterministic checks, and accountable human review.
+
+<!-- PORTFOLIO-FOOTER-START -->
+
+---
+
+<p align="center">
+  <a href="docs/CACAOGUARD_PORTAL.md">&larr; CacaoGuard Portal</a>
+  &nbsp;&#183;&nbsp;
+  <a href="README.md"><strong>&uarr; Back to Profile</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="docs/ENGINEERING_PHILOSOPHY.md">Engineering Philosophy &rarr;</a>
+</p>
+<!-- PORTFOLIO-FOOTER-END -->
