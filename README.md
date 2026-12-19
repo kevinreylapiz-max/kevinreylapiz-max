@@ -70,8 +70,8 @@
     </td>
     <td width="50%" valign="top">
       <h3>🧠 SYNAPSE <img src="https://img.shields.io/badge/ACTIVE_SYSTEM-8957e5?style=flat-square" alt="Active System" align="right" /></h3>
-      <p>Local engineering harness in <strong>PowerShell &amp; JSON</strong> using isolated per-project Git <strong>cells</strong>, SHA-256 manifest context assembly, reusable <strong>ADB (<code>uiautomator</code>)</strong> UI smoke primitives, and human approval gates.</p>
-      <p><strong>Stack:</strong> <code>PowerShell</code> · <code>JSON</code> · <code>ADB uiautomator</code> · <code>SHA-256 Parity</code> · <code>Git Cells</code></p>
+      <p>Local engineering harness (<strong>v3.8</strong>) in <strong>PowerShell, Node &amp; JSON</strong> featuring isolated per-project Git <strong>cells</strong>, a read-only three-view Command Center (<strong>Command Deck</strong>, <strong>Living Brain</strong>, <strong>Memory &amp; Governance</strong>), lean JIT <code>skills/*.md</code> checklists, an 11-check <code>doctor</code> audit, and automated UI/accessibility/privacy QA.</p>
+      <p><strong>Stack:</strong> <code>PowerShell</code> · <code>Node.js</code> · <code>JSON</code> · <code>Command Center UI</code> · <code>ADB uiautomator</code> · <code>QA Suite</code></p>
       <p>📐 <a href="docs/SYNAPSE_OVERVIEW.md"><strong>System Overview</strong></a> · <a href="AGENTIC_WORKFLOW.md">Workflow Spec</a></p>
     </td>
   </tr>

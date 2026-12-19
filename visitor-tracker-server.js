@@ -1,18 +1,95 @@
-const express = require('express');
+const crypto = require('crypto');
 const fs = require('fs');
+const net = require('net');
 const path = require('path');
+const express = require('express');
 const axios = require('axios');
 require('dotenv').config();
 
 const app = express();
 const PORT = Number(process.env.PORT || 3000);
-const ADMIN_SECRET = process.env.ADMIN_SECRET || 'change-this-secret';
+const ADMIN_SECRET = (process.env.ADMIN_SECRET || '').trim();
 const IGNORE_IPS = (process.env.IGNORE_IPS || '')
   .split(',')
-  .map((ip) => ip.trim())
+  .map((ip) => normalizeIP(ip))
   .filter(Boolean);
 
+const rawTrustProxy = (process.env.TRUST_PROXY || '').trim().toLowerCase();
+if (rawTrustProxy === 'true') {
+  app.set('trust proxy', 1);
+} else if (/^\d+$/.test(rawTrustProxy)) {
+  app.set('trust proxy', Number(rawTrustProxy));
+} else {
+  app.set('trust proxy', false);
+}
+
 const STORAGE_PATH = path.join(__dirname, 'data', 'visitors.json');
+
+function normalizeIP(raw) {
+  return String(raw || '').trim().replace(/^::ffff:/i, '');
+}
+
+function isPrivateIPv4(ip) {
+  const parts = ip.split('.').map(Number);
+  if (parts.length !== 4 || parts.some((n) => !Number.isInteger(n) || n < 0 || n > 255)) {
+    return true;
+  }
+  const [a, b] = parts;
+  if (a === 0 || a === 10 || a === 127) return true;
+  if (a === 100 && b >= 64 && b <= 127) return true;
+  if (a === 169 && b === 254) return true;
+  if (a === 172 && b >= 16 && b <= 31) return true;
+  if (a === 192 && b === 0 && (parts[2] === 0 || parts[2] === 2)) return true;
+  if (a === 192 && b === 168) return true;
+  if (a === 198 && (b === 18 || b === 19)) return true;
+  if (a === 198 && b === 51 && parts[2] === 100) return true;
+  if (a === 203 && b === 0 && parts[2] === 113) return true;
+  if (a >= 224) return true;
+  return false;
+}
+
+function isPublicIP(raw) {
+  const ip = normalizeIP(raw);
+  const version = net.isIP(ip);
+  if (version === 4) return !isPrivateIPv4(ip);
+  if (version === 6) {
+    const low = ip.toLowerCase();
+    if (low === '::' || low === '::1') return false;
+    if (low.startsWith('fc') || low.startsWith('fd')) return false;
+    if (/^fe[89ab]/.test(low)) return false;
+    if (low.startsWith('ff')) return false;
+    if (low.startsWith('2001:db8:')) return false;
+    if (low.startsWith('::ffff:')) return isPublicIP(low.slice(7));
+    return true;
+  }
+  return false;
+}
+
+function countryCodeToFlag(code) {
+  const cc = String(code || '').trim().toUpperCase();
+  if (!/^[A-Z]{2}$/.test(cc)) return '\u2753';
+  return String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1));
+}
+
+function secretsEqual(provided, expected) {
+  if (!provided || !expected) return false;
+  const a = crypto.createHash('sha256').update(String(provided), 'utf8').digest();
+  const b = crypto.createHash('sha256').update(String(expected), 'utf8').digest();
+  return crypto.timingSafeEqual(a, b);
+}
+
+function requireAdmin(req, res, next) {
+  if (!ADMIN_SECRET) {
+    return res.status(503).json({ error: 'Admin endpoints disabled: ADMIN_SECRET not configured' });
+  }
+  const authHeader = String(req.get('authorization') || '');
+  const bearer = authHeader.toLowerCase().startsWith('bearer ') ? authHeader.slice(7).trim() : '';
+  const provided = String(req.get('x-admin-secret') || bearer || '');
+  if (!secretsEqual(provided, ADMIN_SECRET)) {
+    return res.status(403).json({ error: 'Unauthorized' });
+  }
+  return next();
+}
 
 function loadData() {
   try {
@@ -28,14 +105,15 @@ function loadData() {
 }
 
 function saveData(data) {
-  fs.mkdirSync(path.dirname(STORAGE_PATH), { recursive: true });
-  fs.writeFileSync(STORAGE_PATH, JSON.stringify(data, null, 2), 'utf8');
+  const dir = path.dirname(STORAGE_PATH);
+  fs.mkdirSync(dir, { recursive: true });
+  const tmpPath = STORAGE_PATH + '.tmp';
+  fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2), 'utf8');
+  fs.renameSync(tmpPath, STORAGE_PATH);
 }
 
 function getClientIP(req) {
-  const forwarded = req.headers['x-forwarded-for'];
-  if (forwarded) return forwarded.split(',')[0].trim();
-  return req.socket?.remoteAddress || req.connection?.remoteAddress || 'unknown';
+  return normalizeIP(req.ip || req.socket?.remoteAddress || 'unknown') || 'unknown';
 }
 
 function hideIP(ip) {
@@ -47,21 +125,23 @@ function hideIP(ip) {
   return `${ip.slice(0, 8)}***`;
 }
 
-async function getGeo(ip) {
-  if (!ip || ip === 'unknown' || ip.startsWith('::ffff:')) {
-    return { country: 'Local', city: 'Local', flag: '🏠' };
+async function getGeo(rawIp) {
+  const ip = normalizeIP(rawIp);
+  if (!isPublicIP(ip)) {
+    return { country: 'Local', city: 'Local', flag: '\u{1F3E0}' };
   }
 
   try {
-    const response = await axios.get(`https://ipapi.co/${ip}/json/`, { timeout: 3000 });
+    const url = `https://ipapi.co/${encodeURIComponent(ip)}/json/`;
+    const response = await axios.get(url, { timeout: 3000 });
     const data = response.data || {};
     return {
       country: data.country_name || 'Unknown',
       city: data.city || 'Unknown',
-      flag: data.country_code ? `🇨${data.country_code.toUpperCase()}` : '❓',
+      flag: countryCodeToFlag(data.country_code),
     };
   } catch (error) {
-    return { country: 'Unknown', city: 'Unknown', flag: '❓' };
+    return { country: 'Unknown', city: 'Unknown', flag: '\u2753' };
   }
 }
 
@@ -80,7 +160,7 @@ function createPngBuffer() {
 }
 
 app.get('/api/track', async (req, res) => {
-  const ip = getClientIP(req).replace(/^::ffff:/, '');
+  const ip = getClientIP(req);
 
   if (IGNORE_IPS.includes(ip)) {
     res.set('Content-Type', 'image/png');
@@ -122,7 +202,7 @@ app.get('/api/stats', (req, res) => {
     .map((visitor) => ({
       ip: hideIP(visitor.ip),
       visits: visitor.visits,
-      country: `${visitor.flag || '❓'} ${visitor.country || 'Unknown'}`,
+      country: `${visitor.flag || '\u2753'} ${visitor.country || 'Unknown'}`,
       city: visitor.city || 'Unknown',
       lastVisit: visitor.lastVisit,
     }));
@@ -147,7 +227,7 @@ app.get('/api/stats', (req, res) => {
 });
 
 app.get('/api/my-ip', (req, res) => {
-  const ip = getClientIP(req).replace(/^::ffff:/, '');
+  const ip = getClientIP(req);
   res.json({ ip, ignored: IGNORE_IPS.includes(ip) });
 });
 
@@ -155,22 +235,17 @@ app.get('/api/health', (req, res) => {
   res.json({ ok: true, timestamp: new Date().toISOString() });
 });
 
-app.get('/api/admin/dashboard', (req, res) => {
-  const secret = req.query.secret;
-  if (secret !== ADMIN_SECRET) {
-    return res.status(403).json({ error: 'Unauthorized' });
-  }
-
+app.get('/api/admin/dashboard', requireAdmin, (req, res) => {
   const data = loadData();
   res.json({
     totalVisitors: data.visitors.length,
     totalVisits: data.totalVisits,
-    visitors: data.visitors
+    visitors: [...data.visitors]
       .sort((a, b) => b.visits - a.visits)
       .map((visitor) => ({
         ip: visitor.ip,
         visits: visitor.visits,
-        country: `${visitor.flag || '❓'} ${visitor.country || 'Unknown'}`,
+        country: `${visitor.flag || '\u2753'} ${visitor.country || 'Unknown'}`,
         city: visitor.city || 'Unknown',
         firstVisit: visitor.firstVisit,
         lastVisit: visitor.lastVisit,
@@ -178,12 +253,7 @@ app.get('/api/admin/dashboard', (req, res) => {
   });
 });
 
-app.post('/api/admin/reset', (req, res) => {
-  const secret = req.query.secret;
-  if (secret !== ADMIN_SECRET) {
-    return res.status(403).json({ error: 'Unauthorized' });
-  }
-
+app.post('/api/admin/reset', requireAdmin, (req, res) => {
   saveData({ visitors: [], totalVisits: 0 });
   res.json({ success: true, message: 'Visitor data reset successfully.' });
 });
@@ -216,7 +286,14 @@ app.get('/badge.svg', (req, res) => {
   res.send(svg);
 });
 
-app.listen(PORT, () => {
-  console.log(`Visitor tracker running on http://localhost:${PORT}`);
-  console.log(`Use your ip in .env to exclude yourself: ${IGNORE_IPS.join(', ') || 'none configured yet'}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Visitor tracker running on http://localhost:${PORT}`);
+    console.log(`Use your ip in .env to exclude yourself: ${IGNORE_IPS.join(', ') || 'none configured yet'}`);
+    if (!ADMIN_SECRET) {
+      console.warn('WARNING: ADMIN_SECRET is not set; admin endpoints will return 503.');
+    }
+  });
+}
+
+module.exports = { app, isPublicIP, countryCodeToFlag, secretsEqual, hideIP, safeBadgeText };
