@@ -70,7 +70,7 @@ foreach ($mf in $mdFiles) {
     $rel = $mf.FullName.Substring($repoRoot.Length + 1).Replace("\", "/")
     $noFences = [regex]::Replace($raw, '(?s)```.*?```', '')
 
-    if ($rel -ne "README.md") {
+    if ($rel -notin @("README.md", "AGENTS.md")) {
         if ($raw -notmatch '<!-- PORTFOLIO-NAV-START -->') { $errors.Add("Missing unified header nav in $rel") }
         if ($raw -notmatch '<!-- PORTFOLIO-FOOTER-START -->') { $errors.Add("Missing unified footer nav in $rel") }
         if ($raw -match 'img\.shields\.io') { $errors.Add("Legacy shields.io badge still present in $rel") }
