@@ -1,13 +1,9 @@
-%% Conceptual workflow based on the documented human-directed engineering process.
-%% AI output is not itself verification; human review and acceptance remain explicit.
-flowchart TD
-    A[Human defines problem, constraints, and acceptance criteria]
-    --> B[Plan approach and identify relevant context]
-    B --> C[Provide focused context to AI collaborator]
-    C --> D[Implement in small, reviewable steps]
-    D --> E[Run deterministic tests and checks]
-    E --> F{Does the evidence support the result?}
-    F -- No --> G[Diagnose, revise, and retest]
-    G --> D
-    F -- Yes --> H[Human review and acceptance decision]
-    H --> I[Document decisions, trade-offs, and follow-up work]
+%% Fenced Multi-AI Orchestration Protocol (SYNAPSE v3.8)
+%% Reasoning, execution, and deterministic verification stay separated by explicit gates.
+flowchart LR
+    A[01 Human Spec<br/>Scope &amp; Constraints] --> B[02 Planner AI<br/>Fenced Prompt &amp; Audit]
+    B --> C[03 Executor AI<br/>Scoped Branch Diff]
+    C --> D{04 Deterministic Gates<br/>QA &middot; Doctor &middot; CI}
+    D -- Fail --> E[Diagnose &amp; Patch]
+    E --> C
+    D -- Pass --> F[05 Human Ship Gate<br/>Evidence &amp; Merge]
