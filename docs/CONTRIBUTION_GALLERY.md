@@ -26,7 +26,7 @@
 
 # Contribution Visual Gallery (16 Verified Specimens)
 
-Curated and audited for **trust at first glance**: trimmed from the initial 32 prototypes down to **16 verified, live-data SVGs** wired to GitHub GraphQL (`kevinreylapiz-max`). Every chart uses the strict 13-token **AI Systems Lab v5** dark and light palettes, explicit `<clipPath>` bounds, normalized `pathLength="100"` CSS animations (zero SMIL), `prefers-reduced-motion` fallbacks, and minimum `11.5px` typography.
+Curated and audited for **trust at first glance**: trimmed from the initial 32 prototypes down to **21 verified, live-data SVGs** wired to GitHub GraphQL (`kevinreylapiz-max`). Every chart uses the strict 13-token **AI Systems Lab v5** dark and light palettes, explicit `<clipPath>` bounds, normalized `pathLength="100"` CSS animations (zero SMIL), `prefers-reduced-motion` fallbacks, and minimum `11.5px` typography.
 
 | Total (YTD) | Current Streak | Longest Streak | Active Days | Peak Day | Public Repos | Synced (UTC) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -197,6 +197,54 @@ Curated and audited for **trust at first glance**: trimmed from the initial 32 p
 </picture>
 
 ---
+
+
+### Added via contrib-artifacts v1.0.0 (Arcade Lab & Creative Pack)
+
+#### 17 · Contribution Pac-Man Maze
+Weighted BFS route clears active contribution pellets with lane-bound ghosts (Arcade Lab, MOTION).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/17-pacman-maze-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/17-pacman-maze-light.svg" />
+  <img width="100%" src="../assets/gallery/17-pacman-maze-dark.svg" alt="17 · Contribution Pac-Man Maze" />
+</picture>
+
+#### 18 · Contribution Breakout Grid
+Precomputed bounce physics clears active contribution bricks with tracking paddle (Arcade Lab, MOTION).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/18-breakout-grid-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/18-breakout-grid-light.svg" />
+  <img width="100%" src="../assets/gallery/18-breakout-grid-dark.svg" alt="18 · Contribution Breakout Grid" />
+</picture>
+
+#### 19 · RPG Character Sheet
+Developer class, level/XP progress, real-data stat bars, and active quests (Creative Pack, MOTION).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/19-rpg-character-sheet-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/19-rpg-character-sheet-light.svg" />
+  <img width="100%" src="../assets/gallery/19-rpg-character-sheet-dark.svg" alt="19 · RPG Character Sheet" />
+</picture>
+
+#### 20 · System Boot-Log Terminal
+Monospace kernel boot log summarizing live telemetry with 16-week velocity bars (Creative Pack, MOTION).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/20-boot-log-terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/20-boot-log-terminal-light.svg" />
+  <img width="100%" src="../assets/gallery/20-boot-log-terminal-dark.svg" alt="20 · System Boot-Log Terminal" />
+</picture>
+
+#### 21 · Brutalist Editorial Dispatch
+Swiss wire-sheet layout with hero totals, quarterly ledger, and weekly cadence barcode (Creative Pack, STATIC).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gallery/21-brutalist-dispatch-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/gallery/21-brutalist-dispatch-light.svg" />
+  <img width="100%" src="../assets/gallery/21-brutalist-dispatch-dark.svg" alt="21 · Brutalist Editorial Dispatch" />
+</picture>
 
 <!-- PORTFOLIO-FOOTER-START -->
 <p align="center">

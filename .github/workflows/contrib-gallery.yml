@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Build full verified gallery via contrib-artifacts
-        uses: kevinreylapiz-max/contrib-artifacts@v0.4.0
+        uses: kevinreylapiz-max/contrib-artifacts@v1.0.0
         with:
           owner: kevinreylapiz-max
           mode: all
@@ -34,7 +34,7 @@ jobs:
 
       - name: Build data-reactive active showcase SVG
         id: rotate_active
-        uses: kevinreylapiz-max/contrib-artifacts@v0.4.0
+        uses: kevinreylapiz-max/contrib-artifacts@v1.0.0
         with:
           owner: kevinreylapiz-max
           mode: rotate

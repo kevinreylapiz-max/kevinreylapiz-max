@@ -211,5 +211,5 @@ if ($errors.Count -gt 0) {
     exit 1
 }
 
-Write-Host ("VERIFY: PASS | core_svgs={0}/16 | gallery_svgs={1}/32 | clip={2}/32 | min_font={3}px | motion_guards=core:{4}/gal:{5} | docs={6} | links={7} | anchors={8}" -f $svgs.Count, $galSvgs.Count, $clipChecked, $minFont, $coreMotion, $galleryMotion, $mdFiles.Count, $checkedLinks, $checkedAnchors) -ForegroundColor Green
+Write-Host ("VERIFY: PASS | core_svgs={0}/16 | gallery_svgs={1} | clip={2} | min_font={3}px | motion_guards=core:{4}/gal:{5} | docs={6} | links={7} | anchors={8}" -f $svgs.Count, $galSvgs.Count, $clipChecked, $minFont, $coreMotion, $galleryMotion, $mdFiles.Count, $checkedLinks, $checkedAnchors) -ForegroundColor Green
 exit 0

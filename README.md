@@ -80,7 +80,7 @@ Isolates multiple coding repositories and gates AI-assisted changes behind autom
 </table>
 
 > **04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source)* &#8212; Safety-first Python CLI that organizes cluttered folders and quarantines duplicates with **dry-run preview** and **full rollback/undo** so files are never deleted accidentally. (`Python` &#183; `unittest`)
-> **05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source &#183; v0.4.0)* &#8212; Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**21 verified designs**), bounds verifier, `data-reactive` rotator, composite GitHub Action, and [playable Pages Arcade](https://kevinreylapiz-max.github.io/contrib-artifacts/). Powers the live rotating graph below. (`Node.js` &#183; `SVG/CSS` &#183; `GitHub Actions`)
+> **05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source &#183; v1.0.0)* &#8212; Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**21 verified designs**), bounds verifier, `data-reactive` rotator, composite GitHub Action, and [playable Pages Arcade](https://kevinreylapiz-max.github.io/contrib-artifacts/). Powers the live rotating graph below. (`Node.js` &#183; `SVG/CSS` &#183; `GitHub Actions`)
 
 ---
 
@@ -169,8 +169,8 @@ flowchart LR
   <img width="100%" src="assets/contrib/active-dark.svg" alt="Live rotating GitHub contribution artifact powered by contrib-artifacts" />
 </picture>
 </a>
-<p align="center"><sub>Powered by <a href="https://github.com/kevinreylapiz-max/contrib-artifacts"><strong>contrib-artifacts</strong></a> (<code>v0.4.0</code>) &#183; <a href="https://github.com/kevinreylapiz-max/contrib-artifacts/blob/main/docs/CATALOG.md">21-Plugin Catalog</a> &#183; <a href="https://kevinreylapiz-max.github.io/contrib-artifacts/">Playable Arcade</a> &#183; <a href="https://github.com/kevinreylapiz-max/contrib-artifacts/discussions">Discussions</a></sub></p>
+<p align="center"><sub>Powered by <a href="https://github.com/kevinreylapiz-max/contrib-artifacts"><strong>contrib-artifacts</strong></a> (<code>v1.0.0</code>) &#183; <a href="https://github.com/kevinreylapiz-max/contrib-artifacts/blob/main/docs/CATALOG.md">21-Plugin Catalog</a> &#183; <a href="https://kevinreylapiz-max.github.io/contrib-artifacts/">Playable Arcade</a> &#183; <a href="https://github.com/kevinreylapiz-max/contrib-artifacts/discussions">Discussions</a></sub></p>
 
 <p align="center">
-  <a href="docs/CONTRIBUTION_GALLERY.md"><strong>Explore all 16 verified contribution graph designs (Foundations &#8594; Flagships) &#8594;</strong></a>
+  <a href="docs/CONTRIBUTION_GALLERY.md"><strong>Explore all 21 verified contribution graph designs (Foundations &#8594; Flagships) &#8594;</strong></a>
 </p>
