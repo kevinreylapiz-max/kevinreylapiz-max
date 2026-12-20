@@ -1,42 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="100%" role="img" aria-label="Five-step deterministic AI engineering workflow">
-  <rect x="0.5" y="0.5" width="879" height="179" rx="12" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1" />
-
-  <g stroke="#94A3B8" stroke-width="1.4">
-    <line x1="180" y1="71" x2="199" y2="71" />
-    <line x1="347" y1="71" x2="366" y2="71" />
-    <line x1="514" y1="71" x2="533" y2="71" />
-    <line x1="681" y1="71" x2="700" y2="71" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 176" width="100%" role="img" aria-label="Five-step deterministic AI engineering workflow">
+  <rect x="0.5" y="0.5" width="879" height="175" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    <text x="32" y="30" fill="#475569" letter-spacing="0.7">DELIVERY WORKFLOW</text>
+    <text x="848" y="30" text-anchor="end" fill="#0284C7">5 STAGES</text>
   </g>
-
+  <line x1="32" y1="44" x2="848" y2="44" stroke="#E2E8F0" stroke-width="1" />
+  <g stroke="#94A3B8" stroke-width="1.3" fill="none">
+    <line x1="180" y1="103" x2="195" y2="103" />
+    <path d="M 192 99 L 197 103 L 192 107" />
+    <line x1="347" y1="103" x2="362" y2="103" />
+    <path d="M 359 99 L 364 103 L 359 107" />
+    <line x1="514" y1="103" x2="529" y2="103" />
+    <path d="M 526 99 L 531 103 L 526 107" />
+    <line x1="681" y1="103" x2="696" y2="103" />
+    <path d="M 693 99 L 698 103 L 693 107" />
+  </g>
+  <rect x="32" y="66" width="148" height="74" rx="8" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="46" y="74" width="22" height="2.5" rx="1.25" fill="#94A3B8" />
+  <rect x="199" y="66" width="148" height="74" rx="8" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="213" y="74" width="22" height="2.5" rx="1.25" fill="#4F46E5" />
+  <rect x="366" y="66" width="148" height="74" rx="8" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="380" y="74" width="22" height="2.5" rx="1.25" fill="#334155" />
+  <rect x="533" y="66" width="148" height="74" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1" />
+  <rect x="547" y="74" width="22" height="2.5" rx="1.25" fill="#0284C7" />
+  <rect x="700" y="66" width="148" height="74" rx="8" fill="#F7F9FC" stroke="#059669" stroke-width="1" />
+  <rect x="714" y="74" width="22" height="2.5" rx="1.25" fill="#059669" />
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    <text x="46" y="92" fill="#475569">01</text>
+    <text x="213" y="92" fill="#4F46E5">02</text>
+    <text x="380" y="92" fill="#475569">03</text>
+    <text x="547" y="92" fill="#0284C7">04</text>
+    <text x="714" y="92" fill="#059669">05</text>
+  </g>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="32" y="28" width="148" height="86" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-    <text x="48" y="52" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
-    <text x="48" y="75" fill="#0F172A" font-size="13.5" font-weight="700">Define Spec</text>
-    <text x="48" y="96" fill="#475569" font-size="12">Scope &amp; limits</text>
-
-    <rect x="199" y="28" width="148" height="86" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-    <text x="215" y="52" fill="#4F46E5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
-    <text x="215" y="75" fill="#0F172A" font-size="13.5" font-weight="700">Plan With AI</text>
-    <text x="215" y="96" fill="#475569" font-size="12">Explicit steps</text>
-
-    <rect x="366" y="28" width="148" height="86" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-    <text x="382" y="52" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
-    <text x="382" y="75" fill="#0F172A" font-size="13.5" font-weight="700">Build Diffs</text>
-    <text x="382" y="96" fill="#475569" font-size="12">Scoped edits</text>
-
-    <rect x="533" y="28" width="148" height="86" rx="9" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.3" />
-    <text x="549" y="52" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">04</text>
-    <text x="549" y="75" fill="#0F172A" font-size="13.5" font-weight="700">Verify Gates</text>
-    <text x="549" y="96" fill="#475569" font-size="12">QA, audit &amp; CI</text>
-
-    <rect x="700" y="28" width="148" height="86" rx="9" fill="#FFFFFF" stroke="#059669" stroke-width="1.4" />
-    <rect x="716" y="28" width="116" height="3" rx="1.5" fill="#059669" />
-    <text x="716" y="52" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">05</text>
-    <text x="716" y="75" fill="#0F172A" font-size="13.5" font-weight="700">Human Ship</text>
-    <text x="716" y="96" fill="#475569" font-size="12">Evidence &amp; merge</text>
+    <text x="46" y="112" fill="#0F172A" font-size="13.5" font-weight="700">Define Spec</text>
+    <text x="46" y="129" fill="#475569" font-size="11.5">Scope &amp; limits</text>
+    <text x="213" y="112" fill="#0F172A" font-size="13.5" font-weight="700">Plan With AI</text>
+    <text x="213" y="129" fill="#475569" font-size="11.5">Explicit steps</text>
+    <text x="380" y="112" fill="#0F172A" font-size="13.5" font-weight="700">Build Diffs</text>
+    <text x="380" y="129" fill="#475569" font-size="11.5">Scoped edits</text>
+    <text x="547" y="112" fill="#0F172A" font-size="13.5" font-weight="700">Verify Gates</text>
+    <text x="547" y="129" fill="#334155" font-size="11.5">QA, audit &amp; CI</text>
+    <text x="714" y="112" fill="#0F172A" font-size="13.5" font-weight="700">Human Ship</text>
+    <text x="714" y="129" fill="#475569" font-size="11.5">Evidence &amp; merge</text>
+    <text x="440" y="160" text-anchor="middle" fill="#475569" font-size="11.5">If any gate fails, patch and re-run before merging.</text>
   </g>
-
-  <path d="M 607 114 L 607 143 L 440 143 L 440 118" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-dasharray="4 4" />
-  <polygon points="440,115 436,122 444,122" fill="#0284C7" />
-  <text x="524" y="163" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">If any gate fails, patch and re-run before merging</text>
 </svg>
