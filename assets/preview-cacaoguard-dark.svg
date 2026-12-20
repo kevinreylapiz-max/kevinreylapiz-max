@@ -8,12 +8,10 @@
     <text x="20" y="24" fill="#F0F6FC" font-size="13" font-weight="700">CacaoGuard</text>
     <text x="420" y="24" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">EDGE AI</text>
 
-    <!-- Phone viewport -->
     <rect x="20" y="54" width="114" height="136" rx="14" fill="#0E1420" stroke="#334566" stroke-width="1.3" />
     <rect x="59" y="61" width="36" height="4" rx="2" fill="#1B2436" />
     <rect x="28" y="72" width="98" height="94" rx="6" fill="#141C2B" stroke="#222E44" stroke-width="1" />
 
-    <!-- Stylized cacao pod + cyan CV brackets -->
     <path d="M 77 88 C 94 94, 98 118, 77 138 C 56 118, 60 94, 77 88 Z" fill="#1B2436" stroke="#C6D3E3" stroke-width="1.2" />
     <path d="M 77 88 L 77 138" stroke="#8A9BB5" stroke-width="0.9" />
     <path d="M 68 98 Q 77 113 68 128" fill="none" stroke="#8A9BB5" stroke-width="0.8" />
@@ -28,7 +26,6 @@
     <text x="77" y="160" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">OFFLINE</text>
     <rect x="59" y="177" width="36" height="3" rx="1.5" fill="#334566" />
 
-    <!-- 3 concise pipeline cards -->
     <rect x="152" y="54" width="268" height="40" rx="8" fill="#0E1420" stroke="#222E44" stroke-width="1" />
     <text x="168" y="72" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
     <text x="192" y="72" fill="#F0F6FC" font-size="12.5" font-weight="700">Capture cacao pod</text>

@@ -27,7 +27,6 @@
   <rect x="786" y="10" width="70" height="22" rx="5" fill="#EEF2F8" stroke="#94A3B8" stroke-width="1" />
   <text x="821" y="25" text-anchor="middle" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Ctrl+K</text>
 
-  <!-- 3 Telemetry panels -->
   <rect x="20" y="56" width="212" height="156" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
   <rect x="248" y="56" width="388" height="156" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
   <rect x="652" y="56" width="208" height="156" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
@@ -46,7 +45,7 @@
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">
-    <text x="266" y="79" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700">TOPOLOGY // FENCED LOOP</text>
+    <text x="266" y="79" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700">WORKFLOW PIPELINE</text>
     <line x1="248" y1="90" x2="636" y2="90" stroke="#CBD5E1" stroke-width="1" />
 
     <g stroke="#94A3B8" stroke-width="1.2">
