@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kevin Rey Lapiz - Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.4in 0.5in;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 9pt;
+      line-height: 1.24;
+      color: #111111;
+      background: #ffffff;
+    }
+    .page {
+      max-width: 7.5in;
+      margin: 0 auto;
+    }
+    @media screen {
+      body {
+        background: #f2f4f7;
+        padding: 24px 16px;
+      }
+      .page {
+        background: #ffffff;
+        padding: 0.45in 0.5in;
+        box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+      }
+      .print-note {
+        max-width: 7.5in;
+        margin: 0 auto 10px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        font-size: 12px;
+        color: #475569;
+        text-align: right;
+      }
+      .print-note button {
+        font-size: 12px;
+        padding: 4px 10px;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    }
+    @media print {
+      .print-note { display: none; }
+      body { background: #ffffff; }
+      a { color: #111111; text-decoration: none; }
+    }
+    header {
+      text-align: center;
+      margin-bottom: 8pt;
+    }
+    h1 {
+      margin: 0 0 2pt;
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: 0.2pt;
+      line-height: 1.1;
+    }
+    .contact {
+      margin: 0;
+      font-size: 8.8pt;
+      color: #222222;
+    }
+    .contact a {
+      color: #111111;
+      text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-top: 8.5pt;
+    }
+    h2 {
+      margin: 0 0 4pt;
+      padding-bottom: 1.5pt;
+      font-size: 9.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.65pt;
+      border-bottom: 0.85pt solid #111111;
+    }
+    .entry {
+      margin-bottom: 5pt;
+      page-break-inside: avoid;
+    }
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+    .title {
+      font-weight: 700;
+      font-size: 9.1pt;
+    }
+    .sub {
+      font-style: italic;
+      font-size: 8.8pt;
+    }
+    .meta {
+      font-size: 8.6pt;
+      white-space: nowrap;
+      text-align: right;
+    }
+    .tech {
+      font-weight: 400;
+      font-style: italic;
+      font-size: 8.6pt;
+    }
+    ul {
+      margin: 2pt 0 0 14pt;
+      padding: 0;
+    }
+    li {
+      margin: 0 0 1.5pt;
+      padding: 0;
+    }
+    .skills p {
+      margin: 0 0 2pt;
+      font-size: 8.9pt;
+    }
+    .skills p:last-child {
+      margin-bottom: 0;
+    }
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 8.3pt;
+    }
+  </style>
+</head>
+<body>
+  <div class="print-note">
+    ATS-friendly 1-page Letter layout &nbsp;
+    <button type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+  <main class="page">
+    <header>
+      <h1>Kevin Rey Lapiz</h1>
+      <p class="contact">
+        Clarin, Bohol, Philippines &nbsp;|&nbsp;
+        <a href="mailto:kevinreylapiz@gmail.com">kevinreylapiz@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://kevinreylapiz.vercel.app">kevinreylapiz.vercel.app</a> &nbsp;|&nbsp;
+        <a href="https://github.com/kevinreylapiz-max">github.com/kevinreylapiz-max</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="title">Bohol Island State University &ndash; Clarin Campus</span>
+          <span class="meta">Clarin, Bohol, Philippines</span>
+        </div>
+        <div class="row">
+          <span class="sub">Bachelor of Science in Computer Science (4th Year)</span>
+          <span class="meta">2023 &ndash; Expected 2027</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="title">Clarin National School of Fisheries</span>
+          <span class="meta">Clarin, Bohol, Philippines</span>
+        </div>
+        <div class="row">
+          <span class="sub">Senior High School &ndash; TVL Track (Computer Systems Servicing), With Honor</span>
+          <span class="meta">2021 &ndash; 2023</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="title">DJTAL Network and Data Solution</span>
+          <span class="meta">Tubigon, Bohol, Philippines</span>
+        </div>
+        <div class="row">
+          <span class="sub">On-the-Job Trainee (ISP &amp; Field Networking)</span>
+          <span class="meta">320 Hours Completed</span>
+        </div>
+        <ul>
+          <li>Traveled across service areas to diagnose client connectivity issues and assist with residential and commercial internet installations.</li>
+          <li>Configured customer internet connections and premises equipment for new subscribers.</li>
+          <li>Installed and supported fiber-optic, multi-core, and UTP cabling alongside networking and computer systems maintenance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="row">
+          <span class="title">CacaoGuard &ndash; Offline Vision Android Thesis App <span class="tech">| Kotlin, Jetpack Compose, TFLite (YOLOv10n), Room, Supabase</span></span>
+          <span class="meta"><a href="https://cacaoguard.cacaoguard.workers.dev">cacaoguard.cacaoguard.workers.dev</a></span>
+        </div>
+        <ul>
+          <li>Built and defended an offline-first Android app using MVVM and Hilt for on-device YOLOv10n cacao-pod detection (3 classes, confidence filtering) and geotagged field records.</li>
+          <li>Implemented CameraX capture, Room local persistence with explicit sync states (<code>pending</code>, <code>synced</code>, <code>failed</code>), optional GPS tagging, OSMDroid clustering/heatmap layers, and Supabase sync.</li>
+          <li>Automated UI smoke testing with PowerShell and ADB (<code>uiautomator</code>), and deployed a public Astro + TypeScript + Leaflet portal on Cloudflare Workers (23/23 verification checks passing).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="title">SpendLore &ndash; Personal Expense Journal Web App <span class="tech">| React, TypeScript, Vite, Supabase, PostgreSQL, Playwright</span></span>
+          <span class="meta"><a href="https://spendlore.vercel.app">spendlore.vercel.app</a></span>
+        </div>
+        <ul>
+          <li>Built and deployed a production expense journal formatted in Philippine Peso (&#8369;) with spending analytics, date-range reports, searchable history, and deterministic exports.</li>
+          <li>Implemented TOTP multi-factor authentication, PostgreSQL Row-Level Security (RLS), optional bring-your-own-AI insights, and automated Vitest/Playwright tests via GitHub Actions CI.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="title">SYNAPSE &ndash; Human-Directed AI Engineering Workspace <span class="tech">| PowerShell, Node.js, JSON</span></span>
+          <span class="meta">Private Source (v3.8)</span>
+        </div>
+        <ul>
+          <li>Engineered a multi-repository workflow harness with isolated Git cells, a central project registry, and deterministic manifest-driven context assembly verified with SHA-256 parity checks.</li>
+          <li>Built a read-only dashboard (Command Deck, Living Brain, Memory &amp; Governance) with <code>Ctrl+K</code> navigation, ARIA tabs, outbound secret redaction, an 11-check audit, and a 12-check automated QA suite.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="title">contrib-artifacts &ndash; GitHub Contribution SVG Action <span class="tech">| Node.js, SVG, GitHub Actions</span></span>
+          <span class="meta"><a href="https://github.com/kevinreylapiz-max/contrib-artifacts">github.com/kevinreylapiz-max/contrib-artifacts</a></span>
+        </div>
+        <ul>
+          <li>Published an open-source GitHub Action and CLI (<code>v1.2.0</code>) generating dual-theme contribution SVGs across 21 plugins and 8 palette presets, with bounds/XML verification, <code>node:test</code> checks, and a GitHub Pages preview arcade.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="title">SafeFileOrganizer &ndash; File Organization CLI <span class="tech">| Python Standard Library, unittest</span></span>
+          <span class="meta"><a href="https://github.com/kevinreylapiz-max/SafeFileOrganizer">github.com/kevinreylapiz-max/SafeFileOrganizer</a></span>
+        </div>
+        <ul>
+          <li>Built a safety-first Python CLI that classifies files, detects duplicates, and routes items to a review quarantine using dry-run previews and undo support so files are not deleted during normal operation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leadership &amp; Military Training</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="title">Naval ROTC Officer &ndash; Bohol Island State University, Clarin Campus</span>
+          <span class="meta">2023 &ndash; Present</span>
+        </div>
+        <div class="row">
+          <span class="sub">Department of Naval Science and Tactics</span>
+          <span class="meta">Philippine Navy Reserve Force</span>
+        </div>
+        <ul>
+          <li>Served as Junior Staff Instructor (AY 2026&ndash;2027), Battalion N3 &ndash; Operations &amp; Training (AY 2025&ndash;2026), and Battalion N5 &ndash; Plans &amp; Programs (AY 2024&ndash;2025).</li>
+          <li>Planned, coordinated, and supported unit training programs, operational logistics, and organizational events.</li>
+          <li>Completed Military Science 1, 2, and 3 (Cebu Technological University &ndash; Carmen) as a Philippine Navy reservist.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p><strong>Languages:</strong> Kotlin, TypeScript, JavaScript, Python, SQL, PHP</p>
+      <p><strong>Mobile &amp; Web:</strong> Android, Jetpack Compose, MVVM, Hilt, CameraX, React, Vite, Astro, HTML/CSS</p>
+      <p><strong>Backend &amp; Data:</strong> Supabase, PostgreSQL, Node.js, Express, Room, SQLite, MySQL</p>
+      <p><strong>Applied AI &amp; Vision:</strong> TensorFlow Lite, YOLOv10n, Roboflow, Ultralytics</p>
+      <p><strong>Maps, Cloud &amp; Tools:</strong> OSMDroid, Leaflet, Vercel, Cloudflare Workers, Git, GitHub Actions, PowerShell</p>
+      <p><strong>Testing:</strong> ADB (<code>uiautomator</code>), Vitest, Playwright, <code>unittest</code>, Node.js Test Runner</p>
+    </section>
+  </main>
+</body>
+</html>
