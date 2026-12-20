@@ -67,7 +67,7 @@ Isolates multiple coding repositories and gates AI-assisted changes behind autom
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/preview-spendlore-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/preview-spendlore-light.svg" />
-          <img width="100%" src="assets/preview-spendlore-dark.svg" alt="SpendLore web app sample dashboard preview" />
+          <img width="100%" src="assets/preview-spendlore-dark.svg" alt="SpendLore expense journal dashboard preview" />
         </picture>
       </a>
       <h4>03 &#183; SpendLore &#8212; Production Expense Journal</h4>
@@ -166,6 +166,6 @@ flowchart LR
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib/active-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/contrib/active-light.svg" />
-  <img width="100%" src="assets/contrib/active-dark.svg" alt="AI Systems Lab live GitHub contribution graph" />
+  <img width="100%" src="assets/contrib/active-dark.svg" alt="GitHub contribution activity" />
 </picture>
 </a>

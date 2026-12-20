@@ -23,8 +23,8 @@ jobs:
       - name: Clear previous generated SVGs
         run: rm -f assets/contrib/*.svg
 
-      - name: Build AI Systems Lab contribution graph
-        uses: kevinreylapiz-max/contrib-artifacts@v1.1.0
+      - name: Build contribution graph
+        uses: kevinreylapiz-max/contrib-artifacts@v1.2.0
         with:
           owner: kevinreylapiz-max
           mode: plugin
@@ -50,5 +50,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/contributions.json assets/contrib
-          git commit -m "chore(graph): refresh AI Systems Lab contribution graph"
+          git commit -m "chore(graph): refresh contribution graph"
           git push

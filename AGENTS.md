@@ -14,7 +14,7 @@ Read this before modifying any file in `kevinreylapiz-max`.
 - **Audience:** Plain-English summary first (recruiters/managers), concrete architecture & stack right after (CS/IT engineers).
 - **Open front page:** Keep featured projects visible directly in `README.md`. Reserve `<details>` only for optional deep diagrams.
 
-## 3. Visual System (AI Systems Lab v5)
+## 3. Visual System
 - **Strict 13-token SVG palettes (no stray hex, `rgb()`, or `hsl()`):**
   - Dark (`*-dark.svg`): `#080B12`, `#0E1420`, `#141C2B`, `#1B2436`, `#222E44`, `#334566`, `#F0F6FC`, `#C6D3E3`, `#8A9BB5`, `#38BDF8`, `#0C2438`, `#818CF8`, `#34D399`
   - Light (`*-light.svg`): `#F7F9FC`, `#FFFFFF`, `#EEF2F8`, `#E2E8F0`, `#CBD5E1`, `#94A3B8`, `#0F172A`, `#334155`, `#475569`, `#0284C7`, `#E0F2FE`, `#4F46E5`, `#059669`
