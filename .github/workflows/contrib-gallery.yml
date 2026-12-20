@@ -24,7 +24,7 @@ jobs:
         run: rm -f assets/contrib/*.svg
 
       - name: Build contribution graph
-        uses: kevinreylapiz-max/contrib-artifacts@v1.3.0
+        uses: kevinreylapiz-max/contrib-artifacts@v1.3.1
         with:
           owner: kevinreylapiz-max
           mode: plugin
