@@ -1,7 +1,7 @@
 {
-  "strategy": "pinned",
-  "theme": "16-hybrid-telemetry-pulse",
-  "defaultTheme": "16-hybrid-telemetry-pulse",
-  "palette": "ai-systems-lab",
-  "cleanChrome": true
+    "palette":  "ai-systems-lab",
+    "cleanChrome":  true,
+    "defaultTheme":  "22-live-engineering-dashboard",
+    "theme":  "22-live-engineering-dashboard",
+    "strategy":  "pinned"
 }

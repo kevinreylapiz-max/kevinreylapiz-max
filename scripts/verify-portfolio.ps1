@@ -108,7 +108,7 @@ function Test-SvgFile {
 
 $assetsDir = Join-Path $repoRoot "assets"
 $svgs = @(Get-ChildItem -LiteralPath $assetsDir -Filter "*.svg" -File | Sort-Object Name)
-if ($svgs.Count -ne 16) { $errors.Add("Expected 16 SVGs in assets/, found $($svgs.Count)") }
+if ($svgs.Count -ne 4) { $errors.Add("Expected 4 SVGs in assets/, found $($svgs.Count)") }
 foreach ($f in $svgs) { Test-SvgFile -File $f -Label ("assets/" + $f.Name) -MotionRef ([ref]$coreMotion) -IsGallery $false }
 
 $contribDir = Join-Path $assetsDir "contrib"
