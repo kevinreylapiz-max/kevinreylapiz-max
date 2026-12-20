@@ -79,7 +79,7 @@ Isolates multiple coding repositories and gates AI-assisted changes behind autom
   </tr>
 </table>
 
-> **04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source)* &#8212; Safety-first Python CLI that organizes cluttered folders and quarantines duplicates with **dry-run preview** and **full rollback/undo** so files are never deleted accidentally. (`Python` &#183; `unittest`)
+> **04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source)* &#8212; Safety-first Python CLI that organizes cluttered folders and quarantines duplicates with **dry-run preview** and **full rollback/undo** so files are never deleted accidentally. (`Python` &#183; `unittest`)<br />
 > **05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source)* &#8212; Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**21 verified designs**), bounds verifier, `data-reactive` rotator, composite GitHub Action, and [playable Pages Arcade](https://kevinreylapiz-max.github.io/contrib-artifacts/). Powers the live contribution graph below. (`Node.js` &#183; `SVG/CSS` &#183; `GitHub Actions`)
 
 ---
