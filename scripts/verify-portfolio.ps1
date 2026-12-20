@@ -111,16 +111,13 @@ $svgs = @(Get-ChildItem -LiteralPath $assetsDir -Filter "*.svg" -File | Sort-Obj
 if ($svgs.Count -ne 16) { $errors.Add("Expected 16 SVGs in assets/, found $($svgs.Count)") }
 foreach ($f in $svgs) { Test-SvgFile -File $f -Label ("assets/" + $f.Name) -MotionRef ([ref]$coreMotion) -IsGallery $false }
 
-$galDir = Join-Path $assetsDir "gallery"
-$galSvgs = if (Test-Path -LiteralPath $galDir) { @(Get-ChildItem -LiteralPath $galDir -Filter "*.svg" -File | Sort-Object Name) } else { @() }
-if ($galSvgs.Count -lt 32 -or ($galSvgs.Count % 2) -ne 0) { $errors.Add("Expected >=32 paired SVGs in assets/gallery/, found $($galSvgs.Count)") }
-foreach ($gf in $galSvgs) { Test-SvgFile -File $gf -Label ("assets/gallery/" + $gf.Name) -MotionRef ([ref]$galleryMotion) -IsGallery $true }
-
 $contribDir = Join-Path $assetsDir "contrib"
+$contribSvgs = if (Test-Path -LiteralPath $contribDir) { @(Get-ChildItem -LiteralPath $contribDir -Filter "*.svg" -File | Sort-Object Name) } else { @() }
+if ($contribSvgs.Count -ne 2) { $errors.Add("Expected exactly 2 SVGs in assets/contrib/, found $($contribSvgs.Count)") }
 foreach ($cname in @("active-dark.svg", "active-light.svg")) {
     $cf = Join-Path $contribDir $cname
     if (-not (Test-Path -LiteralPath $cf -PathType Leaf)) {
-        $errors.Add("Missing rotated showcase SVG: assets/contrib/$cname")
+        $errors.Add("Missing contribution graph SVG: assets/contrib/$cname")
     } else {
         Test-SvgFile -File (Get-Item -LiteralPath $cf) -Label ("assets/contrib/" + $cname) -MotionRef ([ref]$galleryMotion) -IsGallery $true
     }
@@ -136,12 +133,12 @@ if (-not (Test-Path -LiteralPath $dataPath -PathType Leaf)) {
         $daySum = 0
         foreach ($wk in $dObj.weeks) { foreach ($dy in $wk.days) { $daySum += [int]$dy.count } }
         $totFmt = ([int]$dObj.totals.total).ToString("N0", $inv)
-        $flagPath = Join-Path $galDir "16-hybrid-telemetry-pulse-dark.svg"
+        $flagPath = Join-Path $contribDir "active-dark.svg"
         if (Test-Path -LiteralPath $flagPath -PathType Leaf) {
             $fRaw = [System.IO.File]::ReadAllText($flagPath, $utf8NoBom)
             if ($fRaw -notmatch [regex]::Escape($totFmt)) { $errors.Add("Flagship SVG missing live total $totFmt") }
-        } else { $errors.Add("Missing flagship 16-hybrid-telemetry-pulse-dark.svg") }
-        $nnPath = Join-Path $galDir "15-neural-weight-network-dark.svg"
+        } else { $errors.Add("Missing assets/contrib/active-dark.svg") }
+        $nnPath = Join-Path $contribDir "15-neural-weight-network-dark.svg"
         if (Test-Path -LiteralPath $nnPath -PathType Leaf) {
             $nnRaw = [System.IO.File]::ReadAllText($nnPath, $utf8NoBom)
             $qSum = 0; $qFound = 0
@@ -211,5 +208,5 @@ if ($errors.Count -gt 0) {
     exit 1
 }
 
-Write-Host ("VERIFY: PASS | core_svgs={0}/16 | gallery_svgs={1} | clip={2} | min_font={3}px | motion_guards=core:{4}/gal:{5} | docs={6} | links={7} | anchors={8}" -f $svgs.Count, $galSvgs.Count, $clipChecked, $minFont, $coreMotion, $galleryMotion, $mdFiles.Count, $checkedLinks, $checkedAnchors) -ForegroundColor Green
+Write-Host ("VERIFY: PASS | core_svgs={0}/16 | contrib_svgs={1}/2 | clip={2}/2 | min_font={3}px | motion_guards=core:{4}/gal:{5} | docs={6} | links={7} | anchors={8}" -f $svgs.Count, $contribSvgs.Count, $clipChecked, $minFont, $coreMotion, $galleryMotion, $mdFiles.Count, $checkedLinks, $checkedAnchors) -ForegroundColor Green
 exit 0

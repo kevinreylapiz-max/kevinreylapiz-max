@@ -1,4 +1,4 @@
-name: Refresh Contribution Gallery
+name: Refresh Contribution Graph
 
 on:
   schedule:
@@ -9,53 +9,46 @@ permissions:
   contents: write
 
 concurrency:
-  group: contrib-gallery-sync
+  group: contrib-graph-sync
   cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
       - name: Checkout main
         uses: actions/checkout@v7
 
-      - name: Build full verified gallery via contrib-artifacts
-        uses: kevinreylapiz-max/contrib-artifacts@v1.0.0
-        with:
-          owner: kevinreylapiz-max
-          mode: all
-          output-dir: assets/gallery
-          data-file: data/contributions.json
-          token: ${{ secrets.GH_STATS_TOKEN }}
-
-      - name: Clear stale rotated SVGs
+      - name: Clear previous generated SVGs
         run: rm -f assets/contrib/*.svg
 
-      - name: Build data-reactive active showcase SVG
-        id: rotate_active
-        uses: kevinreylapiz-max/contrib-artifacts@v1.0.0
+      - name: Build AI Systems Lab contribution graph
+        uses: kevinreylapiz-max/contrib-artifacts@v1.1.0
         with:
           owner: kevinreylapiz-max
-          mode: rotate
-          strategy: data-reactive
+          mode: plugin
+          theme: 16-hybrid-telemetry-pulse
+          palette: ai-systems-lab
+          clean: "true"
+          active-only: "true"
           output-dir: assets/contrib
           data-file: data/contributions.json
           config-file: profile-artifacts.config.json
           token: ${{ secrets.GH_STATS_TOKEN }}
 
-      - name: Verify all SVGs, tokens, and links
+      - name: Verify portfolio SVGs and links
         shell: pwsh
         run: ./scripts/verify-portfolio.ps1
 
-      - name: Commit refreshed artifacts if changed
+      - name: Commit refreshed graph if changed
         run: |
-          if [ -z "$(git status --porcelain data assets/gallery assets/contrib)" ]; then
-            echo "No artifact changes to commit."
+          if [ -z "$(git status --porcelain data assets/contrib)" ]; then
+            echo "No graph changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/contributions.json assets/gallery assets/contrib
-          git commit -m "chore(artifacts): refresh SVGs (${{ steps.rotate_active.outputs.active-theme }} | ${{ steps.rotate_active.outputs.reason }})"
+          git add data/contributions.json assets/contrib
+          git commit -m "chore(graph): refresh AI Systems Lab contribution graph"
           git push

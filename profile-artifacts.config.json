@@ -1,20 +1,7 @@
 {
-  "strategy": "data-reactive",
+  "strategy": "pinned",
+  "theme": "16-hybrid-telemetry-pulse",
   "defaultTheme": "16-hybrid-telemetry-pulse",
-  "weekendTheme": "17-pacman-maze",
-  "standbyTheme": "02-minimal-dot-matrix",
-  "peakTheme": "14-pcb-circuit-trace",
-  "flagshipTheme": "16-hybrid-telemetry-pulse",
-  "streakMilestone": 30,
-  "enableStandbyOnZeroToday": true,
-  "cyclePool": [
-    "16-hybrid-telemetry-pulse",
-    "14-pcb-circuit-trace",
-    "15-neural-weight-network",
-    "17-pacman-maze",
-    "18-breakout-grid",
-    "19-rpg-character-sheet",
-    "20-boot-log-terminal",
-    "21-brutalist-dispatch"
-  ]
+  "palette": "ai-systems-lab",
+  "cleanChrome": true
 }
