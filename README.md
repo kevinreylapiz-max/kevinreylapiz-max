@@ -64,7 +64,7 @@ Node.js &#183; SVG/CSS &#183; GitHub Actions
 
 ## Live Activity
 
-Real GitHub activity synced daily by [contrib-artifacts@v1.3.0](https://github.com/kevinreylapiz-max/contrib-artifacts/releases/tag/v1.3.0) (22-live-engineering-dashboard) &#8212; combining a 52-week heatmap, activity mix, top languages, and rolling weekly cadence.
+Real GitHub activity synced daily by [contrib-artifacts@v1.3.1](https://github.com/kevinreylapiz-max/contrib-artifacts/releases/tag/v1.3.1) (22-live-engineering-dashboard) &#8212; combining a 52-week heatmap, activity mix, top languages, and rolling weekly cadence.
 
 <a href="https://github.com/kevinreylapiz-max/contrib-artifacts">
 <picture>
