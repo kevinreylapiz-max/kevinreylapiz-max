@@ -1,28 +1,52 @@
 {
   "login": "kevinreylapiz-max",
-  "fetchedAt": "2026-12-20T08:17:58.341Z",
+  "fetchedAt": "2026-12-20T14:45:22.240Z",
   "totals": {
-    "total": 777,
-    "commits": 94,
-    "prs": 19,
+    "total": 792,
+    "commits": 101,
+    "prs": 26,
     "issues": 1,
     "reposCreated": 3,
-    "restricted": 655,
+    "restricted": 656,
     "publicRepos": 3,
     "stars": 2
   },
   "topLangs": [
     {
-      "name": "PowerShell",
-      "repos": 1
-    },
-    {
       "name": "Python",
-      "repos": 1
+      "repos": 1,
+      "bytes": 339529,
+      "pct": 70.4
     },
     {
       "name": "JavaScript",
-      "repos": 1
+      "repos": 1,
+      "bytes": 119241,
+      "pct": 24.7
+    },
+    {
+      "name": "PowerShell",
+      "repos": 1,
+      "bytes": 20009,
+      "pct": 4.1
+    },
+    {
+      "name": "Batchfile",
+      "repos": 0,
+      "bytes": 1549,
+      "pct": 0.3
+    },
+    {
+      "name": "Shell",
+      "repos": 0,
+      "bytes": 1111,
+      "pct": 0.2
+    },
+    {
+      "name": "Mermaid",
+      "repos": 0,
+      "bytes": 936,
+      "pct": 0.2
     }
   ],
   "weeks": [
@@ -2058,7 +2082,7 @@
       "days": [
         {
           "date": "2026-12-20",
-          "count": 29,
+          "count": 44,
           "weekday": 0
         }
       ]
