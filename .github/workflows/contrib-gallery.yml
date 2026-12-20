@@ -24,11 +24,11 @@ jobs:
         run: rm -f assets/contrib/*.svg
 
       - name: Build contribution graph
-        uses: kevinreylapiz-max/contrib-artifacts@v1.2.0
+        uses: kevinreylapiz-max/contrib-artifacts@v1.3.0
         with:
           owner: kevinreylapiz-max
           mode: plugin
-          theme: 16-hybrid-telemetry-pulse
+          theme: 22-live-engineering-dashboard
           palette: ai-systems-lab
           clean: "true"
           active-only: "true"

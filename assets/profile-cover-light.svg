@@ -1,42 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 268" width="100%" role="img" aria-label="Kevin Rey Lapiz - Full-Stack, Android and Applied AI Engineer">
-  <rect x="0.5" y="0.5" width="879" height="267" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
-    <text x="36" y="56" fill="#475569" letter-spacing="0.8">CLARIN, BOHOL, PH &#183; BSCS &#39;27</text>
-  </g>
-  <rect x="36" y="70" width="36" height="3" rx="1.5" fill="#0284C7" />
-  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="36" y="122" fill="#0F172A" font-size="44" font-weight="800" letter-spacing="-1.4">Kevin Rey Lapiz</text>
-    <text x="36" y="154" fill="#334155" font-size="16" font-weight="600">Full-Stack, Android &amp; Applied AI Engineer</text>
-    <text x="36" y="182" fill="#475569" font-size="13.5">Building offline-first mobile vision, production web apps,</text>
-    <text x="36" y="201" fill="#475569" font-size="13.5">and test-verified engineering tooling.</text>
-  </g>
-  <line x1="36" y1="217" x2="480" y2="217" stroke="#E2E8F0" stroke-width="1" />
-  <text x="36" y="236" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">BISU Clarin &#183; PH Navy Reserve Force &#183; NROTC Instructor</text>
-  <rect x="518" y="28" width="326" height="212" rx="10" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1" />
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
-    <text x="538" y="54" fill="#475569" font-weight="700" letter-spacing="0.7">SELECTED WORK</text>
-    <text x="826" y="54" text-anchor="end" fill="#0284C7" font-weight="700">5 PROJECTS</text>
-  </g>
-  <line x1="518" y1="68" x2="844" y2="68" stroke="#E2E8F0" stroke-width="1" />
-  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="538" y="93" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01</text>
-    <text x="564" y="93" fill="#0F172A" font-size="13" font-weight="600">SYNAPSE</text>
-    <text x="826" y="93" text-anchor="end" fill="#475569" font-size="11.5">AI Workflow Harness</text>
-    <line x1="538" y1="104" x2="826" y2="104" stroke="#E2E8F0" stroke-width="1" />
-    <text x="538" y="126" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02</text>
-    <text x="564" y="126" fill="#0F172A" font-size="13" font-weight="600">CacaoGuard</text>
-    <text x="826" y="126" text-anchor="end" fill="#475569" font-size="11.5">Offline Vision App</text>
-    <line x1="538" y1="137" x2="826" y2="137" stroke="#E2E8F0" stroke-width="1" />
-    <text x="538" y="159" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03</text>
-    <text x="564" y="159" fill="#0F172A" font-size="13" font-weight="600">SpendLore</text>
-    <text x="826" y="159" text-anchor="end" fill="#059669" font-size="11.5" font-weight="700">Live Web App</text>
-    <line x1="538" y1="170" x2="826" y2="170" stroke="#E2E8F0" stroke-width="1" />
-    <text x="538" y="192" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">04</text>
-    <text x="564" y="192" fill="#0F172A" font-size="13" font-weight="600">contrib-artifacts</text>
-    <text x="826" y="192" text-anchor="end" fill="#475569" font-size="11.5">GitHub Action</text>
-    <line x1="538" y1="203" x2="826" y2="203" stroke="#E2E8F0" stroke-width="1" />
-    <text x="538" y="225" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">05</text>
-    <text x="564" y="225" fill="#0F172A" font-size="13" font-weight="600">SafeFileOrganizer</text>
-    <text x="826" y="225" text-anchor="end" fill="#475569" font-size="11.5">Python CLI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" width="100%" role="img" aria-label="Kevin Rey Lapiz - Full-Stack, Android and Applied AI Engineer">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="878" height="196" rx="13" />
+    </clipPath>
+    <clipPath id="hero-wave-clip">
+      <rect x="480" y="1" width="399" height="146" />
+    </clipPath>
+    <linearGradient id="hero-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="hero-bar-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="hero-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes hWaveA { from { transform: translateX(0); } to { transform: translateX(-220px); } }
+    @keyframes hWaveB { from { transform: translateX(-200px); } to { transform: translateX(0); } }
+    @keyframes hWaveC { from { transform: translateX(0); } to { transform: translateX(-220px); } }
+    @keyframes hComet { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes hSheen { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes hPing { 0% { transform: scale(1); opacity: 0.72; } 100% { transform: scale(2.6); opacity: 0; } }
+    @keyframes hNode { 0%, 100% { opacity: 0.48; } 50% { opacity: 1; } }
+    .h-wa { animation: hWaveA 19s linear infinite; }
+    .h-wb { animation: hWaveB 14s linear infinite; }
+    .h-wc { animation: hWaveC 25s linear infinite; }
+    .h-comet { stroke-dasharray: 18 82; stroke-dashoffset: 0; animation: hComet 6.5s linear infinite; }
+    .h-sheen { stroke-dasharray: 22 78; stroke-dashoffset: 0; animation: hSheen 4.8s linear infinite; }
+    .h-ring { transform-box: fill-box; transform-origin: center; animation: hPing 3s ease-out infinite; }
+    .h-node { animation: hNode 4.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .h-wa, .h-wb, .h-wc, .h-comet, .h-sheen, .h-ring, .h-node { animation: none !important; }
+      .h-comet, .h-sheen, .h-ring { opacity: 0 !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="197" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <g clip-path="url(#hero-clip)">
+    <g clip-path="url(#hero-wave-clip)">
+      <g stroke="#E2E8F0" stroke-width="0.8" stroke-opacity="0.7"><line x1="500" y1="10" x2="500" y2="140" /><line x1="545" y1="10" x2="545" y2="140" /><line x1="590" y1="10" x2="590" y2="140" /><line x1="635" y1="10" x2="635" y2="140" /><line x1="680" y1="10" x2="680" y2="140" /><line x1="725" y1="10" x2="725" y2="140" /><line x1="770" y1="10" x2="770" y2="140" /><line x1="815" y1="10" x2="815" y2="140" /><line x1="860" y1="10" x2="860" y2="140" /><line x1="490" y1="30" x2="878" y2="30" /><line x1="490" y1="60" x2="878" y2="60" /><line x1="490" y1="90" x2="878" y2="90" /><line x1="490" y1="120" x2="878" y2="120" /></g>
+      <path class="h-wc" d="M 460.0 83.0 C 499.6 83.0 530.4 105.0 570.0 105.0 C 609.6 105.0 640.4 83.0 680.0 83.0 C 719.6 83.0 750.4 105.0 790.0 105.0 C 829.6 105.0 860.4 83.0 900.0 83.0 C 939.6 83.0 970.4 105.0 1010.0 105.0 C 1049.6 105.0 1080.4 83.0 1120.0 83.0 C 1159.6 83.0 1190.4 105.0 1230.0 105.0 C 1269.6 105.0 1300.4 83.0 1340.0 83.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-opacity="0.55" />
+      <path class="h-wa" d="M 460.0 46.0 C 499.6 46.0 530.4 90.0 570.0 90.0 C 609.6 90.0 640.4 46.0 680.0 46.0 C 719.6 46.0 750.4 90.0 790.0 90.0 C 829.6 90.0 860.4 46.0 900.0 46.0 C 939.6 46.0 970.4 90.0 1010.0 90.0 C 1049.6 90.0 1080.4 46.0 1120.0 46.0 C 1159.6 46.0 1190.4 90.0 1230.0 90.0 C 1269.6 90.0 1300.4 46.0 1340.0 46.0" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-opacity="0.48" />
+      <path class="h-wb" d="M 460.0 66.0 C 496.0 66.0 524.0 98.0 560.0 98.0 C 596.0 98.0 624.0 66.0 660.0 66.0 C 696.0 66.0 724.0 98.0 760.0 98.0 C 796.0 98.0 824.0 66.0 860.0 66.0 C 896.0 66.0 924.0 98.0 960.0 98.0 C 996.0 98.0 1024.0 66.0 1060.0 66.0 C 1096.0 66.0 1124.0 98.0 1160.0 98.0 C 1196.0 98.0 1224.0 66.0 1260.0 66.0" fill="none" stroke="#0284C7" stroke-width="1.8" stroke-opacity="0.58" />
+      <path d="M 490 92 C 555 58 610 112 685 74 C 745 44 805 104 878 66" fill="none" stroke="#0284C7" stroke-width="1.4" stroke-opacity="0.28" stroke-linecap="round" />
+      <path class="h-comet" pathLength="100" d="M 490 92 C 555 58 610 112 685 74 C 745 44 805 104 878 66" fill="none" stroke="#0F172A" stroke-opacity="0.85" stroke-width="2" stroke-linecap="round" />
+      <circle class="h-node" cx="685" cy="74" r="2.8" fill="#0284C7" />
+      <circle class="h-ring" cx="685" cy="74" r="3.6" fill="none" stroke="#0284C7" stroke-width="1.2" />
+      <circle class="h-node" cx="812" cy="83" r="2.6" fill="#4F46E5" style="animation-delay:1.5s" />
+      <rect x="480" y="1" width="136" height="146" fill="url(#hero-fade)" />
+    </g>
+    <rect x="36" y="42" width="4" height="36" rx="2" fill="url(#hero-bar-v)" />
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="52" y="71" fill="#0F172A" font-size="34" font-weight="700" letter-spacing="-0.8">Kevin Rey Lapiz</text>
+      <text x="36" y="99" fill="#334155" font-size="15.5" font-weight="600">Full-Stack, Android &amp; Applied AI Engineer</text>
+      <line x1="36" y1="112" x2="216" y2="112" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round" />
+      <line x1="36" y1="112" x2="96" y2="112" stroke="url(#hero-accent)" stroke-width="2.5" stroke-linecap="round" />
+      <line class="h-sheen" pathLength="100" x1="36" y1="112" x2="216" y2="112" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" />
+      <text x="36" y="132" fill="#475569" font-size="12.5">Offline-first apps, verified AI workflows, and developer tools.</text>
+    </g>
+    <line x1="36" y1="150" x2="844" y2="150" stroke="#E2E8F0" stroke-width="1" />
+    <text x="36" y="176" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">Clarin, Bohol, PH &#183; BSCS &#39;27 (BISU Clarin) &#183; Philippine Navy Reserve</text>
+    <circle class="h-ring" cx="734" cy="172" r="3.4" fill="none" stroke="#059669" stroke-width="1.2" />
+    <circle cx="734" cy="172" r="3.1" fill="#059669" />
+    <text x="745" y="176" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.5">ACTIVE &#183; 2026</text>
   </g>
 </svg>
