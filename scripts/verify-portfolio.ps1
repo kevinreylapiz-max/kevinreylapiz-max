@@ -120,6 +120,11 @@ foreach ($cname in @("active-dark.svg", "active-light.svg")) {
         $errors.Add("Missing contribution graph SVG: assets/contrib/$cname")
     } else {
         Test-SvgFile -File (Get-Item -LiteralPath $cf) -Label ("assets/contrib/" + $cname) -MotionRef ([ref]$galleryMotion) -IsGallery $true
+        $cItem = Get-Item -LiteralPath $cf
+        if ($cItem.Length -lt 4000) { $errors.Add("Contrib SVG unexpectedly small ($($cItem.Length) B) in assets/contrib/$cname") }
+        $cRaw = [System.IO.File]::ReadAllText($cItem.FullName, [System.Text.Encoding]::UTF8)
+        if ($cRaw -notmatch 'clip-path=') { $errors.Add("Contrib SVG missing rendered body clip-path in assets/contrib/$cname") }
+        if ($cRaw -match '<text[^>]*>[^<]*(\bundefined\b|\bNaN\b|\[object Object\])') { $errors.Add("Contrib SVG contains placeholder text in assets/contrib/$cname") }
     }
 }
 
