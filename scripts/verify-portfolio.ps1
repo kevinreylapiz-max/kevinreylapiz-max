@@ -113,8 +113,18 @@ foreach ($f in $svgs) { Test-SvgFile -File $f -Label ("assets/" + $f.Name) -Moti
 
 $galDir = Join-Path $assetsDir "gallery"
 $galSvgs = if (Test-Path -LiteralPath $galDir) { @(Get-ChildItem -LiteralPath $galDir -Filter "*.svg" -File | Sort-Object Name) } else { @() }
-if ($galSvgs.Count -ne 32) { $errors.Add("Expected 32 SVGs in assets/gallery/, found $($galSvgs.Count)") }
+if ($galSvgs.Count -lt 32 -or ($galSvgs.Count % 2) -ne 0) { $errors.Add("Expected >=32 paired SVGs in assets/gallery/, found $($galSvgs.Count)") }
 foreach ($gf in $galSvgs) { Test-SvgFile -File $gf -Label ("assets/gallery/" + $gf.Name) -MotionRef ([ref]$galleryMotion) -IsGallery $true }
+
+$contribDir = Join-Path $assetsDir "contrib"
+foreach ($cname in @("active-dark.svg", "active-light.svg")) {
+    $cf = Join-Path $contribDir $cname
+    if (-not (Test-Path -LiteralPath $cf -PathType Leaf)) {
+        $errors.Add("Missing rotated showcase SVG: assets/contrib/$cname")
+    } else {
+        Test-SvgFile -File (Get-Item -LiteralPath $cf) -Label ("assets/contrib/" + $cname) -MotionRef ([ref]$galleryMotion) -IsGallery $true
+    }
+}
 
 $dataPath = Join-Path (Join-Path $repoRoot "data") "contributions.json"
 if (-not (Test-Path -LiteralPath $dataPath -PathType Leaf)) {
