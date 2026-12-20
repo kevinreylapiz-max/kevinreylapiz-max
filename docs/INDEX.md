@@ -57,7 +57,6 @@ Principles for problem definition, reviewable implementation, evidence-based cla
 - [Demonstration checkpoint example](../evidence/sample-checkpoint.md)
 - [Demonstration smoke-test report example](../evidence/sample-smoke-report.md)
 
-- **[Contribution Visual Gallery](CONTRIBUTION_GALLERY.md)** - 16 verified live-data contribution graph SVGs (`Foundations` to `Flagships`, dark/light, zero SMIL).
 
 <!-- PORTFOLIO-FOOTER-START -->
 
