@@ -56,7 +56,7 @@ Python &#183; unittest
 
 <br />
 
-**05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source &#183; v1.3.3)*<br />
+**05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source &#183; v1.3.4)*<br />
 Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**22 designs**), bounds verifier, data-reactive rotator, composite GitHub Action, and interactive [Pages Arcade](https://kevinreylapiz-max.github.io/contrib-artifacts/) demo.<br />
 Node.js &#183; SVG/CSS &#183; GitHub Actions
 
@@ -64,7 +64,7 @@ Node.js &#183; SVG/CSS &#183; GitHub Actions
 
 ## Live Activity
 
-Real GitHub activity synced daily by [contrib-artifacts@v1.3.3](https://github.com/kevinreylapiz-max/contrib-artifacts/releases/tag/v1.3.3) (22-live-engineering-dashboard) &#8212; combining a 52-week heatmap, activity mix, top languages, and rolling weekly cadence.
+Real GitHub activity synced daily by [contrib-artifacts@v1.3.4](https://github.com/kevinreylapiz-max/contrib-artifacts/releases/tag/v1.3.4) (22-live-engineering-dashboard) &#8212; combining a 52-week heatmap, activity mix, top languages, and rolling weekly cadence.
 
 <a href="https://github.com/kevinreylapiz-max/contrib-artifacts">
 <picture>
