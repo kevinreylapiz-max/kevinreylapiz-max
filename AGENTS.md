@@ -26,7 +26,7 @@ Read this before modifying any file in `kevinreylapiz-max`.
 - **Whole-repo unity:** Sub-pages in `docs/`, `evidence/`, and `AGENTIC_WORKFLOW.md` keep `<!-- PORTFOLIO-NAV-START -->` and `<!-- PORTFOLIO-FOOTER-START -->`. No `img.shields.io` badges.
 
 ## 4. Key Integrations & Deliverables
-- **Live Engineering Dashboard:** `.github/workflows/contrib-gallery.yml` pins `kevinreylapiz-max/contrib-artifacts@v1.3.2` using plugin `22-live-engineering-dashboard` (`ai-systems-lab` / `Slate Cyan`, clean mode) with optional `GH_STATS_TOKEN` (`read:user` PAT) for fresh private commits and byte-weighted languages. Interactive arcade demo stays in `https://kevinreylapiz-max.github.io/contrib-artifacts/`.
+- **Live Engineering Dashboard:** `.github/workflows/contrib-gallery.yml` pins `kevinreylapiz-max/contrib-artifacts@v1.3.3` using plugin `22-live-engineering-dashboard` (`ai-systems-lab` / `Slate Cyan`, clean mode) with optional `GH_STATS_TOKEN` (`read:user` PAT) for fresh private commits and byte-weighted languages. Interactive arcade demo stays in `https://kevinreylapiz-max.github.io/contrib-artifacts/`.
 - **Harvard ATS resume:** `docs/RESUME.md`, printable `docs/resume/resume.html`, and 1-page selectable-text `docs/resume/Kevin_Rey_Lapiz_Resume.pdf` (Times New Roman `8.9pt` compact tier, indexed in `docs/INDEX.md`).
 
 ## 5. Quality Gate
