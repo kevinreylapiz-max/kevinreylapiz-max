@@ -29,36 +29,38 @@
 **01 &#183; SYNAPSE (v3.8) &#8212; Multi-AI Engineering Workspace** *(Private source)*<br />
 Separates coding repositories into isolated Git cells and requires automated audits, secret filtering, and headless QA before changes merge.<br />
 *Details:* Read-only dashboard (**Command Deck**, **Living Brain**, **Memory**), Ctrl+K navigation, **11-check** doctor audit, and **12-check** QA suite.<br />
-PowerShell &#183; Node.js &#183; JSON &#183; Accessible UI &#183; Headless QA<br />
+*Stack:* PowerShell &#183; Node.js &#183; JSON &#183; Accessible UI &#183; Headless QA<br />
 [Read Overview](docs/SYNAPSE_OVERVIEW.md) &#183; [Agentic Workflow](AGENTIC_WORKFLOW.md) &#183; [Evidence Samples](evidence/sample-checkpoint.md)
 
 <br />
 
-**02 &#183; CacaoGuard &#8212; Offline Vision Android App**<br />
+**02 &#183; CacaoGuard &#8212; Offline Vision Android App** *(Private source)*<br />
 Defended BSCS thesis. Detects cacao pods directly on Android devices without internet access and stores local history and field maps automatically.<br />
 *Details:* Public showcase portal verified with **23/23** automated checks.<br />
-Kotlin &#183; Jetpack Compose &#183; TFLite (YOLOv10n) &#183; Room &#183; OSMDroid &#183; Astro<br />
-[Open Live Portal &#8599;](https://cacaoguard.cacaoguard.workers.dev)
+*Stack:* Kotlin &#183; Jetpack Compose &#183; TFLite (YOLOv10n) &#183; Room &#183; OSMDroid &#183; Astro<br />
+[Open Live Portal &#8599;](https://cacaoguard.cacaoguard.workers.dev) &#183; [Overview](docs/CACAOGUARD_OVERVIEW.md)
 
 <br />
 
-**03 &#183; SpendLore &#8212; Production Expense Journal**<br />
-**Deployed web application.** Tracks daily expenses in Philippine Peso (`&#8369;`) with visual trends, date-range exports, and per-account database isolation.<br />
-*Stack:* `React` &#183; `TypeScript` &#183; `Vite` &#183; `Supabase` &#183; `Playwright`<br />
-Includes TOTP 2-step sign-in, PostgreSQL Row-Level Security (RLS), optional AI insights, and GitHub Actions CI.<br />
+**03 &#183; SpendLore &#8212; Production Expense Journal** *(Private source)*<br />
+Deployed web application tracking daily expenses in Philippine Peso (&#8369;) with visual trends, date-range exports, and per-account database isolation.<br />
+*Details:* TOTP 2-step sign-in, PostgreSQL Row-Level Security (RLS), optional AI insights, and GitHub Actions CI.<br />
+*Stack:* React &#183; TypeScript &#183; Vite &#183; Supabase &#183; Playwright<br />
 [Open Live App &#8599;](https://spendlore.vercel.app) &#183; [Resume Summary](docs/RESUME.md)
 
 <br />
 
 **04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source &#183; v0.1.2)*<br />
 Safety-first Python CLI with **zero deletion**, dry-run HTML/CSV reports, SHA-256 duplicate detection, rollback/undo, and an optional Windows Cute Army Companion desktop app.<br />
-Python (stdlib) &#183; PySide6 Companion &#183; unittest
+*Stack:* Python (stdlib) &#183; PySide6 Companion &#183; unittest<br />
+[Repository](https://github.com/kevinreylapiz-max/SafeFileOrganizer) &#183; [Releases](https://github.com/kevinreylapiz-max/SafeFileOrganizer/releases)
 
 <br />
 
 **05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source &#183; v1.3.4)*<br />
-Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**22 designs**), bounds verifier, data-reactive rotator, composite GitHub Action, and interactive [Pages Arcade](https://kevinreylapiz-max.github.io/contrib-artifacts/) demo.<br />
-Node.js &#183; SVG/CSS &#183; GitHub Actions
+Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**22 designs**), bounds verifier, data-reactive rotator, and composite GitHub Action.<br />
+*Stack:* Node.js &#183; JavaScript &#183; SVG/CSS &#183; GitHub Actions &#183; node:test<br />
+[Repository](https://github.com/kevinreylapiz-max/contrib-artifacts) &#183; [Pages Arcade &#8599;](https://kevinreylapiz-max.github.io/contrib-artifacts/)
 
 ---
 
@@ -120,9 +122,10 @@ flowchart LR
 
 | Domain | Stack &amp; Focus |
 | :--- | :--- |
-| **01 &#183; Applied AI &amp; Vision** | On-device YOLOv10n (TFLite), dataset evaluation, deterministic AI-assisted workflows |
-| **02 &#183; Web &amp; Interface Systems** | React, TypeScript, Vite, Astro, Jetpack Compose, design tokens, ARIA accessibility, dark/light SVG systems |
-| **03 &#183; Mobile, Data &amp; Ops** | Kotlin, MVVM, Hilt, CameraX, Room, OSMDroid, Node.js, Express, PHP, Supabase, PostgreSQL (RLS), TOTP MFA, Cloudflare Workers, Vercel, Playwright, Vitest, ADB uiautomator, GitHub Actions, PowerShell |
+| **01 &#183; Applied AI &amp; Vision** | On-device YOLOv10n (TFLite), Roboflow, Ultralytics, dataset evaluation, deterministic AI-assisted workflows |
+| **02 &#183; Web &amp; Interface Systems** | React, TypeScript, JavaScript, Vite, Astro, Jetpack Compose, design tokens, ARIA accessibility, dark/light SVG systems |
+| **03 &#183; Mobile &amp; Desktop** | Kotlin, Android, MVVM, Hilt, CameraX, Room, OSMDroid, Leaflet, Python (stdlib), PySide6 |
+| **04 &#183; Backend, Data &amp; Ops** | Node.js, Express, PHP, Supabase, PostgreSQL (RLS), SQL, SQLite, MySQL, TOTP MFA, Cloudflare Workers, Vercel, Playwright, Vitest, unittest, node:test, ADB uiautomator, Git, GitHub Actions, PowerShell |
 
 ---
 
