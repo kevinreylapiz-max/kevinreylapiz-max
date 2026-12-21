@@ -69,9 +69,9 @@ Clarin, Bohol, Philippines | [kevinreylapiz@gmail.com](mailto:kevinreylapiz@gmai
 
 **contrib-artifacts — GitHub Contribution SVG Action** | *Node.js, SVG, GitHub Actions* · [github.com/kevinreylapiz-max/contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)
 
-- Published an open-source GitHub Action and CLI (`v1.2.0`) generating dual-theme contribution SVGs across 21 plugins and 8 palette presets, with bounds/XML verification, `node:test` checks, and a GitHub Pages preview arcade.
+- Published an open-source GitHub Action and CLI (`v1.3.4`) generating dual-theme contribution SVGs across 22 plugins and 8 palette presets, with bounds/XML verification, `node:test` checks, and a GitHub Pages preview arcade.
 
-**SafeFileOrganizer — File Organization CLI** | *Python Standard Library, `unittest`* · [github.com/kevinreylapiz-max/SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)
+**SafeFileOrganizer — File Organization CLI** | *Python Standard Library, PySide6, `unittest`* (`v0.1.2`) · [github.com/kevinreylapiz-max/SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)
 
 - Built a safety-first Python CLI that classifies files, detects duplicates, and routes items to a review quarantine using dry-run previews and undo support so files are not deleted during normal operation.
 
