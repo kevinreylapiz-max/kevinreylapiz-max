@@ -38,7 +38,7 @@ PowerShell &#183; Node.js &#183; JSON &#183; Accessible UI &#183; Headless QA<br
 Defended BSCS thesis. Detects cacao pods directly on Android devices without internet access and stores local history and field maps automatically.<br />
 *Details:* Public showcase portal verified with **23/23** automated checks.<br />
 Kotlin &#183; Jetpack Compose &#183; TFLite (YOLOv10n) &#183; Room &#183; OSMDroid &#183; Astro<br />
-[](https://cacaoguard.cacaoguard.workers.dev)
+[Open Live Portal &#8599;](https://cacaoguard.cacaoguard.workers.dev)
 
 <br />
 
@@ -50,9 +50,9 @@ Includes TOTP 2-step sign-in, PostgreSQL Row-Level Security (RLS), optional AI i
 
 <br />
 
-**04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source)*<br />
-Safety-first Python CLI that sorts cluttered folders and quarantines duplicates with **dry-run preview** and **full rollback/undo**.<br />
-Python &#183; unittest
+**04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source &#183; v0.1.2)*<br />
+Safety-first Python CLI with **zero deletion**, dry-run HTML/CSV reports, SHA-256 duplicate detection, rollback/undo, and an optional Windows Cute Army Companion desktop app.<br />
+Python (stdlib) &#183; PySide6 Companion &#183; unittest
 
 <br />
 
