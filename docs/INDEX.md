@@ -62,7 +62,7 @@ Principles for problem definition, reviewable implementation, evidence-based cla
 ## Recent Additions
 
 - [1-Page ATS Resume (PDF)](resume/Kevin_Rey_Lapiz_Resume.pdf) · [Printable HTML](resume/resume.html)
-- [contrib-artifacts (v1.2.0)](https://github.com/kevinreylapiz-max/contrib-artifacts) — Open-source dual-theme GitHub contribution SVG action & CLI
+- [contrib-artifacts (v1.3.4)](https://github.com/kevinreylapiz-max/contrib-artifacts) — Open-source dual-theme GitHub contribution SVG action & CLI
 
 <!-- PORTFOLIO-FOOTER-START -->
 
