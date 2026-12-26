@@ -24,23 +24,23 @@
 ---
 <!-- PORTFOLIO-NAV-END -->
 
-# SYNAPSE — Project Overview
+# SYNAPSE (v5.0) — Project Overview
 
 ## Summary
 
-SYNAPSE is an evolving, human-directed AI engineering harness and verification toolkit built in PowerShell and JSON. It keeps problem framing, prior-art lookup, deterministic checks, and final ship approval under human control.
+SYNAPSE is an evolving, local-first AI engineering harness and verification toolkit built on a zero-dependency Node.js 24 core and dual PowerShell 5.1/`pwsh` 7 wrappers (with POSIX `sh` parity). It is designed so any AI — whether a web chat, CLI tool, or agent — can continue real engineering work across multiple repositories without requiring paid API keys, while keeping problem framing, deterministic gates, and ship approval under human control.
 
 ## Key Concepts
 
-- **Human-Directed Control:** AI assists with planning, drafting, and analysis, while the engineer defines scope, runs shell checks, inspects evidence, and owns final acceptance at every ship gate.
-- **Isolated Project Cells:** Per-project Git repositories tracked through a central JSON registry (`registry.json`) that keep checkpoints, decisions, and work items separated across projects (such as CacaoGuard and SafeFileOrganizer) to prevent cross-project context bleed.
-- **Deterministic Assembly & Verification:** Manifest-driven context/kernel builds verified with SHA-256 byte-parity checks, paired with reusable **ADB (`uiautomator`)** UI smoke-testing primitives (`window_dump.xml`, `logcat`, and screenshot checks).
-- **Three-View Read-Only Command Center (v3.8):** Local browser interface combining **Command Deck** (cell status and packet builder), **Living Brain** (interactive architecture/dependency graph), and **Memory & Governance** (decisions, observations, backlog, and skills) with keyboard `Ctrl+K` navigation, `tablist`/`tabpanel` ARIA wiring, tokenized CSS, and `prefers-reduced-motion` support.
-- **JIT Skills & Automated Verification Gates:** Modular single-file `skills/*.md` checklists loaded within packet budgets, paired with a fail-closed 11-check `doctor` audit, a 12-check automated QA suite (syntax, data contract, full-stylesheet CSS token audit, ARIA/assets, privacy scan, headless browser E2E, geometry, routing, and packet contracts), and outbound secret/path redaction.
+- **Human-Directed Control & Smart-Guard Bridge:** AI assists with planning, drafting, and analysis, while the engineer owns scope and acceptance. The Smart-Guard Bridge AST-validates scripts before execution, prompts on destructive commands, and automatically redacts secrets from stdout/stderr before telemetry returns to the model.
+- **Isolated Project Cells & Context Switchboard:** Per-project Git repositories tracked in `registry.json` keep state, checkpoints, and decisions separated to prevent cross-project context bleed. The Context Switchboard assembles role-specific packets (`boot`, `plan`, `build`, `audit`, `hotfix`) under a hard **13.5 KB** budget with automatic secret/path redaction.
+- **Progressive Skills Registry:** **17** modular single-file `skills/*.md` checklists verified with SHA-256 parity and exposed through a compact `<1.5 KB` index so rules load only on demand without prompt bloat.
+- **Command Center & 10-Form Living Engineering Brain (v5.0):** Local browser cockpit (with optional token-authenticated `127.0.0.1` loopback server for allowlisted actions) combining **Command Deck** (cell status, live Doctor/graph triggers, and packet builder), **Living Brain** (Canvas 2D dependency & governance graph with 10 smooth-morphing views: `Radial`, `Circuit PCB`, `Chord Wheel`, `Blast Tree`, `Orbital Rings`, `Gov Helix`, `Health Radar`, `Arch`, `Clusters`, and `Flow`), and **Memory & Governance** (`Ctrl+K` navigation, tokenized Obsidian/Daylight/Terminal themes, ARIA wiring, and `prefers-reduced-motion` support).
+- **Deterministic Verification Gates:** Single-command `synapse test` suite covering Node core unit tests, E2E harness checks, a fail-closed **14-check** `doctor` audit, a sanitized `export-public` audit, and a **13-check** UI/privacy QA suite (syntax, data contract, zero stray CSS color literals, ARIA/assets, privacy scan, headless browser E2E, geometry, routing, and packet contracts).
 
-## Boundaries
+## Boundaries & Mindset
 
-SYNAPSE is an active engineering system in development, not a claim of full autonomy or guaranteed output correctness. Core implementation, prompts, and project cells remain private.
+SYNAPSE is an ongoing engineering system built around stability, maintainability, and scale — not a "finished" product or a claim of full autonomy. Core implementation, prompts, and project cells remain private while the architecture continues to mature; constructive critique and ideas on multi-AI workflows and guardrails are always welcome.
 
 ## Related Documentation
 

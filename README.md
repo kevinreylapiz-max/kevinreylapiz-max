@@ -26,10 +26,10 @@
 
 ## Featured Projects
 
-**01 &#183; SYNAPSE (v3.8) &#8212; Multi-AI Engineering Workspace** *(Private source)*<br />
-Separates coding repositories into isolated Git cells and requires automated audits, secret filtering, and headless QA before changes merge.<br />
-*Details:* Read-only dashboard (**Command Deck**, **Living Brain**, **Memory**), Ctrl+K navigation, **11-check** doctor audit, and **12-check** QA suite.<br />
-*Stack:* PowerShell &#183; Node.js &#183; JSON &#183; Accessible UI &#183; Headless QA<br />
+**01 &#183; SYNAPSE (v5.0) &#8212; Local-First AI Engineering Harness** *(Private source)*<br />
+Zero-API, zero-npm-dependency harness that lets any AI (chat, CLI, or agent) continue scoped work across isolated Git cells without context bleed or broken guardrails.<br />
+*Details:* **13.5 KB** budgeted Context Switchboard with auto secret redaction, **17 SHA-256** JIT skills (`<1.5 KB` index), AST-validated Smart-Guard Bridge, **10-form** Living Engineering Brain (`Radial`, `Circuit PCB`, `Chord Wheel`, `Blast Tree`, `Gov Helix` &amp; more), **14-check** Doctor audit, and **13-check** UI/privacy QA + unit/E2E suites.<br />
+*Stack:* Node.js 24 (0 deps) &#183; PowerShell 5.1/7 &#183; JSON &#183; Canvas 2D &#183; Accessible UI &#183; Headless E2E<br />
 [Read Overview](docs/SYNAPSE_OVERVIEW.md) &#183; [Agentic Workflow](AGENTIC_WORKFLOW.md) &#183; [Evidence Samples](evidence/sample-checkpoint.md)
 
 <br />
