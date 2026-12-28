@@ -5,12 +5,12 @@ $repoRoot = Split-Path -Parent $PSScriptRoot
 $sep = [string][System.IO.Path]::DirectorySeparatorChar
 
 $allowedDark = @(
-    "#080B12","#0E1420","#141C2B","#1B2436","#222E44","#334566",
-    "#F0F6FC","#C6D3E3","#8A9BB5","#38BDF8","#0C2438","#818CF8","#34D399"
+    "#0A0C10","#11141B","#171B24","#1E232E","#2A303C","#414957",
+    "#F4F3EE","#D0D7E2","#98A2B3","#E89B2D","#2A1F10","#FF5A1F","#34D399","#EF4444","#FFE3B0"
 )
 $allowedLight = @(
-    "#F7F9FC","#FFFFFF","#EEF2F8","#E2E8F0","#CBD5E1","#94A3B8",
-    "#0F172A","#334155","#475569","#0284C7","#E0F2FE","#4F46E5","#059669"
+    "#F6F5F1","#FFFFFF","#EEECE5","#E3E0D7","#D3CFC4","#A9A598",
+    "#121417","#272C35","#525864","#A8620C","#F7E8D0","#EA4C14","#047857","#DC2626","#B86E11"
 )
 $bannedCopyRe = '(?i)\b(open\s+to\s+(junior|roles|work|opportunities|hiring)|hire\s+me|looking\s+for\s+a\s+job|available\s+for\s+hire)\b'
 
