@@ -27,14 +27,14 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE engineering brain: projects, rules and sessions as a radial graph" /></a>
+      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="The SYNAPSE map of an example workspace: skills and decisions in green, projects in magenta, signals between them" /></a>
       <br /><br />
       <strong>SYNAPSE</strong><br />
-      <sub>Local-first AI engineering harness, v5.0. Private source.</sub>
+      <sub>One memory for every AI I work with, v5.2. Private source.</sub>
       <br /><br />
-      A memory layer for my projects. Any AI, in a chat, a CLI or an agent, can pick up scoped work in the right repository without mixing contexts. It builds a context packet of at most <strong>13.5 KB</strong> with secrets removed, loads <strong>18</strong> hash-checked skills on demand, validates scripts before they run, and draws the whole workspace as a live graph in <strong>10</strong> forms. No API keys, no npm dependencies.
+      A memory layer for my projects. Any AI, in a chat, a CLI or an agent, can pick up scoped work in the right repository without mixing contexts. It builds a context packet of at most <strong>13.5 KB</strong> with secrets removed, loads <strong>32</strong> hash-checked skills on demand, checks scripts before they run, remembers what was finished and what comes next, and shows the whole workspace on one living map. No API keys, no npm dependencies.
       <br /><br />
-      <sub>Node.js 24 &#183; PowerShell 5.1 and 7 &#183; Canvas 2D &#183; Headless end-to-end tests</sub>
+      <sub>Node.js 24 &#183; PowerShell 5.1 and 7 &#183; MCP &#183; Canvas 2D &#183; Headless end-to-end tests</sub>
       <br /><br />
       <a href="https://kevinreylapiz.vercel.app/projects/synapse">Case study</a> &#183; <a href="docs/SYNAPSE_OVERVIEW.md">Overview</a> &#183; <a href="AGENTIC_WORKFLOW.md">Agentic workflow</a> &#183; <a href="evidence/sample-checkpoint.md">Evidence sample</a>
     </td>

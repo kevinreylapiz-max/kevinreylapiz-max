@@ -24,19 +24,21 @@
 ---
 <!-- PORTFOLIO-NAV-END -->
 
-# SYNAPSE (v5.0) — Project Overview
+# SYNAPSE (v5.2) — Project Overview
 
 ## Summary
 
-SYNAPSE is an evolving, local-first AI engineering harness and verification toolkit built on a zero-dependency Node.js 24 core and dual PowerShell 5.1/`pwsh` 7 wrappers (with POSIX `sh` parity). It is designed so any AI — whether a web chat, CLI tool, or agent — can continue real engineering work across multiple repositories without requiring paid API keys, while keeping problem framing, deterministic gates, and ship approval under human control.
+SYNAPSE is an evolving, local-first AI engineering harness and verification toolkit built on a zero-dependency Node.js 24 core and dual PowerShell 5.1/`pwsh` 7 wrappers (with POSIX `sh` parity). It is designed so any AI — whether a web chat, CLI tool, or agent — can continue real engineering work across multiple repositories without requiring paid API keys. A web chat works through scripts the engineer runs, a coding agent connects over MCP, and both use the same memory, while keeping problem framing, deterministic gates, and ship approval under human control.
 
 ## Key Concepts
 
 - **Human-Directed Control & Smart-Guard Bridge:** AI assists with planning, drafting, and analysis, while the engineer owns scope and acceptance. The Smart-Guard Bridge AST-validates scripts before execution, prompts on destructive commands, and automatically redacts secrets from stdout/stderr before telemetry returns to the model.
 - **Isolated Project Cells & Context Switchboard:** Per-project Git repositories tracked in `registry.json` keep state, checkpoints, and decisions separated to prevent cross-project context bleed. The Context Switchboard assembles role-specific packets (`boot`, `plan`, `build`, `audit`, `hotfix`) under a hard **13.5 KB** budget with automatic secret/path redaction.
-- **Progressive Skills Registry:** **17** modular single-file `skills/*.md` checklists verified with SHA-256 parity and exposed through a compact `<1.5 KB` index so rules load only on demand without prompt bloat.
-- **Command Center & 10-Form Living Engineering Brain (v5.0):** Local browser cockpit (with optional token-authenticated `127.0.0.1` loopback server for allowlisted actions) combining **Command Deck** (cell status, live Doctor/graph triggers, and packet builder), **Living Brain** (Canvas 2D dependency & governance graph with 10 smooth-morphing views: `Radial`, `Circuit PCB`, `Chord Wheel`, `Blast Tree`, `Orbital Rings`, `Gov Helix`, `Health Radar`, `Arch`, `Clusters`, and `Flow`), and **Memory & Governance** (`Ctrl+K` navigation, tokenized Obsidian/Daylight/Terminal themes, ARIA wiring, and `prefers-reduced-motion` support).
-- **Deterministic Verification Gates:** Single-command `synapse test` suite covering Node core unit tests, E2E harness checks, a fail-closed **14-check** `doctor` audit, a sanitized `export-public` audit, and a **13-check** UI/privacy QA suite (syntax, data contract, zero stray CSS color literals, ARIA/assets, privacy scan, headless browser E2E, geometry, routing, and packet contracts).
+- **Progressive Skills Registry:** **32** modular single-file `skills/*.md` checklists verified with SHA-256 parity and exposed through a compact `<1.5 KB` index so rules load only on demand without prompt bloat.
+- **Session Memory (v5.2):** `synapse save` records what was finished and what comes next, `synapse resume` hands it to the next AI together with what changed since. Saving asks first by default and can be undone.
+- **Command Center & Living Map (v5.2):** Local browser screen (with an optional token-authenticated `127.0.0.1` server) with **Home** (next step, project checks, one button to copy the context), **Map** (green for what SYNAPSE knows, magenta for the projects, a white signal from a skill to the project that uses it; every point is a real file and shows which files a change would reach), **Library**, and **Settings**. Four themes, keyboard use, and `prefers-reduced-motion` support.
+- **Project Factory:** `synapse check` shows what a project is missing for its type, `synapse apply` adds the missing files from templates and never overwrites one.
+- **Deterministic Verification Gates:** Single-command `synapse test` suite covering unit tests, Bridge tests, a real browser at three sizes and four themes, and E2E checks, next to a fail-closed **14-check** `doctor` audit, a sanitized `export-public` audit, and a **9-check** UI/privacy QA suite.
 
 ## Boundaries & Mindset
 
