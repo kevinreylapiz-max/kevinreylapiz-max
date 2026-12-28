@@ -62,10 +62,10 @@ Clarin, Bohol, Philippines | [kevinreylapiz@gmail.com](mailto:kevinreylapiz@gmai
 - Built and deployed a production expense journal formatted in Philippine Peso (₱) with spending analytics, date-range reports, searchable history, and deterministic exports.
 - Implemented TOTP multi-factor authentication, PostgreSQL Row-Level Security (RLS), optional bring-your-own-AI insights, and automated Vitest/Playwright tests via GitHub Actions CI.
 
-**SYNAPSE — Human-Directed AI Engineering Workspace** | *PowerShell, Node.js, JSON* · *Private Source (v5.0)*
+**SYNAPSE — Human-Directed AI Engineering Workspace** | *PowerShell, Node.js, JSON* · *Private Source (v5.2)*
 
 - Engineered a multi-repository workflow harness with isolated Git cells, a central project registry, and deterministic manifest-driven context assembly verified with SHA-256 parity checks.
-- Built a read-only dashboard (**Command Deck**, **Living Brain**, **Memory & Governance**) with `Ctrl+K` navigation, ARIA tabs, outbound secret redaction, a **14-check** audit, and a **13-check** automated QA suite.
+- Built a local command center (**Home**, **Map**, **Library**, **Settings**) with a living Canvas 2D map of every project, `Ctrl+K` navigation, outbound secret redaction, a **14-check** audit, and a **9-check** automated QA suite.
 
 **contrib-artifacts — GitHub Contribution SVG Action** | *Node.js, SVG, GitHub Actions* · [github.com/kevinreylapiz-max/contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)
 
