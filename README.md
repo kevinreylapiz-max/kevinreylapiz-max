@@ -1,72 +1,101 @@
+<a href="https://kevinreylapiz.vercel.app">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cover-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-cover-light.svg" />
-  <img width="100%" src="assets/profile-cover-dark.svg" alt="Kevin Rey Lapiz - Full-Stack, Android and Applied AI Engineer" />
+  <img width="100%" src="assets/profile-cover-dark.svg" alt="Kevin Rey S. Lapiz. I build Android apps, full-stack web tools, and practical AI systems. Two stickmen spar on top of the name." />
 </picture>
+</a>
 
 <p align="center">
-  <a href="#featured-projects"><strong>Projects</strong></a>
+  <a href="https://kevinreylapiz.vercel.app"><strong>Live portfolio &#8599;</strong></a>
+  &nbsp;&#183;&nbsp;
+  <a href="#featured-projects">Projects</a>
   &nbsp;&#183;&nbsp;
   <a href="#live-activity">Activity</a>
   &nbsp;&#183;&nbsp;
-  <a href="#how-i-build">How I Build</a>
+  <a href="#how-i-build">How I build</a>
   &nbsp;&#183;&nbsp;
-  <a href="#capabilities">Capabilities</a>
-  &nbsp;&#183;&nbsp;
-  <a href="#background-and-links">Background</a>
-  &nbsp;&#183;&nbsp;
-  <a href="docs/RESUME.md"><strong>Resume</strong></a>
+  <a href="docs/RESUME.md">Resume</a>
   &nbsp;&#183;&nbsp;
   <a href="docs/resume/Kevin_Rey_Lapiz_Resume.pdf">PDF</a>
-  &nbsp;&#183;&nbsp;
-  <a href="https://kevinreylapiz.vercel.app"><strong>Live Site &#8599;</strong></a>
 </p>
 
----
+<p align="center"><sub>The two on my name live on the site. They spar, play, give the tour, and you can throw them.</sub></p>
 
 ## Featured Projects
 
-**01 &#183; SYNAPSE (v5.0) &#8212; Local-First AI Engineering Harness** *(Private source)*<br />
-Zero-API, zero-npm-dependency harness that lets any AI (chat, CLI, or agent) continue scoped work across isolated Git cells without context bleed or broken guardrails.<br />
-*Details:* **13.5 KB** budgeted Context Switchboard with auto secret redaction, **17 SHA-256** JIT skills (`<1.5 KB` index), AST-validated Smart-Guard Bridge, **10-form** Living Engineering Brain (`Radial`, `Circuit PCB`, `Chord Wheel`, `Blast Tree`, `Gov Helix` &amp; more), **14-check** Doctor audit, and **13-check** UI/privacy QA + unit/E2E suites.<br />
-*Stack:* Node.js 24 (0 deps) &#183; PowerShell 5.1/7 &#183; JSON &#183; Canvas 2D &#183; Accessible UI &#183; Headless E2E<br />
-[Read Overview](docs/SYNAPSE_OVERVIEW.md) &#183; [Agentic Workflow](AGENTIC_WORKFLOW.md) &#183; [Evidence Samples](evidence/sample-checkpoint.md)
-
-<br />
-
-**02 &#183; CacaoGuard &#8212; Offline Vision Android App** *(Private source)*<br />
-Defended BSCS thesis. Detects cacao pods directly on Android devices without internet access and stores local history and field maps automatically.<br />
-*Details:* Public showcase portal verified with **23/23** automated checks.<br />
-*Stack:* Kotlin &#183; Jetpack Compose &#183; TFLite (YOLOv10n) &#183; Room &#183; OSMDroid &#183; Astro<br />
-[Open Live Portal &#8599;](https://cacaoguard.cacaoguard.workers.dev) &#183; [Overview](docs/CACAOGUARD_OVERVIEW.md)
-
-<br />
-
-**03 &#183; SpendLore &#8212; Production Expense Journal** *(Private source)*<br />
-Deployed web application tracking daily expenses in Philippine Peso (&#8369;) with visual trends, date-range exports, and per-account database isolation.<br />
-*Details:* TOTP 2-step sign-in, PostgreSQL Row-Level Security (RLS), optional AI insights, and GitHub Actions CI.<br />
-*Stack:* React &#183; TypeScript &#183; Vite &#183; Supabase &#183; Playwright<br />
-[Open Live App &#8599;](https://spendlore.vercel.app) &#183; [Resume Summary](docs/RESUME.md)
-
-<br />
-
-**04 &#183; [SafeFileOrganizer](https://github.com/kevinreylapiz-max/SafeFileOrganizer)** *(Open Source &#183; v0.1.2)*<br />
-Safety-first Python CLI with **zero deletion**, dry-run HTML/CSV reports, SHA-256 duplicate detection, rollback/undo, and an optional Windows Cute Army Companion desktop app.<br />
-*Stack:* Python (stdlib) &#183; PySide6 Companion &#183; unittest<br />
-[Repository](https://github.com/kevinreylapiz-max/SafeFileOrganizer) &#183; [Releases](https://github.com/kevinreylapiz-max/SafeFileOrganizer/releases)
-
-<br />
-
-**05 &#183; [contrib-artifacts](https://github.com/kevinreylapiz-max/contrib-artifacts)** *(Open Source &#183; v1.3.4)*<br />
-Zero-SMIL, dual-theme GitHub contribution SVG plugin engine (**22 designs**), bounds verifier, data-reactive rotator, and composite GitHub Action.<br />
-*Stack:* Node.js &#183; JavaScript &#183; SVG/CSS &#183; GitHub Actions &#183; node:test<br />
-[Repository](https://github.com/kevinreylapiz-max/contrib-artifacts) &#183; [Pages Arcade &#8599;](https://kevinreylapiz-max.github.io/contrib-artifacts/)
-
----
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE engineering brain: projects, rules and sessions as a radial graph" /></a>
+      <br /><br />
+      <strong>SYNAPSE</strong><br />
+      <sub>Local-first AI engineering harness, v5.0. Private source.</sub>
+      <br /><br />
+      A memory layer for my projects. Any AI, in a chat, a CLI or an agent, can pick up scoped work in the right repository without mixing contexts. It builds a context packet of at most <strong>13.5 KB</strong> with secrets removed, loads <strong>18</strong> hash-checked skills on demand, validates scripts before they run, and draws the whole workspace as a live graph in <strong>10</strong> forms. No API keys, no npm dependencies.
+      <br /><br />
+      <sub>Node.js 24 &#183; PowerShell 5.1 and 7 &#183; Canvas 2D &#183; Headless end-to-end tests</sub>
+      <br /><br />
+      <a href="https://kevinreylapiz.vercel.app/projects/synapse">Case study</a> &#183; <a href="docs/SYNAPSE_OVERVIEW.md">Overview</a> &#183; <a href="AGENTIC_WORKFLOW.md">Agentic workflow</a> &#183; <a href="evidence/sample-checkpoint.md">Evidence sample</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kevinreylapiz.vercel.app/projects/cacaoguard"><img width="100%" src="assets/projects/cacaoguard.webp" alt="CacaoGuard web portal showing the Android app" /></a>
+      <br /><br />
+      <strong>CacaoGuard</strong><br />
+      <sub>Defended BSCS thesis, October 2026. Private source, public portal.</sub>
+      <br /><br />
+      Detects cacao pod disease on an Android phone with no signal, keeps every scan in local storage and plots it on a farm map. My team trained the YOLOv10n model (97.6% mAP@50); I integrated its TensorFlow Lite export and built the app. The portal passes <strong>23/23</strong> automated checks.
+      <br /><br />
+      <sub>Kotlin &#183; Jetpack Compose &#183; TensorFlow Lite &#183; Room &#183; OSMDroid &#183; Astro</sub>
+      <br /><br />
+      <a href="https://kevinreylapiz.vercel.app/projects/cacaoguard">Case study</a> &#183; <a href="https://cacaoguard.cacaoguard.workers.dev">Live portal &#8599;</a> &#183; <a href="docs/CACAOGUARD_OVERVIEW.md">Overview</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kevinreylapiz.vercel.app/projects/spendlore"><img width="100%" src="assets/projects/spendlore.webp" alt="SpendLore dashboard with demo entries" /></a>
+      <br /><br />
+      <strong>SpendLore</strong><br />
+      <sub>Deployed web app. Private source.</sub>
+      <br /><br />
+      A daily expense journal in Philippine Peso with trends, date-range exports and optional AI insights. Each account is isolated by PostgreSQL Row-Level Security and can add TOTP two-step sign-in.
+      <br /><br />
+      <sub>React &#183; TypeScript &#183; Vite &#183; Supabase &#183; Playwright</sub>
+      <br /><br />
+      <a href="https://kevinreylapiz.vercel.app/projects/spendlore">Case study</a> &#183; <a href="https://spendlore.vercel.app">Live app &#8599;</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kevinreylapiz.vercel.app/projects/safefileorganizer"><img width="100%" src="assets/projects/safefileorganizer.webp" alt="SafeFileOrganizer dry-run report" /></a>
+      <br /><br />
+      <strong>SafeFileOrganizer</strong><br />
+      <sub>Open source, v0.1.2.</sub>
+      <br /><br />
+      A Python CLI that sorts files and never deletes them: dry-run HTML and CSV reports, SHA-256 duplicate detection, rollback, and an optional desktop companion for Windows.
+      <br /><br />
+      <sub>Python standard library &#183; PySide6 &#183; unittest</sub>
+      <br /><br />
+      <a href="https://kevinreylapiz.vercel.app/projects/safefileorganizer">Case study</a> &#183; <a href="https://github.com/kevinreylapiz-max/SafeFileOrganizer">Repository</a> &#183; <a href="https://github.com/kevinreylapiz-max/SafeFileOrganizer/releases">Releases</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kevinreylapiz.vercel.app/projects/contrib-artifacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/17-pacman-maze-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/17-pacman-maze-light.svg" /><img width="100%" src="assets/projects/17-pacman-maze-dark.svg" alt="Contribution graph drawn as a Pac-Man maze, sample data" /></picture></a>
+      <br /><br />
+      <strong>contrib-artifacts</strong><br />
+      <sub>Open source, v1.3.4.</sub>
+      <br /><br />
+      A GitHub Action that redraws your contribution graph as animated SVG in <strong>22 designs</strong>, dark and light, with bounds checks. It draws the dashboard below every day.
+      <br /><br />
+      <sub>Node.js &#183; SVG and CSS &#183; GitHub Actions &#183; node:test</sub>
+      <br /><br />
+      <a href="https://kevinreylapiz.vercel.app/projects/contrib-artifacts">Case study</a> &#183; <a href="https://github.com/kevinreylapiz-max/contrib-artifacts">Repository</a> &#183; <a href="https://kevinreylapiz-max.github.io/contrib-artifacts/">Arcade &#8599;</a>
+    </td>
+  </tr>
+</table>
 
 ## Live Activity
 
-Real GitHub activity synced daily by [contrib-artifacts@v1.3.4](https://github.com/kevinreylapiz-max/contrib-artifacts/releases/tag/v1.3.4) (22-live-engineering-dashboard) &#8212; combining a 52-week heatmap, activity mix, top languages, and rolling weekly cadence.
+Real GitHub activity synced daily by [contrib-artifacts@v1.3.4](https://github.com/kevinreylapiz-max/contrib-artifacts/releases/tag/v1.3.4): a 52-week heatmap, activity mix, top languages and weekly cadence.
 
 <a href="https://github.com/kevinreylapiz-max/contrib-artifacts">
 <picture>
@@ -76,20 +105,18 @@ Real GitHub activity synced daily by [contrib-artifacts@v1.3.4](https://github.c
 </picture>
 </a>
 
----
-
 ## How I Build
 
 AI speeds up planning and diffs; **written specs, automated checks, and human review** keep the output reliable.
 
-1. **Define spec** &#8212; scope, constraints, and acceptance checks.
-2. **Plan with AI** &#8212; small explicit steps before touching files.
-3. **Build scoped diffs** &#8212; isolated branch per task.
-4. **Verify gates** &#8212; doctor audit, QA suite, XML/link checks, and CI.
-5. **Ship after review** &#8212; merge only when checks pass and live output looks right.
+1. **Define spec**: scope, constraints, and acceptance checks.
+2. **Plan with AI**: small explicit steps before touching files.
+3. **Build scoped diffs**: isolated branch per task.
+4. **Verify gates**: doctor audit, QA suite, XML/link checks, and CI.
+5. **Ship after review**: merge only when checks pass and live output looks right.
 
 <details>
-  <summary><strong>Inspect architecture flowcharts (Mermaid)</strong> &#8212; SYNAPSE loop &amp; CacaoGuard data flow</summary>
+  <summary><strong>Inspect architecture flowcharts (Mermaid)</strong>: SYNAPSE loop &amp; CacaoGuard data flow</summary>
 
 <br />
 
@@ -116,25 +143,21 @@ flowchart LR
 
 </details>
 
----
-
 ## Capabilities
 
 | Domain | Stack &amp; Focus |
 | :--- | :--- |
-| **01 &#183; Applied AI &amp; Vision** | On-device YOLOv10n (TFLite), Roboflow, Ultralytics, dataset evaluation, deterministic AI-assisted workflows |
+| **01 &#183; Applied AI &amp; Vision** | On-device YOLOv10n (TensorFlow Lite) integration, study evaluation, deterministic AI-assisted workflows |
 | **02 &#183; Web &amp; Interface Systems** | React, TypeScript, JavaScript, Vite, Astro, Jetpack Compose, design tokens, ARIA accessibility, dark/light SVG systems |
 | **03 &#183; Mobile &amp; Desktop** | Kotlin, Android, MVVM, Hilt, CameraX, Room, OSMDroid, Leaflet, Python (stdlib), PySide6 |
 | **04 &#183; Backend, Data &amp; Ops** | Node.js, Express, PHP, Supabase, PostgreSQL (RLS), SQL, SQLite, MySQL, TOTP MFA, Cloudflare Workers, Vercel, Playwright, Vitest, unittest, node:test, ADB uiautomator, Git, GitHub Actions, PowerShell |
-
----
 
 ## Background and Links
 
 | Area | Details |
 | :--- | :--- |
 | **Field Training / OJT (320 hrs)** | **DJTAL Network and Data Solution** (Tubigon, Bohol) &#8212; fiber-optic, multi-core &amp; UTP cabling, residential/commercial installs, and field troubleshooting ([OJT Notes](docs/OJT_EXPERIENCE.md)) |
-| **Leadership &amp; Service** | **Naval ROTC Officer**, BISU Clarin &#8212; Junior Staff Instructor (AY 2026&#8211;2027), Bn N3 &amp; Bn N5; Philippine Navy Reserve Force ([Resume](docs/RESUME.md)) |
+| **Leadership &amp; Service** | **Naval ROTC Officer**, BISU Clarin &#8212; 2023 to present. Junior Staff Instructor, Bn N3 &amp; Bn N5; Philippine Navy Reserve Force ([Resume](docs/RESUME.md)) |
 | **Resume &amp; Archive** | [1-Page ATS Resume (PDF)](docs/resume/Kevin_Rey_Lapiz_Resume.pdf) &#183; [Markdown Resume](docs/RESUME.md) &#183; [Docs Index](docs/INDEX.md) &#183; [Engineering Philosophy](docs/ENGINEERING_PHILOSOPHY.md) &#183; [Agentic Workflow](AGENTIC_WORKFLOW.md) &#183; [Sample Checkpoint](evidence/sample-checkpoint.md) &#183; [Sample Smoke Report](evidence/sample-smoke-report.md) |
 
 <p align="center">

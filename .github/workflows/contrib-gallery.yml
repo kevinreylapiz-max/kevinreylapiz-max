@@ -37,6 +37,9 @@ jobs:
           config-file: profile-artifacts.config.json
           token: ${{ secrets.GH_STATS_TOKEN }}
 
+      - name: Match the dashboard to the portfolio palette
+        run: node scripts/theme-dashboard.mjs
+
       - name: Verify portfolio SVGs and links
         shell: pwsh
         run: ./scripts/verify-portfolio.ps1
