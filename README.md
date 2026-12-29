@@ -27,10 +27,10 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE home with an example workspace: the next step of a project, a choice of AIs, and the chosen AI as a ball in the cup of SYNAPSE" /></a>
+      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE home with an example workspace: the next step of a project, a choice of AIs, and the chosen AI as the brain between two halves, SYNAPSE and the project" /></a>
       <br /><br />
       <strong>SYNAPSE</strong><br />
-      <sub>Any mind, one body. A workspace for any AI, v7. Private source.</sub>
+      <sub>Not linked, still connected. A workspace for any AI, v7. Private source.</sub>
       <br /><br />
       The AI can be swapped, SYNAPSE stays: memory, skills, rules and checked hands on my own computer. I pick a project and an AI and press Continue. Claude Code or Codex open in the right folder; a free web chat works with scripts that are parsed and checked before they run. It keeps every context under <strong>13.5 KB</strong>, brings <strong>37</strong> hash-checked skills, passes a lesson from one project to the next, and shows each project on one line from plan to maintain. No API keys, no npm dependencies, and never finished.
       <br /><br />
