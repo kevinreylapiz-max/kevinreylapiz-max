@@ -24,7 +24,7 @@
 ---
 <!-- PORTFOLIO-NAV-END -->
 
-# SYNAPSE (v5.2) — Project Overview
+# SYNAPSE (v7) — Project Overview
 
 ## Summary
 
@@ -34,11 +34,21 @@ SYNAPSE is an evolving, local-first AI engineering harness and verification tool
 
 - **Human-Directed Control & Smart-Guard Bridge:** AI assists with planning, drafting, and analysis, while the engineer owns scope and acceptance. The Smart-Guard Bridge AST-validates scripts before execution, prompts on destructive commands, and automatically redacts secrets from stdout/stderr before telemetry returns to the model.
 - **Isolated Project Cells & Context Switchboard:** Per-project Git repositories tracked in `registry.json` keep state, checkpoints, and decisions separated to prevent cross-project context bleed. The Context Switchboard assembles role-specific packets (`boot`, `plan`, `build`, `audit`, `hotfix`) under a hard **13.5 KB** budget with automatic secret/path redaction.
-- **Progressive Skills Registry:** **32** modular single-file `skills/*.md` checklists verified with SHA-256 parity and exposed through a compact `<1.5 KB` index so rules load only on demand without prompt bloat.
-- **Session Memory (v5.2):** `synapse save` records what was finished and what comes next, `synapse resume` hands it to the next AI together with what changed since. Saving asks first by default and can be undone.
-- **Command Center & Living Map (v5.2):** Local browser screen (with an optional token-authenticated `127.0.0.1` server) with **Home** (next step, project checks, one button to copy the context), **Map** (green for what SYNAPSE knows, magenta for the projects, a white signal from a skill to the project that uses it; every point is a real file and shows which files a change would reach), **Library**, and **Settings**. Four themes, keyboard use, and `prefers-reduced-motion` support.
-- **Project Factory:** `synapse check` shows what a project is missing for its type, `synapse apply` adds the missing files from templates and never overwrites one.
-- **Deterministic Verification Gates:** Single-command `synapse test` suite covering unit tests, Bridge tests, a real browser at three sizes and four themes, and E2E checks, next to a fail-closed **14-check** `doctor` audit, a sanitized `export-public` audit, and a **9-check** UI/privacy QA suite.
+- **Progressive Skills Registry:** **37** modular single-file `skills/*.md` checklists verified with SHA-256 parity and exposed through a compact `<1.5 KB` index so rules load only on demand without prompt bloat.
+- **Session Memory and Lessons:** `synapse save` records what was finished and what comes next, `synapse resume` hands it to the next AI together with what changed since. When something failed and a fix was found, it becomes a lesson that returns when the same error or a fitting task appears, also in other projects once I allow it.
+- **Continue with Any AI (v7):** SYNAPSE finds the AI programs on the computer and opens them in the project with a first message. Programs come from a fixed table, and the task never passes through a shell. For web chats the context is copied.
+- **Workspace (v7):** a local browser app with **Home** (next step and one button), a page for each project, a live **Knowledge Graph** (projects, skills, lessons and files with their real connections), a **Factory** (plan, build, test, review, ship, maintain, each with its proof), a **Library**, and reports to the phone that only go out. Light and dark theme, keyboard use, and `prefers-reduced-motion` support.
+- **Project Factory:** new projects from an idea, a folder or a repository. `synapse check` shows what a project is missing for its type, `synapse apply` adds the missing files from templates and never overwrites one.
+- **Deterministic Verification Gates:** one `synapse test` for unit tests, Bridge tests, a real browser at three sizes and two themes, and end-to-end checks, next to a fail-closed `doctor`, a sanitized `export-public` audit, and a **9-check** UI and privacy suite. CI also runs the Bridge on real Windows PowerShell 5.1.
+
+## How it changed
+
+| Version | What it brought |
+| :--- | :--- |
+| 5.2 | A living map and a mark |
+| 6.0 | Lessons across projects, a manual, setup in one step |
+| 7.0 | A workspace for any AI, a knowledge graph, a factory line, phone reports, a new identity |
+| Next | Two weeks of measured daily use, then fixed commands from the phone, then ready for other people |
 
 ## Boundaries & Mindset
 
