@@ -27,7 +27,7 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE home with an example workspace: the next step of a project, a choice of AIs, and the chosen AI as the brain between two halves, SYNAPSE and the project" /></a>
+      <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE home with an example workspace: the next step of a project, a choice of AIs, and the chosen AI in the core of the mark, with two forms that bend round it without touching" /></a>
       <br /><br />
       <strong>SYNAPSE</strong><br />
       <sub>Not linked, still connected. A workspace for any AI, v7. Private source.</sub>
