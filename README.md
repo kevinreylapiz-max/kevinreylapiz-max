@@ -30,9 +30,9 @@
       <a href="https://kevinreylapiz.vercel.app/projects/synapse"><img width="100%" src="assets/projects/synapse.webp" alt="SYNAPSE home with an example workspace: the next step of a project, a choice of AIs, and the chosen AI in the core of the mark, with two forms that bend round it without touching" /></a>
       <br /><br />
       <strong>SYNAPSE</strong><br />
-      <sub>Not linked, still connected. A workspace for any AI, v7. Private source.</sub>
+      <sub>Not linked, still connected. A workspace for any AI, v7.2. Private source.</sub>
       <br /><br />
-      The AI can be swapped, SYNAPSE stays: memory, skills, rules and checked hands on my own computer. I pick a project and an AI and press Continue. Claude Code or Codex open in the right folder; a free web chat works with scripts that are parsed and checked before they run. It keeps every context under <strong>13.5 KB</strong>, brings <strong>37</strong> hash-checked skills, passes a lesson from one project to the next, and shows each project on one line from plan to maintain. No API keys, no npm dependencies, and never finished.
+      The AI can be swapped, SYNAPSE stays: memory, skills, rules and checked hands on my own computer. I pick a project and an AI and press Continue. Claude Code or Codex open in the right folder; a free web chat works with scripts that are parsed and checked before they run. It keeps every context under <strong>13.5 KB</strong>, brings <strong>38</strong> hash-checked skills, passes a lesson from one project to the next, and shows each project on one line from plan to maintain. It opens from an icon like any other app, and an update that fails goes back by itself. No API keys, no npm dependencies, and never finished.
       <br /><br />
       <sub>Node.js 24 &#183; PowerShell 5.1 and 7 &#183; MCP &#183; Canvas 2D &#183; Tests in a real browser</sub>
       <br /><br />
